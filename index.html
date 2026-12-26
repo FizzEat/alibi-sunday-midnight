@@ -1130,6 +1130,43 @@
     }
 
     
+
+    .story-consequence-box {
+      background: oklch(0.95 0.03 78);
+      border: 1px solid oklch(0.76 0.10 74);
+      border-radius: 5px;
+      padding: 12px 14px;
+      color: var(--ink);
+    }
+
+    .story-consequence-head {
+      font-family: var(--font-mono);
+      font-size: 0.73rem;
+      font-weight: 700;
+      color: oklch(0.42 0.14 50);
+      margin-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .story-consequence-item {
+      font-size: 0.83rem;
+      margin: 5px 0;
+      line-height: 1.48;
+    }
+
+    .rashomon-dynamic-addon {
+      margin-top: 9px;
+      padding: 8px 10px;
+      border-radius: 4px;
+      background: oklch(0.96 0.028 24);
+      border: 1px dashed oklch(0.72 0.12 24);
+      font-size: 0.8rem;
+      color: oklch(0.34 0.12 24);
+    }
+
     /* 100 种亲密动作扩展库 */
     .extra-actions-panel {
       border-top: 1px dashed var(--paper-edge);
@@ -1401,6 +1438,153 @@
     // =========================================================================
     const EXTRA_ACTIONS_100 = [{"id":"act_001","seq":1,"category":"口交","name":"口交","en":"oral","icon":"69","riskTier":"medium","urgeDelta":-16,"anxietyDelta":16,"scoreGain":288,"staminaCost":18,"minStamina":18,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","SYPHILIS"]},{"id":"act_002","seq":2,"category":"口交","name":"吮吸阴茎","en":"blowjob","icon":"69","riskTier":"medium","urgeDelta":-15,"anxietyDelta":14,"scoreGain":316,"staminaCost":17,"minStamina":18,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","SYPHILIS"]},{"id":"act_003","seq":3,"category":"口交","name":"舔阴","en":"eating pussy","icon":"69","riskTier":"medium","urgeDelta":-15,"anxietyDelta":15,"scoreGain":274,"staminaCost":17,"minStamina":18,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","SYPHILIS"]},{"id":"act_004","seq":4,"category":"口交","name":"深喉","en":"deep throat","icon":"69","riskTier":"medium","urgeDelta":-14,"anxietyDelta":17,"scoreGain":302,"staminaCost":16,"minStamina":18,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","SYPHILIS"]},{"id":"act_005","seq":5,"category":"口交","name":"双人口交","en":"double blowjob","icon":"69","riskTier":"medium","urgeDelta":-14,"anxietyDelta":14,"scoreGain":260,"staminaCost":16,"minStamina":18,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","SYPHILIS"]},{"id":"act_006","seq":6,"category":"口交","name":"慢速口交","en":"slow blowjob","icon":"69","riskTier":"medium","urgeDelta":-16,"anxietyDelta":16,"scoreGain":288,"staminaCost":18,"minStamina":18,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","SYPHILIS"]},{"id":"act_007","seq":7,"category":"口交","name":"颜面性交","en":"face fuck","icon":"69","riskTier":"medium","urgeDelta":-15,"anxietyDelta":14,"scoreGain":316,"staminaCost":17,"minStamina":18,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","SYPHILIS"]},{"id":"act_008","seq":8,"category":"口交","name":"坐脸","en":"face sitting","icon":"69","riskTier":"medium","urgeDelta":-15,"anxietyDelta":15,"scoreGain":274,"staminaCost":17,"minStamina":18,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","SYPHILIS"]},{"id":"act_009","seq":9,"category":"口交","name":"69式互相口交","en":"69 sex","icon":"69","riskTier":"medium","urgeDelta":-14,"anxietyDelta":17,"scoreGain":302,"staminaCost":16,"minStamina":18,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","SYPHILIS"]},{"id":"act_010","seq":10,"category":"口交","name":"站立69式","en":"standing 69","icon":"69","riskTier":"medium","urgeDelta":-14,"anxietyDelta":14,"scoreGain":260,"staminaCost":16,"minStamina":18,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","SYPHILIS"]},{"id":"act_011","seq":11,"category":"口爆与外射","name":"口爆","en":"cum in mouth","icon":"💧","riskTier":"medium","urgeDelta":-20,"anxietyDelta":18,"scoreGain":338,"staminaCost":20,"minStamina":20,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","HIV"]},{"id":"act_012","seq":12,"category":"口爆与外射","name":"吞精","en":"cum swallow","icon":"💧","riskTier":"medium","urgeDelta":-19,"anxietyDelta":16,"scoreGain":366,"staminaCost":19,"minStamina":20,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","HIV"]},{"id":"act_013","seq":13,"category":"口爆与外射","name":"射入喉咙","en":"cum in throat","icon":"💧","riskTier":"medium","urgeDelta":-19,"anxietyDelta":17,"scoreGain":324,"staminaCost":19,"minStamina":20,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","HIV"]},{"id":"act_014","seq":14,"category":"口爆与外射","name":"深喉吞精","en":"deepthroat swallow","icon":"💧","riskTier":"medium","urgeDelta":-18,"anxietyDelta":19,"scoreGain":352,"staminaCost":18,"minStamina":20,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","HIV"]},{"id":"act_015","seq":15,"category":"口爆与外射","name":"69式口爆","en":"69 cum in mouth","icon":"💧","riskTier":"medium","urgeDelta":-18,"anxietyDelta":16,"scoreGain":310,"staminaCost":18,"minStamina":20,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","HIV"]},{"id":"act_016","seq":16,"category":"口爆与外射","name":"颜射","en":"cum on face","icon":"💧","riskTier":"medium","urgeDelta":-20,"anxietyDelta":18,"scoreGain":338,"staminaCost":20,"minStamina":20,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","HIV"]},{"id":"act_017","seq":17,"category":"口爆与外射","name":"臀射","en":"cum on ass","icon":"💧","riskTier":"medium","urgeDelta":-19,"anxietyDelta":16,"scoreGain":366,"staminaCost":19,"minStamina":20,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","HIV"]},{"id":"act_018","seq":18,"category":"口爆与外射","name":"胸射","en":"cum on tits","icon":"💧","riskTier":"medium","urgeDelta":-19,"anxietyDelta":17,"scoreGain":324,"staminaCost":19,"minStamina":20,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","HIV"]},{"id":"act_019","seq":19,"category":"口爆与外射","name":"足射","en":"cum on feet","icon":"💧","riskTier":"medium","urgeDelta":-18,"anxietyDelta":19,"scoreGain":352,"staminaCost":18,"minStamina":20,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","HIV"]},{"id":"act_020","seq":20,"category":"口爆与外射","name":"多次射精","en":"multiple cumshots","icon":"💧","riskTier":"medium","urgeDelta":-18,"anxietyDelta":16,"scoreGain":310,"staminaCost":18,"minStamina":20,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","HIV"]},{"id":"act_021","seq":21,"category":"内射","name":"内射","en":"creampie","icon":"🔥","riskTier":"high","urgeDelta":-28,"anxietyDelta":26,"scoreGain":508,"staminaCost":28,"minStamina":26,"pathogens":["HIV","CHLAMYDIA","GONORRHEA","SYPHILIS","TRICHOMONIASIS"]},{"id":"act_022","seq":22,"category":"内射","name":"阴道内射","en":"cum inside pussy","icon":"🔥","riskTier":"high","urgeDelta":-27,"anxietyDelta":24,"scoreGain":536,"staminaCost":27,"minStamina":26,"pathogens":["HIV","CHLAMYDIA","GONORRHEA","SYPHILIS","TRICHOMONIASIS"]},{"id":"act_023","seq":23,"category":"内射","name":"肛内射","en":"anal creampie","icon":"🔥","riskTier":"high","urgeDelta":-27,"anxietyDelta":25,"scoreGain":494,"staminaCost":27,"minStamina":26,"pathogens":["HIV","CHLAMYDIA","GONORRHEA","SYPHILIS","TRICHOMONIASIS"]},{"id":"act_024","seq":24,"category":"内射","name":"传教士式内射","en":"missionary creampie","icon":"🔥","riskTier":"high","urgeDelta":-26,"anxietyDelta":27,"scoreGain":522,"staminaCost":26,"minStamina":26,"pathogens":["HIV","CHLAMYDIA","GONORRHEA","SYPHILIS","TRICHOMONIASIS"]},{"id":"act_025","seq":25,"category":"内射","name":"反骑乘内射","en":"reverse cowgirl creampie","icon":"🔥","riskTier":"high","urgeDelta":-26,"anxietyDelta":24,"scoreGain":480,"staminaCost":26,"minStamina":26,"pathogens":["HIV","CHLAMYDIA","GONORRHEA","SYPHILIS","TRICHOMONIASIS"]},{"id":"act_026","seq":26,"category":"内射","name":"侧抱式内射","en":"spooning creampie","icon":"🔥","riskTier":"high","urgeDelta":-28,"anxietyDelta":26,"scoreGain":508,"staminaCost":28,"minStamina":26,"pathogens":["HIV","CHLAMYDIA","GONORRHEA","SYPHILIS","TRICHOMONIASIS"]},{"id":"act_027","seq":27,"category":"内射","name":"双重插入内射","en":"double penetration creampie","icon":"🔥","riskTier":"high","urgeDelta":-27,"anxietyDelta":24,"scoreGain":536,"staminaCost":27,"minStamina":26,"pathogens":["HIV","CHLAMYDIA","GONORRHEA","SYPHILIS","TRICHOMONIASIS"]},{"id":"act_028","seq":28,"category":"内射","name":"多次内射","en":"multiple creampie","icon":"🔥","riskTier":"high","urgeDelta":-27,"anxietyDelta":25,"scoreGain":494,"staminaCost":27,"minStamina":26,"pathogens":["HIV","CHLAMYDIA","GONORRHEA","SYPHILIS","TRICHOMONIASIS"]},{"id":"act_029","seq":29,"category":"内射","name":"多人轮流内射","en":"creampie gangbang","icon":"🔥","riskTier":"high","urgeDelta":-26,"anxietyDelta":27,"scoreGain":522,"staminaCost":26,"minStamina":26,"pathogens":["HIV","CHLAMYDIA","GONORRHEA","SYPHILIS","TRICHOMONIASIS"]},{"id":"act_030","seq":30,"category":"内射","name":"受孕主题内射","en":"breeding creampie","icon":"🔥","riskTier":"high","urgeDelta":-26,"anxietyDelta":24,"scoreGain":480,"staminaCost":26,"minStamina":26,"pathogens":["HIV","CHLAMYDIA","GONORRHEA","SYPHILIS","TRICHOMONIASIS"]},{"id":"act_031","seq":31,"category":"臀交与摩擦","name":"臀交（臀缝摩擦）","en":"ass job","icon":"🍑","riskTier":"low","urgeDelta":-12,"anxietyDelta":10,"scoreGain":213,"staminaCost":16,"minStamina":14,"pathogens":["HPV","HERPES_HSV2","CRABS","SCABIES"]},{"id":"act_032","seq":32,"category":"臀交与摩擦","name":"双人臀交","en":"double assjob","icon":"🍑","riskTier":"low","urgeDelta":-11,"anxietyDelta":8,"scoreGain":241,"staminaCost":15,"minStamina":14,"pathogens":["HPV","HERPES_HSV2","CRABS","SCABIES"]},{"id":"act_033","seq":33,"category":"臀交与摩擦","name":"穿紧身裤臀交","en":"leggings assjob","icon":"🍑","riskTier":"low","urgeDelta":-11,"anxietyDelta":9,"scoreGain":199,"staminaCost":15,"minStamina":14,"pathogens":["HPV","HERPES_HSV2","CRABS","SCABIES"]},{"id":"act_034","seq":34,"category":"臀交与摩擦","name":"臀交射精","en":"assjob cumshot","icon":"🍑","riskTier":"low","urgeDelta":-10,"anxietyDelta":11,"scoreGain":227,"staminaCost":14,"minStamina":14,"pathogens":["HPV","HERPES_HSV2","CRABS","SCABIES"]},{"id":"act_035","seq":35,"category":"臀交与摩擦","name":"臀部磨蹭","en":"ass grinding","icon":"🍑","riskTier":"low","urgeDelta":-10,"anxietyDelta":8,"scoreGain":185,"staminaCost":14,"minStamina":14,"pathogens":["HPV","HERPES_HSV2","CRABS","SCABIES"]},{"id":"act_036","seq":36,"category":"臀交与摩擦","name":"腿交","en":"thighjob","icon":"🍑","riskTier":"low","urgeDelta":-12,"anxietyDelta":10,"scoreGain":213,"staminaCost":16,"minStamina":14,"pathogens":["HPV","HERPES_HSV2","CRABS","SCABIES"]},{"id":"act_037","seq":37,"category":"臀交与摩擦","name":"外阴夹蹭","en":"pussyjob","icon":"🍑","riskTier":"low","urgeDelta":-11,"anxietyDelta":8,"scoreGain":241,"staminaCost":15,"minStamina":14,"pathogens":["HPV","HERPES_HSV2","CRABS","SCABIES"]},{"id":"act_038","seq":38,"category":"臀交与摩擦","name":"在阴茎上抖臀","en":"twerking on dick","icon":"🍑","riskTier":"low","urgeDelta":-11,"anxietyDelta":9,"scoreGain":199,"staminaCost":15,"minStamina":14,"pathogens":["HPV","HERPES_HSV2","CRABS","SCABIES"]},{"id":"act_039","seq":39,"category":"臀交与摩擦","name":"剪刀式互磨","en":"scissoring","icon":"🍑","riskTier":"low","urgeDelta":-10,"anxietyDelta":11,"scoreGain":227,"staminaCost":14,"minStamina":14,"pathogens":["HPV","HERPES_HSV2","CRABS","SCABIES"]},{"id":"act_040","seq":40,"category":"臀交与摩擦","name":"外阴摩擦","en":"tribbing","icon":"🍑","riskTier":"low","urgeDelta":-10,"anxietyDelta":8,"scoreGain":185,"staminaCost":14,"minStamina":14,"pathogens":["HPV","HERPES_HSV2","CRABS","SCABIES"]},{"id":"act_041","seq":41,"category":"肛交与肛门刺激","name":"肛交","en":"anal","icon":"⚡","riskTier":"high","urgeDelta":-26,"anxietyDelta":28,"scoreGain":523,"staminaCost":30,"minStamina":28,"pathogens":["HIV","HEPATITIS_B","SYPHILIS","GONORRHEA","HPV"]},{"id":"act_042","seq":42,"category":"肛交与肛门刺激","name":"初次肛交","en":"first time anal","icon":"⚡","riskTier":"high","urgeDelta":-25,"anxietyDelta":26,"scoreGain":551,"staminaCost":29,"minStamina":28,"pathogens":["HIV","HEPATITIS_B","SYPHILIS","GONORRHEA","HPV"]},{"id":"act_043","seq":43,"category":"肛交与肛门刺激","name":"激烈肛交","en":"rough anal","icon":"⚡","riskTier":"high","urgeDelta":-25,"anxietyDelta":27,"scoreGain":509,"staminaCost":29,"minStamina":28,"pathogens":["HIV","HEPATITIS_B","SYPHILIS","GONORRHEA","HPV"]},{"id":"act_044","seq":44,"category":"肛交与肛门刺激","name":"舔肛","en":"rimjob","icon":"⚡","riskTier":"high","urgeDelta":-24,"anxietyDelta":29,"scoreGain":537,"staminaCost":28,"minStamina":28,"pathogens":["HIV","HEPATITIS_B","SYPHILIS","GONORRHEA","HPV"]},{"id":"act_045","seq":45,"category":"肛交与肛门刺激","name":"女方为男方舔肛","en":"girl rimming guy","icon":"⚡","riskTier":"high","urgeDelta":-24,"anxietyDelta":26,"scoreGain":495,"staminaCost":28,"minStamina":28,"pathogens":["HIV","HEPATITIS_B","SYPHILIS","GONORRHEA","HPV"]},{"id":"act_046","seq":46,"category":"肛交与肛门刺激","name":"三人舔肛","en":"rimming threesome","icon":"⚡","riskTier":"high","urgeDelta":-26,"anxietyDelta":28,"scoreGain":523,"staminaCost":30,"minStamina":28,"pathogens":["HIV","HEPATITIS_B","SYPHILIS","GONORRHEA","HPV"]},{"id":"act_047","seq":47,"category":"肛交与肛门刺激","name":"舔肛并为男方指交","en":"rimming and fingering a guy","icon":"⚡","riskTier":"high","urgeDelta":-25,"anxietyDelta":26,"scoreGain":551,"staminaCost":29,"minStamina":28,"pathogens":["HIV","HEPATITIS_B","SYPHILIS","GONORRHEA","HPV"]},{"id":"act_048","seq":48,"category":"肛交与肛门刺激","name":"前列腺按摩","en":"prostate massage","icon":"⚡","riskTier":"high","urgeDelta":-25,"anxietyDelta":27,"scoreGain":509,"staminaCost":29,"minStamina":28,"pathogens":["HIV","HEPATITIS_B","SYPHILIS","GONORRHEA","HPV"]},{"id":"act_049","seq":49,"category":"肛交与肛门刺激","name":"佩戴式假阴茎反向肛交","en":"pegging","icon":"⚡","riskTier":"high","urgeDelta":-24,"anxietyDelta":29,"scoreGain":537,"staminaCost":28,"minStamina":28,"pathogens":["HIV","HEPATITIS_B","SYPHILIS","GONORRHEA","HPV"]},{"id":"act_050","seq":50,"category":"肛交与肛门刺激","name":"假阴茎肛交","en":"anal dildo","icon":"⚡","riskTier":"high","urgeDelta":-24,"anxietyDelta":26,"scoreGain":495,"staminaCost":28,"minStamina":28,"pathogens":["HIV","HEPATITIS_B","SYPHILIS","GONORRHEA","HPV"]},{"id":"act_051","seq":51,"category":"手交与自慰","name":"手交","en":"handjob","icon":"✋","riskTier":"minimal","urgeDelta":-10,"anxietyDelta":6,"scoreGain":138,"staminaCost":10,"minStamina":0,"pathogens":["UTI_CANDIDA","HPV"]},{"id":"act_052","seq":52,"category":"手交与自慰","name":"快速手交","en":"fast handjob","icon":"✋","riskTier":"minimal","urgeDelta":-9,"anxietyDelta":4,"scoreGain":166,"staminaCost":9,"minStamina":0,"pathogens":["UTI_CANDIDA","HPV"]},{"id":"act_053","seq":53,"category":"手交与自慰","name":"言语挑逗配合手交","en":"dirty talk handjob","icon":"✋","riskTier":"minimal","urgeDelta":-9,"anxietyDelta":5,"scoreGain":124,"staminaCost":9,"minStamina":0,"pathogens":["UTI_CANDIDA","HPV"]},{"id":"act_054","seq":54,"category":"手交与自慰","name":"女主导手交","en":"femdom handjob","icon":"✋","riskTier":"minimal","urgeDelta":-8,"anxietyDelta":7,"scoreGain":152,"staminaCost":8,"minStamina":0,"pathogens":["UTI_CANDIDA","HPV"]},{"id":"act_055","seq":55,"category":"手交与自慰","name":"指交","en":"fingering","icon":"✋","riskTier":"minimal","urgeDelta":-8,"anxietyDelta":4,"scoreGain":110,"staminaCost":8,"minStamina":0,"pathogens":["UTI_CANDIDA","HPV"]},{"id":"act_056","seq":56,"category":"手交与自慰","name":"相互自慰","en":"mutual masturbation","icon":"✋","riskTier":"minimal","urgeDelta":-10,"anxietyDelta":6,"scoreGain":138,"staminaCost":10,"minStamina":0,"pathogens":["UTI_CANDIDA","HPV"]},{"id":"act_057","seq":57,"category":"手交与自慰","name":"男性自慰","en":"male masturbation","icon":"✋","riskTier":"minimal","urgeDelta":-9,"anxietyDelta":4,"scoreGain":166,"staminaCost":9,"minStamina":0,"pathogens":["UTI_CANDIDA","HPV"]},{"id":"act_058","seq":58,"category":"手交与自慰","name":"女性自慰","en":"solo female masturbation","icon":"✋","riskTier":"minimal","urgeDelta":-9,"anxietyDelta":5,"scoreGain":124,"staminaCost":9,"minStamina":0,"pathogens":["UTI_CANDIDA","HPV"]},{"id":"act_059","seq":59,"category":"手交与自慰","name":"自慰潮吹","en":"masturbation squirt","icon":"✋","riskTier":"minimal","urgeDelta":-8,"anxietyDelta":7,"scoreGain":152,"staminaCost":8,"minStamina":0,"pathogens":["UTI_CANDIDA","HPV"]},{"id":"act_060","seq":60,"category":"手交与自慰","name":"乳头自慰","en":"nipple masturbation","icon":"✋","riskTier":"minimal","urgeDelta":-8,"anxietyDelta":4,"scoreGain":110,"staminaCost":8,"minStamina":0,"pathogens":["UTI_CANDIDA","HPV"]},{"id":"act_061","seq":61,"category":"乳交与足交","name":"乳交","en":"titjob","icon":"👠","riskTier":"low","urgeDelta":-13,"anxietyDelta":9,"scoreGain":223,"staminaCost":14,"minStamina":12,"pathogens":["HPV","SCABIES","UTI_CANDIDA"]},{"id":"act_062","seq":62,"category":"乳交与足交","name":"乳交射精","en":"titjob cum","icon":"👠","riskTier":"low","urgeDelta":-12,"anxietyDelta":7,"scoreGain":251,"staminaCost":13,"minStamina":12,"pathogens":["HPV","SCABIES","UTI_CANDIDA"]},{"id":"act_063","seq":63,"category":"乳交与足交","name":"吸吮乳头","en":"nipple sucking","icon":"👠","riskTier":"low","urgeDelta":-12,"anxietyDelta":8,"scoreGain":209,"staminaCost":13,"minStamina":12,"pathogens":["HPV","SCABIES","UTI_CANDIDA"]},{"id":"act_064","seq":64,"category":"乳交与足交","name":"舔乳头","en":"nipple licking","icon":"👠","riskTier":"low","urgeDelta":-11,"anxietyDelta":10,"scoreGain":237,"staminaCost":12,"minStamina":12,"pathogens":["HPV","SCABIES","UTI_CANDIDA"]},{"id":"act_065","seq":65,"category":"乳交与足交","name":"咬乳头","en":"nipple biting","icon":"👠","riskTier":"low","urgeDelta":-11,"anxietyDelta":7,"scoreGain":195,"staminaCost":12,"minStamina":12,"pathogens":["HPV","SCABIES","UTI_CANDIDA"]},{"id":"act_066","seq":66,"category":"乳交与足交","name":"性交时吸吮乳头","en":"nipple sucking while fucking","icon":"👠","riskTier":"low","urgeDelta":-13,"anxietyDelta":9,"scoreGain":223,"staminaCost":14,"minStamina":12,"pathogens":["HPV","SCABIES","UTI_CANDIDA"]},{"id":"act_067","seq":67,"category":"乳交与足交","name":"足交","en":"feetjob","icon":"👠","riskTier":"low","urgeDelta":-12,"anxietyDelta":7,"scoreGain":251,"staminaCost":13,"minStamina":12,"pathogens":["HPV","SCABIES","UTI_CANDIDA"]},{"id":"act_068","seq":68,"category":"乳交与足交","name":"丝袜足交","en":"nylon footjob","icon":"👠","riskTier":"low","urgeDelta":-12,"anxietyDelta":8,"scoreGain":209,"staminaCost":13,"minStamina":12,"pathogens":["HPV","SCABIES","UTI_CANDIDA"]},{"id":"act_069","seq":69,"category":"乳交与足交","name":"穿袜足交","en":"sockjob","icon":"👠","riskTier":"low","urgeDelta":-11,"anxietyDelta":10,"scoreGain":237,"staminaCost":12,"minStamina":12,"pathogens":["HPV","SCABIES","UTI_CANDIDA"]},{"id":"act_070","seq":70,"category":"乳交与足交","name":"双人足交","en":"double footjob","icon":"👠","riskTier":"low","urgeDelta":-11,"anxietyDelta":7,"scoreGain":195,"staminaCost":12,"minStamina":12,"pathogens":["HPV","SCABIES","UTI_CANDIDA"]},{"id":"act_071","seq":71,"category":"体位与节奏","name":"传教士式","en":"missionary","icon":"🛏️","riskTier":"high","urgeDelta":-24,"anxietyDelta":22,"scoreGain":438,"staminaCost":26,"minStamina":24,"pathogens":["CHLAMYDIA","GONORRHEA","MYCOPLASMA","HPV","HIV"]},{"id":"act_072","seq":72,"category":"体位与节奏","name":"后入式","en":"doggystyle","icon":"🛏️","riskTier":"high","urgeDelta":-23,"anxietyDelta":20,"scoreGain":466,"staminaCost":25,"minStamina":24,"pathogens":["CHLAMYDIA","GONORRHEA","MYCOPLASMA","HPV","HIV"]},{"id":"act_073","seq":73,"category":"体位与节奏","name":"女上骑乘式","en":"cowgirl riding","icon":"🛏️","riskTier":"high","urgeDelta":-23,"anxietyDelta":21,"scoreGain":424,"staminaCost":25,"minStamina":24,"pathogens":["CHLAMYDIA","GONORRHEA","MYCOPLASMA","HPV","HIV"]},{"id":"act_074","seq":74,"category":"体位与节奏","name":"反向骑乘式（第一视角）","en":"reverse cowgirl pov","icon":"🛏️","riskTier":"high","urgeDelta":-22,"anxietyDelta":23,"scoreGain":452,"staminaCost":24,"minStamina":24,"pathogens":["CHLAMYDIA","GONORRHEA","MYCOPLASMA","HPV","HIV"]},{"id":"act_075","seq":75,"category":"体位与节奏","name":"亚马逊式","en":"amazon position","icon":"🛏️","riskTier":"high","urgeDelta":-22,"anxietyDelta":20,"scoreGain":410,"staminaCost":24,"minStamina":24,"pathogens":["CHLAMYDIA","GONORRHEA","MYCOPLASMA","HPV","HIV"]},{"id":"act_076","seq":76,"category":"体位与节奏","name":"侧抱后入式","en":"spooning sex","icon":"🛏️","riskTier":"high","urgeDelta":-24,"anxietyDelta":22,"scoreGain":438,"staminaCost":26,"minStamina":24,"pathogens":["CHLAMYDIA","GONORRHEA","MYCOPLASMA","HPV","HIV"]},{"id":"act_077","seq":77,"category":"体位与节奏","name":"侧卧性交","en":"side fuck","icon":"🛏️","riskTier":"high","urgeDelta":-23,"anxietyDelta":20,"scoreGain":466,"staminaCost":25,"minStamina":24,"pathogens":["CHLAMYDIA","GONORRHEA","MYCOPLASMA","HPV","HIV"]},{"id":"act_078","seq":78,"category":"体位与节奏","name":"手交控制高潮","en":"edging handjob","icon":"🛏️","riskTier":"high","urgeDelta":-23,"anxietyDelta":21,"scoreGain":424,"staminaCost":25,"minStamina":24,"pathogens":["CHLAMYDIA","GONORRHEA","MYCOPLASMA","HPV","HIV"]},{"id":"act_079","seq":79,"category":"体位与节奏","name":"激烈后入","en":"hard doggystyle","icon":"🛏️","riskTier":"high","urgeDelta":-22,"anxietyDelta":23,"scoreGain":452,"staminaCost":24,"minStamina":24,"pathogens":["CHLAMYDIA","GONORRHEA","MYCOPLASMA","HPV","HIV"]},{"id":"act_080","seq":80,"category":"体位与节奏","name":"缓慢深插","en":"slow deep fuck","icon":"🛏️","riskTier":"high","urgeDelta":-22,"anxietyDelta":20,"scoreGain":410,"staminaCost":24,"minStamina":24,"pathogens":["CHLAMYDIA","GONORRHEA","MYCOPLASMA","HPV","HIV"]},{"id":"act_081","seq":81,"category":"情趣用品","name":"骑乘假阴茎","en":"dildo ride","icon":"🎛️","riskTier":"medium","urgeDelta":-18,"anxietyDelta":14,"scoreGain":318,"staminaCost":18,"minStamina":16,"pathogens":["TRICHOMONIASIS","MYCOPLASMA","HPV","UTI_CANDIDA"]},{"id":"act_082","seq":82,"category":"情趣用品","name":"假阴茎自慰","en":"dildo masturbation","icon":"🎛️","riskTier":"medium","urgeDelta":-17,"anxietyDelta":12,"scoreGain":346,"staminaCost":17,"minStamina":16,"pathogens":["TRICHOMONIASIS","MYCOPLASMA","HPV","UTI_CANDIDA"]},{"id":"act_083","seq":83,"category":"情趣用品","name":"机器驱动假阴茎","en":"dildo machine","icon":"🎛️","riskTier":"medium","urgeDelta":-17,"anxietyDelta":13,"scoreGain":304,"staminaCost":17,"minStamina":16,"pathogens":["TRICHOMONIASIS","MYCOPLASMA","HPV","UTI_CANDIDA"]},{"id":"act_084","seq":84,"category":"情趣用品","name":"假阴茎辅助双重插入","en":"double penetration dildo","icon":"🎛️","riskTier":"medium","urgeDelta":-16,"anxietyDelta":15,"scoreGain":332,"staminaCost":16,"minStamina":16,"pathogens":["TRICHOMONIASIS","MYCOPLASMA","HPV","UTI_CANDIDA"]},{"id":"act_085","seq":85,"category":"情趣用品","name":"女性间佩戴式假阴茎性交","en":"lesbian strapon","icon":"🎛️","riskTier":"medium","urgeDelta":-16,"anxietyDelta":12,"scoreGain":290,"staminaCost":16,"minStamina":16,"pathogens":["TRICHOMONIASIS","MYCOPLASMA","HPV","UTI_CANDIDA"]},{"id":"act_086","seq":86,"category":"情趣用品","name":"振动器自慰","en":"vibrator masturbation","icon":"🎛️","riskTier":"medium","urgeDelta":-18,"anxietyDelta":14,"scoreGain":318,"staminaCost":18,"minStamina":16,"pathogens":["TRICHOMONIASIS","MYCOPLASMA","HPV","UTI_CANDIDA"]},{"id":"act_087","seq":87,"category":"情趣用品","name":"振动器辅助性交","en":"vibrator sex","icon":"🎛️","riskTier":"medium","urgeDelta":-17,"anxietyDelta":12,"scoreGain":346,"staminaCost":17,"minStamina":16,"pathogens":["TRICHOMONIASIS","MYCOPLASMA","HPV","UTI_CANDIDA"]},{"id":"act_088","seq":88,"category":"情趣用品","name":"振动器刺激潮吹","en":"vibrator squirt","icon":"🎛️","riskTier":"medium","urgeDelta":-17,"anxietyDelta":13,"scoreGain":304,"staminaCost":17,"minStamina":16,"pathogens":["TRICHOMONIASIS","MYCOPLASMA","HPV","UTI_CANDIDA"]},{"id":"act_089","seq":89,"category":"情趣用品","name":"捆绑配合振动器","en":"bondage vibrator","icon":"🎛️","riskTier":"medium","urgeDelta":-16,"anxietyDelta":15,"scoreGain":332,"staminaCost":16,"minStamina":16,"pathogens":["TRICHOMONIASIS","MYCOPLASMA","HPV","UTI_CANDIDA"]},{"id":"act_090","seq":90,"category":"情趣用品","name":"女性间使用振动器","en":"lesbian vibrator","icon":"🎛️","riskTier":"medium","urgeDelta":-16,"anxietyDelta":12,"scoreGain":290,"staminaCost":16,"minStamina":16,"pathogens":["TRICHOMONIASIS","MYCOPLASMA","HPV","UTI_CANDIDA"]},{"id":"act_091","seq":91,"category":"多人及组合行为","name":"三人性交","en":"threesome","icon":"💥","riskTier":"high","urgeDelta":-34,"anxietyDelta":32,"scoreGain":608,"staminaCost":34,"minStamina":32,"pathogens":["HIV","SYPHILIS","GONORRHEA","CHLAMYDIA","HERPES_HSV2","HEPATITIS_B"]},{"id":"act_092","seq":92,"category":"多人及组合行为","name":"多人轮流性交","en":"gangbang","icon":"💥","riskTier":"high","urgeDelta":-33,"anxietyDelta":30,"scoreGain":636,"staminaCost":33,"minStamina":32,"pathogens":["HIV","SYPHILIS","GONORRHEA","CHLAMYDIA","HERPES_HSV2","HEPATITIS_B"]},{"id":"act_093","seq":93,"category":"多人及组合行为","name":"反向多人轮流性交","en":"reverse gangbang","icon":"💥","riskTier":"high","urgeDelta":-33,"anxietyDelta":31,"scoreGain":594,"staminaCost":33,"minStamina":32,"pathogens":["HIV","SYPHILIS","GONORRHEA","CHLAMYDIA","HERPES_HSV2","HEPATITIS_B"]},{"id":"act_094","seq":94,"category":"多人及组合行为","name":"双重插入（素人）","en":"double penetration amateur","icon":"💥","riskTier":"high","urgeDelta":-32,"anxietyDelta":33,"scoreGain":622,"staminaCost":32,"minStamina":32,"pathogens":["HIV","SYPHILIS","GONORRHEA","CHLAMYDIA","HERPES_HSV2","HEPATITIS_B"]},{"id":"act_095","seq":95,"category":"多人及组合行为","name":"双重阴道插入","en":"double vaginal penetration","icon":"💥","riskTier":"high","urgeDelta":-32,"anxietyDelta":30,"scoreGain":580,"staminaCost":32,"minStamina":32,"pathogens":["HIV","SYPHILIS","GONORRHEA","CHLAMYDIA","HERPES_HSV2","HEPATITIS_B"]},{"id":"act_096","seq":96,"category":"多人及组合行为","name":"三重插入","en":"triple penetration","icon":"💥","riskTier":"high","urgeDelta":-34,"anxietyDelta":32,"scoreGain":608,"staminaCost":34,"minStamina":32,"pathogens":["HIV","SYPHILIS","GONORRHEA","CHLAMYDIA","HERPES_HSV2","HEPATITIS_B"]},{"id":"act_097","seq":97,"category":"多人及组合行为","name":"女性间口交","en":"lesbian oral sex","icon":"💥","riskTier":"high","urgeDelta":-33,"anxietyDelta":30,"scoreGain":636,"staminaCost":33,"minStamina":32,"pathogens":["HIV","SYPHILIS","GONORRHEA","CHLAMYDIA","HERPES_HSV2","HEPATITIS_B"]},{"id":"act_098","seq":98,"category":"多人及组合行为","name":"舔阴配合指交","en":"pussy licking and fingering","icon":"💥","riskTier":"high","urgeDelta":-33,"anxietyDelta":31,"scoreGain":594,"staminaCost":33,"minStamina":32,"pathogens":["HIV","SYPHILIS","GONORRHEA","CHLAMYDIA","HERPES_HSV2","HEPATITIS_B"]},{"id":"act_099","seq":99,"category":"多人及组合行为","name":"舔阴至高潮","en":"pussy licking orgasm","icon":"💥","riskTier":"high","urgeDelta":-32,"anxietyDelta":33,"scoreGain":622,"staminaCost":32,"minStamina":32,"pathogens":["HIV","SYPHILIS","GONORRHEA","CHLAMYDIA","HERPES_HSV2","HEPATITIS_B"]},{"id":"act_100","seq":100,"category":"多人及组合行为","name":"指交潮吹","en":"fingering squirt","icon":"💥","riskTier":"high","urgeDelta":-32,"anxietyDelta":30,"scoreGain":580,"staminaCost":32,"minStamina":32,"pathogens":["HIV","SYPHILIS","GONORRHEA","CHLAMYDIA","HERPES_HSV2","HEPATITIS_B"]}];
     const EXTRA_CATEGORIES = ["全部", ...new Set(EXTRA_ACTIONS_100.map((a) => a.category))];
+
+
+    // =========================================================================
+    // 2.6 10 大动作分类的「动态剧情连锁反应 + 遗留物证 + 三线视角改写」引擎
+    // =========================================================================
+    const CATEGORY_STORY_EFFECTS = {
+      "内射": {
+        evidence: "美团凌晨买药记录（紧急避孕药 ¥48）",
+        suspicionMod: { lin: 10, xu: -6, zhou: 4 },
+        reactionByPrimary: {
+          lin: "你孤注一掷的亲密举动暂时稳住了林晚的情绪，但她顺手在日历上标了排卵期，而你心里正疯狂盘算周五/周六有没有把病毒带回家。",
+          xu: "许柠事后红着脸发来微信：「哥，昨晚没做措施，我刚下单买了紧急避孕药，顺手用你的亲情号付的款呀～」",
+          zhou: "周蔓事后极其冷静地穿好外套：「我叫闪送买了药，发票直接挂你部门的团建报销里了。别让我两周后找你谈赔偿。」"
+        },
+        rashomonAddon: {
+          lin: "【动作引发剧情】林晚在账单里刷到一笔深夜 24 小时药房的 48 元消费，备注栏写着「私密配送」。",
+          xu: "【动作引发剧情】许柠把验孕棒加进了购物车，觉得你们的关系已经彻底锁死了。",
+          zhou: "【动作引发剧情】周蔓把这笔紧急避孕药订单截了图，存进了「渣男违约证据」文件夹。"
+        }
+      },
+      "情趣用品": {
+        evidence: "床底遗落的陌生磁吸充电线 / 蓝牙设备回连弹窗",
+        suspicionMod: { lin: 12, xu: 4, zhou: 6 },
+        reactionByPrimary: {
+          lin: "收尾时一根陌生的白色磁吸充电线滚进了床底，你的手机蓝牙列表里也多了一个叫「Lovense-Mini」的历史配对设备。",
+          xu: "许柠兴奋地拍了张桌面静物照发小号，画面角落不小心拍进了半截陌生的包装盒和你的机械表。",
+          zhou: "周蔓挑了挑眉：「装备挺齐全啊，平时没少练？记得把你那根奇怪的充电线带走，别落我公寓。」"
+        },
+        rashomonAddon: {
+          lin: "【动作引发剧情】林晚插手机充电时顺手摸到床头缝里一根不适配 iPhone 的磁吸充电线，陷入长达十秒的沉默。",
+          xu: "【动作引发剧情】许柠在微信问你：「哥，昨天那个小玩具的遥控器是不是落在我包里了？」",
+          zhou: "【动作引发剧情】周蔓的手机弹出「附近发现已配对的蓝牙情趣设备」提示。"
+        }
+      },
+      "多人及组合行为": {
+        evidence: "小区业主群匿名吐槽 + 电梯监控深夜多人出入记录",
+        suspicionMod: { lin: 22, xu: 14, zhou: 16 },
+        reactionByPrimary: {
+          lin: "如此失控的高强度场面彻底炸穿了隔音墙！楼下邻居直接在 480 人的小区业主群里 @ 物业投诉「1402 昨晚到底进去了几个人」。",
+          xu: "场面彻底失控，同行的陌生人顺手拍了条氛围短视频发了抖音同城，你的背影和外套清清楚楚出现在第 3 秒。",
+          zhou: "周蔓事后点起一根细烟，冷笑一声：「玩得这么野？你最好祈祷电梯监控明天刚好坏掉。」"
+        },
+        rashomonAddon: {
+          lin: "【动作引发剧情】林晚刚连上家里的 Wi-Fi，业主群就弹出 99+ 未读消息，置顶第一条写着「请 1402 业主注意深夜多人聚会噪音」。",
+          xu: "【动作引发剧情】许柠刷同城短视频时瞳孔地震：背景里那件棕色风衣怎么那么眼熟？",
+          zhou: "【动作引发剧情】周蔓把物业发在群里的电梯时段截图转发给了林晚，只配了一个微笑表情。"
+        }
+      },
+      "口交": {
+        evidence: "衬衫领口淡色印记 + 咽喉/嘴角不适预警",
+        suspicionMod: { lin: 8, xu: -2, zhou: 4 },
+        reactionByPrimary: {
+          lin: "林晚帮你将外套挂进衣柜时，指尖停在了领口一处极淡的口红/水渍印记上。",
+          xu: "许柠事后摸了摸嘴角发亮的小水泡，嘟囔着说「刚才好像碰破了一点皮」，你的黏膜暴露风险瞬间拉满。",
+          zhou: "周蔓整理好口红，顺手用纸巾帮你擦掉脖颈边的一点唇印：「差点让你带着证据回家交差。」"
+        },
+        rashomonAddon: {
+          lin: "【动作引发剧情】林晚把你的衬衫塞进洗衣机前，盯着领口内侧的淡淡唇釉印闻了一下：「这不是我的色号。」",
+          xu: "【动作引发剧情】许柠发来消息：「我刚才照镜子发现口红全蹭你衣领上了，你回去记得洗呀！」",
+          zhou: "【动作引发剧情】周蔓补妆时发现自己的正红色口红少了一截，笑而不语。"
+        }
+      },
+      "口爆与外射": {
+        evidence: "深色西装袖口干涸白渍 + 纸巾桶异常爆满",
+        suspicionMod: { lin: 10, xu: -2, zhou: 6 },
+        reactionByPrimary: {
+          lin: "卧室垃圾桶里的纸巾团堆成了小山，林晚刚进门就皱眉问你「感冒流鼻涕能用掉半抽纸？」。",
+          xu: "许柠抱怨头发粘到了东西，借用你家浴室洗了半小时澡，结果把她惯用的柑橘味洗发水留在了淋浴间。",
+          zhou: "周蔓嫌弃地抽了三张湿巾，顺手把你留在茶几上的发圈踢进了沙发缝。"
+        },
+        rashomonAddon: {
+          lin: "【动作引发剧情】林晚去浴室洗手时发现淋浴间排水口缠着几根染成浅栗色的长发。",
+          xu: "【动作引发剧情】许柠发微信：「我在你家吹头发时，吹风机里好像卷进去了两根别人的黑长直？」",
+          zhou: "【动作引发剧情】周蔓看着你狼狈找纸巾的样子，暗自记下周一开会怎么拿捏你。"
+        }
+      },
+      "肛交与肛门刺激": {
+        evidence: "便利店深夜「水溶性润滑剂+湿巾」电子小票",
+        suspicionMod: { lin: 10, xu: 4, zhou: 6 },
+        reactionByPrimary: {
+          lin: "深夜下楼买润滑剂的便利店订单自动同步进了你的会员积分记录，且高风险黏膜微破损让你的焦虑飙升。",
+          xu: "许柠事后发消息说有点不舒服，问你家里有没有消炎药，顺手把聊天记录截给闺蜜吐槽。",
+          zhou: "周蔓对你的“进阶技巧”颇感意外，反手把你的体力榨得一干二净。"
+        },
+        rashomonAddon: {
+          lin: "【动作引发剧情】林晚在你的全家会员小程序里看到了「周六 00:18 消费 ¥69（润滑护理套装）」。",
+          xu: "【动作引发剧情】许柠觉得你技巧娴熟得不像“空窗半年”，开始怀疑你背后还有别人。",
+          zhou: "【动作引发剧情】周蔓在备忘录写下：「体力透支明显，大概率刚从别处赶场过来。」"
+        }
+      },
+      "乳交与足交": {
+        evidence: "沙发缝遗落的 40D 丝袜 / 后背淡红指甲划痕",
+        suspicionMod: { lin: 10, xu: -4, zhou: 2 },
+        reactionByPrimary: {
+          lin: "你脱外套时后背隐约露出两道细长的淡红划痕，林晚一眼就盯住了你的肩胛骨。",
+          xu: "许柠临走时匆忙套鞋，把一只脱下来的薄丝袜落在了你家玄关鞋柜后面。",
+          zhou: "周蔓优雅地重新穿上高跟鞋，鞋跟在你的木地板上留下了两个清晰的圆点压痕。"
+        },
+        rashomonAddon: {
+          lin: "【动作引发剧情】林晚擦地时从鞋柜缝里勾出一只不属于自己的 40D 丝袜，空气瞬间凝固。",
+          xu: "【动作引发剧情】许柠在车上发现袜子少了一只，急忙发微信让你赶紧藏好。",
+          zhou: "【动作引发剧情】周蔓摸了摸自己刚做的美甲，心想你后背那两道印子至少三天消不掉。"
+        }
+      },
+      "体位与节奏": {
+        evidence: "运动手环同步记录「凌晨剧烈有氧 45 分钟 / 峰值心率 162」",
+        suspicionMod: { lin: 10, xu: -4, zhou: 4 },
+        reactionByPrimary: {
+          lin: "你的智能手表忠实地记录了这场高强度“有氧运动”，心率曲线像过山车一样同步到了家庭共享健康面板。",
+          xu: "许柠被你的节奏彻底折服，连发三条满屏爱心的朋友圈暗示“今夜无眠”。",
+          zhou: "高强度体能消耗让你腰酸背痛，差点在离开她公寓时腿软扶墙。"
+        },
+        rashomonAddon: {
+          lin: "【动作引发剧情】林晚点开共享 Apple Health，看到你凌晨 01:00 心率飙到 162 bpm：「你重感冒在床上跑百米冲刺呢？」",
+          xu: "【动作引发剧情】许柠给你的印象分拉满，决定明天继续黏着你。",
+          zhou: "【动作引发剧情】周蔓看着你扶着电梯墙的样子，发来微信：「吃西地那非了吧？别硬撑。」"
+        }
+      },
+      "臀交与摩擦": {
+        evidence: "西装裤粘上亮片 + 浓郁混合香水味",
+        suspicionMod: { lin: 8, xu: -2, zhou: 2 },
+        reactionByPrimary: {
+          lin: "反复贴身摩擦让对方的香水和裙摆亮片牢牢粘在了你的深色裤腿上。",
+          xu: "许柠觉得这种若即若离的摩擦特别暧昧，一直追问你什么时候正式官宣。",
+          zhou: "周蔓整理好裙摆，顺手拍掉你裤腿上的一颗闪片：「别带着这个去见你那位审计师。」"
+        },
+        rashomonAddon: {
+          lin: "【动作引发剧情】林晚从你的西装裤膝盖处捏起一颗细小的银色亮片，对着灯光仔细端详。",
+          xu: "【动作引发剧情】许柠的裙子掉了一排亮片，她笑着说那是留给你的记号。",
+          zhou: "【动作引发剧情】周蔓闻出你身上混杂着两种完全不同档次的女士香水。"
+        }
+      },
+      "手交与自慰": {
+        evidence: "几乎零大件物证，但被对方暗中嫌弃“敷衍/精力透支”",
+        suspicionMod: { lin: 2, xu: 8, zhou: 8 },
+        reactionByPrimary: {
+          lin: "你用极低风险的保守方式草草收场，保住了体液防线，但林晚觉得你今晚心不在焉。",
+          xu: "许柠虽然没多说什么，但明显感觉到你在刻意保持距离、敷衍了事，心里升起一丝怀疑。",
+          zhou: "周蔓一眼看穿你在省体力：「怎么，昨晚在别处把弹药打光了？」"
+        },
+        rashomonAddon: {
+          lin: "【动作引发剧情】林晚觉得你今晚格外克制反常，隐约怀疑你在外面已经“吃饱”了。",
+          xu: "【动作引发剧情】许柠翻着手机叹气：「他怎么连近一点都不肯，是不是对我腻了？」",
+          zhou: "【动作引发剧情】周蔓冷笑：「省着体力回去交差呢？挺会精打细算。」"
+        }
+      }
+    };
 
     const CHARACTERS = {
       lin: { id: "lin", name: "林晚", title: "正牌女友 · 财务审计师", color: "var(--lin)", trait: "熟背发票时间戳、医保流水与抽屉避孕套库存" },
@@ -2095,6 +2279,69 @@
         });
       }
 
+      // 11. 【动作剧情联动】收集全部已勾选的 100 动作库分类
+      const usedExtraCats = {};
+      for (const s of SHARDS) {
+        const list = (state.extraActions && state.extraActions[s.id]) || [];
+        for (const aid of list) {
+          const act = EXTRA_ACTIONS_100.find((x) => x.id === aid);
+          if (!act) continue;
+          if (!usedExtraCats[act.category]) usedExtraCats[act.category] = [];
+          if (!usedExtraCats[act.category].includes(s.id)) usedExtraCats[act.category].push(s.id);
+        }
+      }
+
+      if (usedExtraCats["情趣用品"] && hasTag("sun_2347", "claim_home_alone")) {
+        conflicts.push({
+          code: "物证穿帮：床底陌生磁吸充电线",
+          severity: 18,
+          shards: ["sun_2347", usedExtraCats["情趣用品"][0]],
+          who: ["lin"],
+          desc: "你在多线中使用了情趣用品，床底遗落的磁吸充电线与蓝牙配对记录直接击穿了“独居三天”的谎言。"
+        });
+      }
+
+      if (usedExtraCats["多人及组合行为"] && (hasTag("sun_2347", "claim_home_alone") || hasTag("thu_2110", "claim_hangzhou"))) {
+        conflicts.push({
+          code: "业主群实锤：1402 深夜多人出入",
+          severity: 26,
+          shards: [usedExtraCats["多人及组合行为"][0], "sun_2347"],
+          who: ["lin", "xu", "zhou"],
+          desc: "你玩得太大惊动了整栋楼！小区 480 人业主群正在疯狂讨论 1402 昨晚的多人派对，林晚手机已弹出 99+ 群消息。"
+        });
+      }
+
+      if (usedExtraCats["内射"] && choices["sun_2347"]) {
+        conflicts.push({
+          code: "药房流水：深夜紧急避孕药订单",
+          severity: 20,
+          shards: [usedExtraCats["内射"][0], "sun_2347"],
+          who: ["lin", "xu"],
+          desc: "无防护内射触发了 24 小时药房的紧急避孕药消费记录，财务审计师林晚正在核对这笔 48 元的“私密配送”账单。"
+        });
+      }
+
+      if (usedExtraCats["体位与节奏"] && (hasTag("thu_2110", "claim_sick_weekend") || hasTag("sat_0115", "claim_home_alone"))) {
+        conflicts.push({
+          code: "手环实锤：凌晨心率 162 bpm",
+          severity: 18,
+          shards: [usedExtraCats["体位与节奏"][0], "thu_2110"],
+          who: ["lin"],
+          desc: "你的智能手表同步了凌晨 45 分钟峰值心率 162 的剧烈运动曲线，彻底戳穿了“重感冒卧床休养”的口供。"
+        });
+      }
+
+      if ((usedExtraCats["口交"] || usedExtraCats["口爆与外射"] || usedExtraCats["乳交与足交"]) && hasTag("sun_2347", "claim_home_alone")) {
+        const srcShard = (usedExtraCats["口交"] || usedExtraCats["口爆与外射"] || usedExtraCats["乳交与足交"])[0];
+        conflicts.push({
+          code: "衣物/体表审计：领口唇印与遗落丝袜",
+          severity: 16,
+          shards: [srcShard, "sun_2347"],
+          who: ["lin"],
+          desc: "亲密动作留下的衬衫领口唇釉印、后背抓痕或玄关 40D 丝袜，被林晚在收拾行李时当场抓获。"
+        });
+      }
+
       return conflicts;
     }
 
@@ -2537,6 +2784,22 @@
       for (const c of conflicts) {
         for (const w of c.who) base[w] += Math.round(c.severity * 0.6);
       }
+      // 100 动作库剧情后果对三线警觉度的影响
+      for (const s of SHARDS) {
+        const list = (state.extraActions && state.extraActions[s.id]) || [];
+        const seenCats = new Set();
+        for (const aid of list) {
+          const act = EXTRA_ACTIONS_100.find((x) => x.id === aid);
+          if (!act || seenCats.has(act.category)) continue;
+          seenCats.add(act.category);
+          const eff = CATEGORY_STORY_EFFECTS[act.category];
+          if (eff && eff.suspicionMod) {
+            base.lin += eff.suspicionMod.lin || 0;
+            base.xu += eff.suspicionMod.xu || 0;
+            base.zhou += eff.suspicionMod.zhou || 0;
+          }
+        }
+      }
       // 体力见底引发“临阵疲软”额外起疑
       if (bio.exhausted) { base.lin += 8; base.xu += 10; base.zhou += 10; }
       const editPenalty = state.edits * 3;
@@ -2764,6 +3027,39 @@
         </div>
       `;
 
+
+      // 根据本碎片已选的 100 动作库项目，实时生成剧情后果与罗生门动态追加
+      const selectedCatObjs = [];
+      const seenC = new Set();
+      for (const aid of selectedExtras) {
+        const act = EXTRA_ACTIONS_100.find((x) => x.id === aid);
+        if (act && !seenC.has(act.category)) {
+          seenC.add(act.category);
+          selectedCatObjs.push({ cat: act.category, actName: act.name, eff: CATEGORY_STORY_EFFECTS[act.category] });
+        }
+      }
+
+      const storyConsequenceHtml = selectedCatObjs.length > 0
+        ? `
+          <div class="story-consequence-box">
+            <div class="story-consequence-head">
+              <span>⚡ 你施展的亲密动作已实时改写本段剧情与现场物证</span>
+              <span>已触发 ${selectedCatObjs.length} 条剧情分支</span>
+            </div>
+            ${selectedCatObjs.map(({ cat, actName, eff }) => eff ? `
+              <div class="story-consequence-item">
+                <strong>[${cat} · ${actName}]</strong> ${eff.reactionByPrimary[s.primary] || eff.reactionByPrimary.lin}
+                <span style="font-family:var(--font-mono);font-size:0.72rem;color:var(--stamp-red);display:block;margin-top:2px;">遗留物证 → ${eff.evidence}</span>
+              </div>
+            ` : "").join("")}
+          </div>
+        `
+        : "";
+
+      const rashomonDynamicHtml = selectedCatObjs
+        .map(({ eff }) => eff && eff.rashomonAddon && eff.rashomonAddon[state.activePerspective] ? `<div class="rashomon-dynamic-addon">${eff.rashomonAddon[state.activePerspective]}</div>` : "")
+        .join("");
+
       const stage = document.getElementById("stagePaper");
       stage.innerHTML = `
         <div class="paper-header">
@@ -2805,6 +3101,7 @@
           </div>
 
           ${extraPanelHtml}
+          ${storyConsequenceHtml}
 
           <div class="rashomon-panel">
             <div class="alibi-heading" style="margin-bottom:8px;">
@@ -2825,6 +3122,7 @@
               <div class="rashomon-role"><span>${pChar.name} · ${pChar.title}</span><span>${pChar.trait}</span></div>
               <p class="rashomon-view">${pData.view}</p>
               <p class="rashomon-os"><strong>内心 OS：</strong>「${pData.os}」</p>
+              ${rashomonDynamicHtml}
             </div>
           </div>
         </div>
@@ -3102,6 +3400,15 @@
 
       let ending;
 
+      // 统计 100 动作库触发的专属剧情线
+      const allExtraIds = Object.values(state.extraActions || {}).flat();
+      const allExtraObjs = allExtraIds.map((id) => EXTRA_ACTIONS_100.find((x) => x.id === id)).filter(Boolean);
+      const hasMultiParty = allExtraObjs.some((a) => a.category === "多人及组合行为");
+      const creampieLines = SHARDS.filter((s) => (state.extraActions[s.id] || []).some((id) => {
+        const a = EXTRA_ACTIONS_100.find((x) => x.id === id);
+        return a && a.category === "内射";
+      })).length;
+
       if (bio.overdose) {
         ending = {
           kicker: "结局 08 · 蓝片超载：时间管理大师进急诊",
@@ -3111,6 +3418,28 @@
             "<strong>急诊医生：</strong>「西地那非严禁与硝酸酯/亚硝酸酯（Rush）同服，这人差点把命管理没了。」",
             "<strong>林晚：</strong>「所以他垃圾桶里那半板蓝片，真是用来跑三线马拉松的？」",
             "<strong>周蔓：</strong>「先把医药费结了，下周一的 Q1 终稿我找别人写。」"
+          ]
+        };
+      } else if (hasMultiParty && conflicts.length >= 1) {
+        ending = {
+          kicker: "结局 09 · 业主群热搜第一：1402 深夜派对男主",
+          headline: "你把时间管理玩成了多人团建，480 人的小区业主群连夜帮你上了热搜",
+          lead: "你在高强度亲密动作库里勾选了多人组合项目，彻底击穿了隔音墙与物业监控。周日午夜还没到，你的大名已经传遍整栋楼。",
+          chat: [
+            "<strong>物业管家（业主群）：</strong>「请 1402 业主明天来物业核对一下昨晚的访客登记。」",
+            "<strong>林晚：</strong>「不用核对了，我现在就帮他把东西全扔楼下花坛里。」",
+            "<strong>周蔓：</strong>「同城视频第 3 秒那个背影挺潇洒啊，明天来公司交接一下离职手续。」"
+          ]
+        };
+      } else if (creampieLines >= 2) {
+        ending = {
+          kicker: "结局 10 · 两条杠与报销单：薛定谔的喜当爹",
+          headline: "多线无防护内射大满贯！两周后你同时收到验孕棒照片和报销单",
+          lead: `你在 ${creampieLines} 条不同时间线里都选了高危内射。爽感总分刷到了 ✨${bio.score}，代价是两周后三位女性的账单与化验单同时寄到了你公司前台。`,
+          chat: [
+            "<strong>许柠：</strong>「哥，验孕棒两条杠！我好害怕，你明天带我去产检好不好？」",
+            "<strong>周蔓：</strong>「紧急避孕药 + 体检套餐一共 ¥1,280，已从你这个月项目绩效里直接扣了。」",
+            "<strong>林晚：</strong>「巧了，我也顺便查了一下，你亲情卡买避孕药那天不是说自己在杭州吗？」"
           ]
         };
       } else if (filled < 5) {
