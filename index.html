@@ -1,0 +1,3325 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>不在场证明：周日午夜 · 反线性罗生门 × 病理与药箱版</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --desk: oklch(0.16 0.014 48);
+      --desk-elev: oklch(0.20 0.015 48);
+      --desk-line: oklch(0.30 0.016 50);
+      --paper: oklch(0.95 0.014 82);
+      --paper-warm: oklch(0.91 0.018 78);
+      --paper-edge: oklch(0.82 0.020 75);
+      --ink: oklch(0.21 0.014 48);
+      --ink-muted: oklch(0.46 0.015 52);
+      --desk-text: oklch(0.92 0.012 78);
+      --desk-muted: oklch(0.68 0.014 64);
+
+      --stamp-red: oklch(0.54 0.21 24);
+      --stamp-red-soft: oklch(0.94 0.04 24);
+      --amber: oklch(0.72 0.14 76);
+      --ok-green: oklch(0.52 0.11 154);
+      --med-blue: oklch(0.55 0.15 245);
+      --bio-purple: oklch(0.56 0.16 305);
+
+      --lin: oklch(0.53 0.13 245);
+      --xu: oklch(0.58 0.16 14);
+      --zhou: oklch(0.52 0.11 162);
+
+      --font-serif: "Noto Serif SC", "Songti SC", Georgia, serif;
+      --font-sans: "Noto Sans SC", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--desk);
+      color: var(--desk-text);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    body {
+      background-image:
+        radial-gradient(circle at 18% 8%, oklch(0.25 0.03 65 / 0.42), transparent 44%),
+        radial-gradient(circle at 86% 90%, oklch(0.22 0.025 26 / 0.35), transparent 48%),
+        radial-gradient(oklch(0.32 0.014 55 / 0.35) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 22px 22px;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 13px 22px;
+      background: oklch(0.15 0.014 48 / 0.95);
+      border-bottom: 1px solid var(--desk-line);
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .brand-title {
+      font-family: var(--font-serif);
+      font-weight: 900;
+      font-size: 1.18rem;
+      letter-spacing: 0.04em;
+      color: var(--paper);
+    }
+
+    .brand-tag {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--amber);
+      padding: 2px 7px;
+      border: 1px solid oklch(0.72 0.14 76 / 0.45);
+      border-radius: 3px;
+    }
+
+    .topbar-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .clock-pill {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      padding: 5px 10px;
+      border-radius: 4px;
+      background: var(--desk-elev);
+      border: 1px solid var(--desk-line);
+      color: var(--desk-text);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .clock-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--stamp-red);
+      animation: pulse-dot 1.8s infinite;
+    }
+
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.8); }
+    }
+
+    .btn-ghost {
+      font-size: 0.8rem;
+      padding: 6px 10px;
+      border-radius: 4px;
+      border: 1px solid var(--desk-line);
+      color: var(--desk-muted);
+      transition: all 150ms var(--ease-out);
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--amber);
+      color: var(--paper);
+      background: oklch(0.24 0.02 52);
+    }
+
+    .btn-submit {
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 4px;
+      background: var(--stamp-red);
+      color: var(--paper);
+      letter-spacing: 0.03em;
+      transition: transform 160ms var(--ease-out), filter 160ms var(--ease-out);
+    }
+
+    .btn-submit:hover {
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+    }
+
+    .workspace {
+      max-width: 1520px;
+      margin: 0 auto;
+      padding: 18px 22px 48px;
+      display: grid;
+      grid-template-columns: 280px minmax(0, 1fr) 345px;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .rail-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      gap: 8px;
+    }
+
+    .section-label {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--desk-muted);
+    }
+
+    .filter-row {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .filter-chip {
+      font-size: 0.74rem;
+      padding: 4px 8px;
+      border-radius: 3px;
+      border: 1px solid var(--desk-line);
+      color: var(--desk-muted);
+    }
+
+    .filter-chip.active {
+      background: var(--paper);
+      color: var(--ink);
+      border-color: var(--paper);
+      font-weight: 700;
+    }
+
+    .shard-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .shard-btn {
+      width: 100%;
+      text-align: left;
+      padding: 10px 12px;
+      border-radius: 5px;
+      background: var(--desk-elev);
+      border: 1px solid var(--desk-line);
+      transition: transform 160ms var(--ease-out), border-color 160ms var(--ease-out), background-color 160ms var(--ease-out);
+    }
+
+    .shard-btn:hover {
+      border-color: oklch(0.48 0.02 60);
+      transform: translateX(2px);
+    }
+
+    .shard-btn.active {
+      background: var(--paper);
+      color: var(--ink);
+      border-color: var(--paper);
+    }
+
+    .shard-btn.has-conflict {
+      border-color: var(--stamp-red);
+    }
+
+    .shard-btn.has-conflict:not(.active) {
+      background: oklch(0.21 0.032 26);
+    }
+
+    .shard-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+
+    .shard-time {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      opacity: 0.85;
+    }
+
+    .shard-badge {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      padding: 1px 6px;
+      border-radius: 3px;
+      font-weight: 700;
+    }
+
+    .badge-empty { background: oklch(0.28 0.015 50); color: var(--desk-muted); }
+    .shard-btn.active .badge-empty { background: var(--paper-warm); color: var(--ink-muted); }
+    .badge-filled { background: oklch(0.32 0.07 154); color: oklch(0.92 0.05 154); }
+    .shard-btn.active .badge-filled { background: oklch(0.88 0.05 154); color: oklch(0.30 0.09 154); }
+    .badge-conflict { background: var(--stamp-red); color: var(--paper); }
+
+    .shard-title {
+      font-weight: 700;
+      font-size: 0.88rem;
+      margin-bottom: 3px;
+    }
+
+    .shard-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.72rem;
+      opacity: 0.76;
+    }
+
+    .who-dot {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-weight: 500;
+    }
+
+    .dot-swatch {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    /* 中央舞台 */
+    .stage-paper {
+      background: var(--paper);
+      color: var(--ink);
+      border-radius: 6px;
+      border: 1px solid var(--paper-edge);
+      box-shadow: 0 22px 50px oklch(0.08 0.01 45 / 0.55);
+      overflow: hidden;
+    }
+
+    .paper-header {
+      padding: 18px 22px 15px;
+      background: var(--paper-warm);
+      border-bottom: 1px dashed var(--paper-edge);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .paper-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.73rem;
+      color: var(--ink-muted);
+      margin-bottom: 5px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .paper-title {
+      font-family: var(--font-serif);
+      font-size: 1.4rem;
+      font-weight: 900;
+      margin: 0;
+      line-height: 1.25;
+      color: var(--ink);
+    }
+
+    .stamp-mark {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 5px 9px;
+      border: 2px solid var(--stamp-red);
+      color: var(--stamp-red);
+      border-radius: 3px;
+      transform: rotate(-4deg);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .stamp-mark.safe { border-color: var(--ok-green); color: var(--ok-green); transform: rotate(2deg); }
+    .stamp-mark.pending { border-color: var(--ink-muted); color: var(--ink-muted); transform: rotate(0deg); }
+
+    .paper-body {
+      padding: 20px 22px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .scene-brief {
+      font-size: 0.93rem;
+      color: var(--ink);
+      max-width: 72ch;
+      margin: 0;
+    }
+
+    .incoming-box {
+      background: oklch(0.98 0.008 82);
+      border: 1px solid var(--paper-edge);
+      border-radius: 5px;
+      padding: 13px 15px;
+    }
+
+    .incoming-who {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .incoming-msg {
+      font-size: 0.94rem;
+      margin: 0;
+      color: var(--ink);
+    }
+
+    .receipt-strip {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--paper-edge);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .bio-clue-box {
+      background: oklch(0.95 0.025 305);
+      border: 1px solid oklch(0.78 0.08 305);
+      border-radius: 5px;
+      padding: 10px 13px;
+      font-size: 0.82rem;
+      color: oklch(0.32 0.10 305);
+    }
+
+    .bio-clue-box strong {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      display: block;
+      margin-bottom: 3px;
+    }
+
+    .alibi-heading {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 9px;
+      flex-wrap: wrap;
+    }
+
+    .alibi-heading h3 {
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      margin: 0;
+    }
+
+    .alibi-hint {
+      font-size: 0.75rem;
+      color: var(--ink-muted);
+    }
+
+    .alibi-options {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .alibi-btn {
+      width: 100%;
+      text-align: left;
+      padding: 12px 14px;
+      border-radius: 6px;
+      border: 1px solid var(--paper-edge);
+      background: oklch(0.975 0.009 82);
+      color: var(--ink);
+      transition: all 150ms var(--ease-out);
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .alibi-btn:hover:not(:disabled) {
+      border-color: var(--ink);
+      background: oklch(0.99 0.006 82);
+    }
+
+    .alibi-btn.selected {
+      background: var(--ink);
+      color: var(--paper);
+      border-color: var(--ink);
+    }
+
+    .alibi-btn.locked-fatigue {
+      opacity: 0.56;
+      cursor: not-allowed;
+      background: oklch(0.93 0.01 80);
+      border-style: dashed;
+    }
+
+    .action-icon-box {
+      width: 38px;
+      height: 38px;
+      border-radius: 8px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: 0.95rem;
+      background: var(--paper-warm);
+      border: 1px solid var(--paper-edge);
+      color: var(--ink);
+    }
+
+    .alibi-btn.selected .action-icon-box {
+      background: oklch(0.30 0.02 48);
+      border-color: oklch(0.45 0.03 55);
+      color: var(--amber);
+    }
+
+    .alibi-content {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .alibi-title-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
+    }
+
+    .alibi-action-name {
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    .risk-badge {
+      font-family: var(--font-mono);
+      font-size: 0.67rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 99px;
+    }
+
+    .risk-minimal { background: oklch(0.91 0.04 155); color: oklch(0.34 0.10 155); }
+    .risk-low { background: oklch(0.92 0.04 240); color: oklch(0.34 0.11 240); }
+    .risk-medium { background: oklch(0.92 0.07 78); color: oklch(0.42 0.12 72); }
+    .risk-high { background: oklch(0.92 0.07 24); color: oklch(0.44 0.18 24); }
+
+    .alibi-btn.selected .risk-minimal { background: oklch(0.32 0.08 155); color: oklch(0.90 0.06 155); }
+    .alibi-btn.selected .risk-low { background: oklch(0.32 0.08 240); color: oklch(0.90 0.06 240); }
+    .alibi-btn.selected .risk-medium { background: oklch(0.38 0.09 74); color: oklch(0.92 0.08 78); }
+    .alibi-btn.selected .risk-high { background: oklch(0.44 0.16 24); color: oklch(0.95 0.04 24); }
+
+    .alibi-line {
+      font-size: 0.84rem;
+      font-weight: 500;
+      margin-bottom: 7px;
+      opacity: 0.9;
+    }
+
+    .stat-deltas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 11px;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .delta-urge { color: oklch(0.55 0.18 16); }
+    .delta-anx { color: oklch(0.50 0.16 292); }
+    .delta-score { color: oklch(0.54 0.14 78); }
+    .delta-stam { color: oklch(0.46 0.12 162); }
+
+    .alibi-btn.selected .delta-urge { color: oklch(0.76 0.16 16); }
+    .alibi-btn.selected .delta-anx { color: oklch(0.78 0.14 292); }
+    .alibi-btn.selected .delta-score { color: oklch(0.84 0.14 82); }
+    .alibi-btn.selected .delta-stam { color: oklch(0.76 0.12 162); }
+
+    .alibi-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      font-family: var(--font-mono);
+      font-size: 0.69rem;
+    }
+
+    .tag-pill {
+      padding: 2px 7px;
+      border-radius: 3px;
+      background: var(--paper-warm);
+      color: var(--ink-muted);
+    }
+
+    .tag-pill.risk-hi {
+      background: oklch(0.92 0.05 24);
+      color: oklch(0.42 0.16 24);
+    }
+
+    .tag-pill.stamina-cost {
+      background: oklch(0.92 0.04 245);
+      color: oklch(0.36 0.12 245);
+    }
+
+    .alibi-btn.selected .tag-pill {
+      background: oklch(0.32 0.015 50);
+      color: var(--paper-warm);
+    }
+
+    .rashomon-panel {
+      border-top: 1px dashed var(--paper-edge);
+      padding-top: 16px;
+    }
+
+    .rashomon-tabs {
+      display: flex;
+      gap: 7px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .r-tab {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 4px;
+      border: 1px solid var(--paper-edge);
+      color: var(--ink-muted);
+      background: var(--paper-warm);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .r-tab.active {
+      background: var(--ink);
+      color: var(--paper);
+      border-color: var(--ink);
+    }
+
+    .rashomon-card {
+      background: var(--paper-warm);
+      border: 1px solid var(--paper-edge);
+      border-radius: 5px;
+      padding: 13px 15px;
+    }
+
+    .rashomon-role {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      margin-bottom: 5px;
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .rashomon-view {
+      font-size: 0.89rem;
+      margin: 0 0 8px;
+      color: var(--ink);
+    }
+
+    .rashomon-os {
+      font-size: 0.81rem;
+      color: var(--ink-muted);
+      margin: 0;
+      padding-top: 7px;
+      border-top: 1px dotted var(--paper-edge);
+    }
+
+    .local-conflicts {
+      background: var(--stamp-red-soft);
+      border: 1px solid oklch(0.72 0.14 24);
+      border-radius: 5px;
+      padding: 11px 13px;
+      color: oklch(0.34 0.14 24);
+    }
+
+    .local-conflicts-title {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+
+    .local-conflict-item {
+      font-size: 0.82rem;
+      margin: 4px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .jump-link {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-decoration: underline;
+      color: var(--stamp-red);
+      white-space: nowrap;
+      font-weight: 700;
+    }
+
+    /* 右栏 */
+    .side-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .desk-panel {
+      background: var(--desk-elev);
+      border: 1px solid var(--desk-line);
+      border-radius: 6px;
+      padding: 14px 15px;
+    }
+
+    .meter-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 9px;
+    }
+
+    .meter-row { display: flex; flex-direction: column; gap: 4px; }
+
+    .meter-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 0.8rem;
+    }
+
+    .meter-name { font-weight: 700; display: inline-flex; align-items: center; gap: 6px; }
+    .meter-val { font-family: var(--font-mono); font-size: 0.74rem; color: var(--desk-muted); }
+
+    .meter-track {
+      height: 6px;
+      border-radius: 3px;
+      background: oklch(0.27 0.015 50);
+      overflow: hidden;
+    }
+
+    .meter-fill {
+      height: 100%;
+      border-radius: 3px;
+      transition: width 300ms var(--ease-out);
+    }
+
+    .stats-row {
+      margin-top: 11px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--desk-line);
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 0.73rem;
+      color: var(--desk-muted);
+    }
+
+    /* 随身药箱 */
+    .drug-grid {
+      margin-top: 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .drug-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 10px;
+      border-radius: 4px;
+      background: oklch(0.17 0.014 48);
+      border: 1px solid var(--desk-line);
+    }
+
+    .drug-item.active-drug {
+      border-color: var(--amber);
+      background: oklch(0.22 0.025 65);
+    }
+
+    .drug-info { min-width: 0; }
+    .drug-name { font-size: 0.8rem; font-weight: 700; color: var(--desk-text); }
+    .drug-sub { font-size: 0.7rem; color: var(--desk-muted); line-height: 1.35; }
+
+    .drug-btn {
+      flex-shrink: 0;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 5px 8px;
+      border-radius: 3px;
+      border: 1px solid oklch(0.45 0.06 72);
+      color: var(--amber);
+      background: oklch(0.23 0.02 52);
+    }
+
+    .drug-btn:hover:not(:disabled) {
+      background: var(--amber);
+      color: var(--ink);
+    }
+
+    .drug-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+
+    .active-buffs {
+      margin-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .buff-pill {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      padding: 2px 6px;
+      border-radius: 3px;
+      background: oklch(0.26 0.05 245);
+      color: oklch(0.88 0.06 245);
+      border: 1px solid oklch(0.44 0.1 245);
+    }
+
+    .buff-pill.warn {
+      background: oklch(0.26 0.06 24);
+      color: oklch(0.90 0.08 24);
+      border-color: oklch(0.50 0.15 24);
+    }
+
+    .exposure-list {
+      margin-top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .exposure-row {
+      padding: 7px 9px;
+      border-radius: 4px;
+      background: oklch(0.18 0.02 305);
+      border: 1px solid oklch(0.38 0.09 305);
+      font-size: 0.75rem;
+    }
+
+    .exposure-head {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 700;
+      color: oklch(0.88 0.07 305);
+      margin-bottom: 2px;
+    }
+
+    .conflict-ledger {
+      margin-top: 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-height: 300px;
+      overflow-y: auto;
+    }
+
+    .ledger-empty { font-size: 0.8rem; color: var(--desk-muted); padding: 6px 0; }
+
+    .ledger-card {
+      padding: 9px 10px;
+      border-radius: 4px;
+      background: oklch(0.22 0.036 25);
+      border: 1px solid oklch(0.48 0.16 25);
+      font-size: 0.78rem;
+    }
+
+    .ledger-code {
+      font-family: var(--font-mono);
+      font-size: 0.69rem;
+      color: oklch(0.84 0.14 25);
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    .ledger-desc { color: var(--desk-text); margin-bottom: 6px; line-height: 1.42; }
+    .ledger-jumps { display: flex; gap: 6px; flex-wrap: wrap; }
+
+    .ledger-jump-btn {
+      font-family: var(--font-mono);
+      font-size: 0.69rem;
+      padding: 2px 6px;
+      border-radius: 3px;
+      background: oklch(0.28 0.02 48);
+      color: var(--amber);
+      border: 1px solid oklch(0.42 0.05 60);
+    }
+
+    .ledger-jump-btn:hover { background: var(--amber); color: var(--ink); }
+
+    /* 终局与科普弹窗 */
+    .overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: oklch(0.11 0.014 48 / 0.90);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      overflow-y: auto;
+    }
+
+    .overlay.open { display: flex; }
+
+    .sheet {
+      max-width: 780px;
+      width: 100%;
+      background: var(--paper);
+      color: var(--ink);
+      border-radius: 6px;
+      border: 2px solid var(--ink);
+      padding: 26px 28px;
+      box-shadow: 0 30px 80px oklch(0.05 0.01 45 / 0.7);
+      margin: auto;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+
+    .ending-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--stamp-red);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+
+    .ending-headline {
+      font-family: var(--font-serif);
+      font-size: 1.75rem;
+      font-weight: 900;
+      margin: 0 0 11px;
+      line-height: 1.2;
+    }
+
+    .ending-lead { font-size: 0.95rem; margin: 0 0 16px; color: var(--ink); }
+
+    .ending-chatlog {
+      background: var(--paper-warm);
+      border: 1px solid var(--paper-edge);
+      border-radius: 5px;
+      padding: 13px 15px;
+      margin-bottom: 16px;
+      font-size: 0.86rem;
+    }
+
+    .ending-chatlog p { margin: 5px 0; }
+
+    .ending-audit {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 9px;
+      margin-bottom: 18px;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+    }
+
+    .audit-cell {
+      padding: 9px;
+      border: 1px dashed var(--paper-edge);
+      border-radius: 4px;
+      background: oklch(0.97 0.01 82);
+    }
+
+    .audit-cell strong { display: block; font-size: 1rem; margin-top: 2px; }
+
+    .ending-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .btn-paper-dark {
+      padding: 8px 15px;
+      border-radius: 4px;
+      background: var(--ink);
+      color: var(--paper);
+      font-weight: 700;
+      font-size: 0.84rem;
+    }
+
+    .btn-paper-outline {
+      padding: 8px 15px;
+      border-radius: 4px;
+      border: 1px solid var(--ink);
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 0.84rem;
+    }
+
+    .codex-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.8rem;
+      margin-top: 12px;
+    }
+
+    .codex-table th, .codex-table td {
+      text-align: left;
+      padding: 8px 9px;
+      border-bottom: 1px solid var(--paper-edge);
+      vertical-align: top;
+    }
+
+    .codex-table th {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      background: var(--paper-warm);
+    }
+
+    /* 媒体槽位（立绘 / 现场图 / Live 视频） */
+    .media-stage-row {
+      display: grid;
+      grid-template-columns: 150px minmax(0, 1fr);
+      gap: 14px;
+      align-items: stretch;
+    }
+
+    .media-slot {
+      position: relative;
+      border-radius: 5px;
+      border: 1px dashed var(--paper-edge);
+      background: var(--paper-warm);
+      overflow: hidden;
+      min-height: 170px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 10px;
+      gap: 6px;
+    }
+
+    .media-slot.has-media {
+      border-style: solid;
+      padding: 0;
+      background: oklch(0.14 0.012 48);
+    }
+
+    .media-slot img, .media-slot video {
+      width: 100%;
+      height: 100%;
+      max-height: 240px;
+      object-fit: cover;
+      display: block;
+      cursor: zoom-in;
+    }
+
+    .media-placeholder-title {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .media-placeholder-sub {
+      font-size: 0.69rem;
+      color: var(--ink-muted);
+      line-height: 1.35;
+    }
+
+    .media-toolbar {
+      position: absolute;
+      right: 6px;
+      bottom: 6px;
+      display: flex;
+      gap: 5px;
+      z-index: 5;
+    }
+
+    .media-mini-btn {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 3px;
+      background: oklch(0.16 0.014 48 / 0.86);
+      color: var(--paper);
+      border: 1px solid oklch(0.45 0.02 60);
+    }
+
+    .media-mini-btn:hover {
+      background: var(--amber);
+      color: var(--ink);
+      border-color: var(--amber);
+    }
+
+    .media-manager-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .media-manager-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 9px 11px;
+      border-radius: 4px;
+      background: var(--paper-warm);
+      border: 1px solid var(--paper-edge);
+      font-size: 0.82rem;
+    }
+
+    .lightbox-inner {
+      max-width: min(92vw, 960px);
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .lightbox-inner img, .lightbox-inner video {
+      max-width: 100%;
+      max-height: 80vh;
+      border-radius: 6px;
+      border: 1px solid var(--desk-line);
+      background: oklch(0.12 0.01 48);
+    }
+
+    
+    /* 100 种亲密动作扩展库 */
+    .extra-actions-panel {
+      border-top: 1px dashed var(--paper-edge);
+      padding-top: 16px;
+    }
+
+    .extra-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+
+    .extra-search {
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      padding: 6px 10px;
+      border-radius: 4px;
+      border: 1px solid var(--paper-edge);
+      background: oklch(0.985 0.006 82);
+      color: var(--ink);
+      min-width: 180px;
+    }
+
+    .cat-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .cat-pill {
+      font-size: 0.72rem;
+      padding: 4px 9px;
+      border-radius: 99px;
+      border: 1px solid var(--paper-edge);
+      background: var(--paper-warm);
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    .cat-pill.active {
+      background: var(--ink);
+      color: var(--paper);
+      border-color: var(--ink);
+    }
+
+    .extra-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      max-height: 360px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+
+    .selected-extras-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .selected-extra-chip {
+      font-family: var(--font-mono);
+      font-size: 0.71rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 4px;
+      background: var(--ink);
+      color: var(--amber);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    @media (max-width: 700px) {
+      .extra-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 640px) {
+      .media-stage-row { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 1180px) {
+      .workspace { grid-template-columns: 260px minmax(0, 1fr); }
+      .side-stack { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 780px) {
+      .topbar { padding: 11px 14px; }
+      .workspace { grid-template-columns: 1fr; padding: 14px 14px 36px; }
+      .side-stack { grid-template-columns: 1fr; }
+      .ending-audit { grid-template-columns: repeat(2, 1fr); }
+      .paper-header { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-title">不在场证明：周日午夜</span>
+      <span class="brand-tag">反线性罗生门 · 12种病原体 × 多线药箱版</span>
+    </div>
+    <div class="topbar-controls">
+      <div class="clock-pill">
+        <span class="clock-dot"></span>
+        <span>SUN 23:47 · 碎片 <strong id="filledCount">0</strong>/9 · ✨爽感 <strong id="topScore">0</strong> · ⚡体力 <strong id="topStamina">85</strong>%</span>
+      </div>
+      <button class="btn-ghost" id="btnLiveMode" type="button">Live动态: 开</button>
+      <button class="btn-ghost" id="btnMediaMgr" type="button">添加图片/视频</button>
+      <button class="btn-ghost" id="btnCodex" type="button">12种病原体手册</button>
+      <button class="btn-ghost" id="btnSound" type="button">音效: 开</button>
+      <button class="btn-ghost" id="btnReset" type="button">清空重圆</button>
+      <button class="btn-submit" id="btnJudge" type="button">周日午夜结算</button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- 左栏：乱序时间碎片 -->
+    <aside>
+      <div class="rail-head">
+        <span class="section-label">时间碎片 (可乱序点击)</span>
+        <button class="btn-ghost" id="btnShuffleOrder" type="button" style="padding:3px 8px;font-size:0.71rem;">打乱顺序</button>
+      </div>
+      <div class="filter-row" id="filterRow">
+        <button class="filter-chip active" data-filter="all" type="button">全部 (9)</button>
+        <button class="filter-chip" data-filter="lin" type="button">林晚</button>
+        <button class="filter-chip" data-filter="xu" type="button">许柠</button>
+        <button class="filter-chip" data-filter="zhou" type="button">周蔓</button>
+      </div>
+      <div class="shard-list" id="shardList"></div>
+    </aside>
+
+    <!-- 中央舞台：当前碎片 + 罗生门视角 -->
+    <section class="stage-paper" id="stagePaper" aria-live="polite"></section>
+
+    <!-- 右栏：生理体力 + 随身药箱 + 警觉度 + 红线冲突 -->
+    <aside class="side-stack">
+      <div class="desk-panel">
+        <span class="section-label">生理机能与三线警觉度</span>
+        <div class="meter-list" id="meterList"></div>
+        <div class="active-buffs" id="activeBuffs"></div>
+        <div class="stats-row">
+          <span>改口: <strong id="editCount">0</strong> 次</span>
+          <span>红线: <strong id="conflictCount">0</strong> 处</span>
+          <span>高危暴露: <strong id="exposureCount">0</strong> 项</span>
+        </div>
+      </div>
+
+      <div class="desk-panel">
+        <div class="rail-head" style="margin-bottom:4px;">
+          <span class="section-label">多线随身药箱 (真实副作用与留痕)</span>
+        </div>
+        <div class="drug-grid" id="drugGrid"></div>
+      </div>
+
+      <div class="desk-panel">
+        <div class="rail-head" style="margin-bottom:4px;">
+          <span class="section-label">潜伏暴露监测 (窗口期内测不出)</span>
+        </div>
+        <div class="exposure-list" id="exposureList"></div>
+      </div>
+
+      <div class="desk-panel">
+        <div class="rail-head" style="margin-bottom:4px;">
+          <span class="section-label">跨时间红线冲突账本</span>
+        </div>
+        <div class="conflict-ledger" id="conflictLedger"></div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- 终局结算报纸 -->
+  <div class="overlay" id="endingOverlay" role="dialog" aria-modal="true">
+    <div class="sheet" id="endingSheet"></div>
+  </div>
+
+  <!-- 12 种病原体与药物科普弹窗 -->
+  <div class="overlay" id="codexOverlay" role="dialog" aria-modal="true">
+    <div class="sheet" id="codexSheet"></div>
+  </div>
+
+  <!-- 媒体管理弹窗（自助上传图片/视频，IndexedDB 本地永久保存） -->
+  <div class="overlay" id="mediaOverlay" role="dialog" aria-modal="true">
+    <div class="sheet" id="mediaSheet"></div>
+  </div>
+
+  <!-- 全屏 Lightbox 预览层 -->
+  <div class="overlay" id="lightboxOverlay" role="dialog" aria-modal="true">
+    <div class="lightbox-inner" id="lightboxInner"></div>
+  </div>
+
+  <!-- 隐藏的通用文件选择器 -->
+  <input type="file" id="hiddenMediaInput" accept="image/*,video/mp4,video/webm,video/quicktime" style="display:none" />
+
+  <script>
+    // =========================================================================
+    // 1. 12 种真实病原体档案（窗口期 / 潜伏期 / 传播路径 / 严重度）
+    // =========================================================================
+    const PATHOGENS = {
+      HIV: { id: "HIV", name: "HIV（人类免疫缺陷病毒）", riskType: "fluid", windowDays: 21, incubationDays: 14, curable: false, tier: "chronic_severe", desc: "体液/血液传播。72小时内可启动 PEP 紧急阻断，事前可用 PrEP 将性传播风险降 95%。" },
+      HEPATITIS_B: { id: "HEPATITIS_B", name: "乙型肝炎（HBV）", riskType: "blood", windowDays: 18, incubationDays: 15, curable: false, tier: "chronic_severe", desc: "血液与体液传播，黏膜破损风险高，疫苗是最有效防线。" },
+      SYPHILIS: { id: "SYPHILIS", name: "梅毒（Syphilis）", riskType: "contact", windowDays: 14, incubationDays: 10, curable: true, tier: "moderate_treatable", desc: "皮肤黏膜直接接触硬下疳或二期铜红皮疹传染，避孕套无法完全覆盖周边皮肤。" },
+      HPV: { id: "HPV", name: "HPV（尖锐湿疣/高危型）", riskType: "contact", windowDays: 14, incubationDays: 12, curable: false, tier: "moderate_treatable", desc: "皮肤黏膜摩擦传播，低危型致菜花样疣体，高危型需长期随访。" },
+      HERPES_HSV2: { id: "HERPES_HSV2", name: "生殖器疱疹（HSV-2）", riskType: "contact", windowDays: 10, incubationDays: 5, curable: false, tier: "chronic_severe", desc: "水泡与破溃面直接接触传播，病毒潜伏神经节，熬夜/疲劳时极易复发。" },
+      SCABIES: { id: "SCABIES", name: "疥疮（Scabies）", riskType: "skin_hair", windowDays: 7, incubationDays: 6, curable: true, tier: "mild_curable", desc: "亲密贴身接触或共用床单传播，夜间指缝/腹股沟剧烈瘙痒。" },
+      MYCOPLASMA: { id: "MYCOPLASMA", name: "生殖/解脲支原体", riskType: "mucous", windowDays: 6, incubationDays: 7, curable: true, tier: "mild_curable", desc: "黏膜分泌物传播，常伴尿道刺痛或分泌物异常，需规范抗生素疗程。" },
+      CHLAMYDIA: { id: "CHLAMYDIA", name: "沙眼衣原体", riskType: "mucous", windowDays: 5, incubationDays: 6, curable: true, tier: "mild_curable", desc: "高发隐匿性细菌感染，半数携带者早期无明显症状，极易在多线间静默交叉传播。" },
+      TRICHOMONIASIS: { id: "TRICHOMONIASIS", name: "滴虫病", riskType: "mucous", windowDays: 5, incubationDays: 5, curable: true, tier: "mild_curable", desc: "黏膜直接接触传播，男性常为无症状携带者，容易在伴侣间反复乒乓球式交叉感染。" },
+      GONORRHEA: { id: "GONORRHEA", name: "淋病（Gonorrhea）", riskType: "mucous", windowDays: 4, incubationDays: 3, curable: true, tier: "mild_curable", desc: "窗口期极短（3-4天），急性期可出现排尿灼痛与脓性分泌物。" },
+      CRABS: { id: "CRABS", name: "阴虱（Pubic Lice）", riskType: "skin_hair", windowDays: 2, incubationDays: 2, curable: true, tier: "mild_curable", desc: "体毛与贴身织物接触传播，避孕套完全无法阻挡，但 2 天即可肉眼/检查发现。" },
+      UTI_CANDIDA: { id: "UTI_CANDIDA", name: "尿路感染 / 念珠菌（非经典STI虚惊）", riskType: "minor_non_sti", windowDays: 2, incubationDays: 2, curable: true, tier: "mild_curable", desc: "熬夜、多线频繁亲密或清洁不足引发的菌群失调，常让人吓出冷汗。" }
+    };
+
+    // =========================================================================
+    // 2. 多线男性随身药箱（医用伟哥 / 他达拉非 / 避孕套 / PrEP / PEP / 快检 / Rush）
+    // =========================================================================
+    const DRUGS = [
+      {
+        id: "sildenafil",
+        name: "西地那非（医用伟哥 50mg）",
+        stock: 2,
+        sub: "体力 +45、解除疲软锁；副作用：面红心悸 + 垃圾桶留蓝色铝箔板物证"
+      },
+      {
+        id: "tadalafil",
+        name: "他达拉非（周末长效 20mg）",
+        stock: 1,
+        sub: "全周末体力消耗减半；副作用：医保购药记录同步至林晚亲情账单"
+      },
+      {
+        id: "condom",
+        name: "超薄避孕套（抽屉原装盒）",
+        stock: 3,
+        sub: "启用防护模式：体液/黏膜传播率骤降 88%；但抽屉少套会被审计"
+      },
+      {
+        id: "prep",
+        name: "PrEP 事前阻断片",
+        stock: 1,
+        sub: "HIV 暴露率暴降 95%；对梅毒、淋病、衣原体、疱疹、HPV 无效"
+      },
+      {
+        id: "pep",
+        name: "72h 紧急 PEP 阻断药",
+        stock: 1,
+        sub: "高危暴露后 72 小时内阻断 HIV 定植；副作用：胃肠恶心、体力 -15"
+      },
+      {
+        id: "testkit",
+        name: "七联快检试纸",
+        stock: 2,
+        sub: "立刻自测：仅能检出已过窗口期的病原体（窗口期内呈假阴性）"
+      },
+      {
+        id: "rush",
+        name: "Poppers / Rush",
+        stock: 1,
+        sub: "强行无视疲劳并拉满兴奋；副作用：黏膜充血传染率 ×1.25、刺鼻气味留痕"
+      }
+    ];
+
+    
+    // =========================================================================
+    // 2.5 已导入的 100 种高刺激亲密动作库（10 大分类 + 流行病学风险映射）
+    // =========================================================================
+    const EXTRA_ACTIONS_100 = [{"id":"act_001","seq":1,"category":"口交","name":"口交","en":"oral","icon":"69","riskTier":"medium","urgeDelta":-16,"anxietyDelta":16,"scoreGain":288,"staminaCost":18,"minStamina":18,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","SYPHILIS"]},{"id":"act_002","seq":2,"category":"口交","name":"吮吸阴茎","en":"blowjob","icon":"69","riskTier":"medium","urgeDelta":-15,"anxietyDelta":14,"scoreGain":316,"staminaCost":17,"minStamina":18,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","SYPHILIS"]},{"id":"act_003","seq":3,"category":"口交","name":"舔阴","en":"eating pussy","icon":"69","riskTier":"medium","urgeDelta":-15,"anxietyDelta":15,"scoreGain":274,"staminaCost":17,"minStamina":18,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","SYPHILIS"]},{"id":"act_004","seq":4,"category":"口交","name":"深喉","en":"deep throat","icon":"69","riskTier":"medium","urgeDelta":-14,"anxietyDelta":17,"scoreGain":302,"staminaCost":16,"minStamina":18,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","SYPHILIS"]},{"id":"act_005","seq":5,"category":"口交","name":"双人口交","en":"double blowjob","icon":"69","riskTier":"medium","urgeDelta":-14,"anxietyDelta":14,"scoreGain":260,"staminaCost":16,"minStamina":18,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","SYPHILIS"]},{"id":"act_006","seq":6,"category":"口交","name":"慢速口交","en":"slow blowjob","icon":"69","riskTier":"medium","urgeDelta":-16,"anxietyDelta":16,"scoreGain":288,"staminaCost":18,"minStamina":18,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","SYPHILIS"]},{"id":"act_007","seq":7,"category":"口交","name":"颜面性交","en":"face fuck","icon":"69","riskTier":"medium","urgeDelta":-15,"anxietyDelta":14,"scoreGain":316,"staminaCost":17,"minStamina":18,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","SYPHILIS"]},{"id":"act_008","seq":8,"category":"口交","name":"坐脸","en":"face sitting","icon":"69","riskTier":"medium","urgeDelta":-15,"anxietyDelta":15,"scoreGain":274,"staminaCost":17,"minStamina":18,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","SYPHILIS"]},{"id":"act_009","seq":9,"category":"口交","name":"69式互相口交","en":"69 sex","icon":"69","riskTier":"medium","urgeDelta":-14,"anxietyDelta":17,"scoreGain":302,"staminaCost":16,"minStamina":18,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","SYPHILIS"]},{"id":"act_010","seq":10,"category":"口交","name":"站立69式","en":"standing 69","icon":"69","riskTier":"medium","urgeDelta":-14,"anxietyDelta":14,"scoreGain":260,"staminaCost":16,"minStamina":18,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","SYPHILIS"]},{"id":"act_011","seq":11,"category":"口爆与外射","name":"口爆","en":"cum in mouth","icon":"💧","riskTier":"medium","urgeDelta":-20,"anxietyDelta":18,"scoreGain":338,"staminaCost":20,"minStamina":20,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","HIV"]},{"id":"act_012","seq":12,"category":"口爆与外射","name":"吞精","en":"cum swallow","icon":"💧","riskTier":"medium","urgeDelta":-19,"anxietyDelta":16,"scoreGain":366,"staminaCost":19,"minStamina":20,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","HIV"]},{"id":"act_013","seq":13,"category":"口爆与外射","name":"射入喉咙","en":"cum in throat","icon":"💧","riskTier":"medium","urgeDelta":-19,"anxietyDelta":17,"scoreGain":324,"staminaCost":19,"minStamina":20,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","HIV"]},{"id":"act_014","seq":14,"category":"口爆与外射","name":"深喉吞精","en":"deepthroat swallow","icon":"💧","riskTier":"medium","urgeDelta":-18,"anxietyDelta":19,"scoreGain":352,"staminaCost":18,"minStamina":20,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","HIV"]},{"id":"act_015","seq":15,"category":"口爆与外射","name":"69式口爆","en":"69 cum in mouth","icon":"💧","riskTier":"medium","urgeDelta":-18,"anxietyDelta":16,"scoreGain":310,"staminaCost":18,"minStamina":20,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","HIV"]},{"id":"act_016","seq":16,"category":"口爆与外射","name":"颜射","en":"cum on face","icon":"💧","riskTier":"medium","urgeDelta":-20,"anxietyDelta":18,"scoreGain":338,"staminaCost":20,"minStamina":20,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","HIV"]},{"id":"act_017","seq":17,"category":"口爆与外射","name":"臀射","en":"cum on ass","icon":"💧","riskTier":"medium","urgeDelta":-19,"anxietyDelta":16,"scoreGain":366,"staminaCost":19,"minStamina":20,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","HIV"]},{"id":"act_018","seq":18,"category":"口爆与外射","name":"胸射","en":"cum on tits","icon":"💧","riskTier":"medium","urgeDelta":-19,"anxietyDelta":17,"scoreGain":324,"staminaCost":19,"minStamina":20,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","HIV"]},{"id":"act_019","seq":19,"category":"口爆与外射","name":"足射","en":"cum on feet","icon":"💧","riskTier":"medium","urgeDelta":-18,"anxietyDelta":19,"scoreGain":352,"staminaCost":18,"minStamina":20,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","HIV"]},{"id":"act_020","seq":20,"category":"口爆与外射","name":"多次射精","en":"multiple cumshots","icon":"💧","riskTier":"medium","urgeDelta":-18,"anxietyDelta":16,"scoreGain":310,"staminaCost":18,"minStamina":20,"pathogens":["HERPES_HSV2","GONORRHEA","CHLAMYDIA","HIV"]},{"id":"act_021","seq":21,"category":"内射","name":"内射","en":"creampie","icon":"🔥","riskTier":"high","urgeDelta":-28,"anxietyDelta":26,"scoreGain":508,"staminaCost":28,"minStamina":26,"pathogens":["HIV","CHLAMYDIA","GONORRHEA","SYPHILIS","TRICHOMONIASIS"]},{"id":"act_022","seq":22,"category":"内射","name":"阴道内射","en":"cum inside pussy","icon":"🔥","riskTier":"high","urgeDelta":-27,"anxietyDelta":24,"scoreGain":536,"staminaCost":27,"minStamina":26,"pathogens":["HIV","CHLAMYDIA","GONORRHEA","SYPHILIS","TRICHOMONIASIS"]},{"id":"act_023","seq":23,"category":"内射","name":"肛内射","en":"anal creampie","icon":"🔥","riskTier":"high","urgeDelta":-27,"anxietyDelta":25,"scoreGain":494,"staminaCost":27,"minStamina":26,"pathogens":["HIV","CHLAMYDIA","GONORRHEA","SYPHILIS","TRICHOMONIASIS"]},{"id":"act_024","seq":24,"category":"内射","name":"传教士式内射","en":"missionary creampie","icon":"🔥","riskTier":"high","urgeDelta":-26,"anxietyDelta":27,"scoreGain":522,"staminaCost":26,"minStamina":26,"pathogens":["HIV","CHLAMYDIA","GONORRHEA","SYPHILIS","TRICHOMONIASIS"]},{"id":"act_025","seq":25,"category":"内射","name":"反骑乘内射","en":"reverse cowgirl creampie","icon":"🔥","riskTier":"high","urgeDelta":-26,"anxietyDelta":24,"scoreGain":480,"staminaCost":26,"minStamina":26,"pathogens":["HIV","CHLAMYDIA","GONORRHEA","SYPHILIS","TRICHOMONIASIS"]},{"id":"act_026","seq":26,"category":"内射","name":"侧抱式内射","en":"spooning creampie","icon":"🔥","riskTier":"high","urgeDelta":-28,"anxietyDelta":26,"scoreGain":508,"staminaCost":28,"minStamina":26,"pathogens":["HIV","CHLAMYDIA","GONORRHEA","SYPHILIS","TRICHOMONIASIS"]},{"id":"act_027","seq":27,"category":"内射","name":"双重插入内射","en":"double penetration creampie","icon":"🔥","riskTier":"high","urgeDelta":-27,"anxietyDelta":24,"scoreGain":536,"staminaCost":27,"minStamina":26,"pathogens":["HIV","CHLAMYDIA","GONORRHEA","SYPHILIS","TRICHOMONIASIS"]},{"id":"act_028","seq":28,"category":"内射","name":"多次内射","en":"multiple creampie","icon":"🔥","riskTier":"high","urgeDelta":-27,"anxietyDelta":25,"scoreGain":494,"staminaCost":27,"minStamina":26,"pathogens":["HIV","CHLAMYDIA","GONORRHEA","SYPHILIS","TRICHOMONIASIS"]},{"id":"act_029","seq":29,"category":"内射","name":"多人轮流内射","en":"creampie gangbang","icon":"🔥","riskTier":"high","urgeDelta":-26,"anxietyDelta":27,"scoreGain":522,"staminaCost":26,"minStamina":26,"pathogens":["HIV","CHLAMYDIA","GONORRHEA","SYPHILIS","TRICHOMONIASIS"]},{"id":"act_030","seq":30,"category":"内射","name":"受孕主题内射","en":"breeding creampie","icon":"🔥","riskTier":"high","urgeDelta":-26,"anxietyDelta":24,"scoreGain":480,"staminaCost":26,"minStamina":26,"pathogens":["HIV","CHLAMYDIA","GONORRHEA","SYPHILIS","TRICHOMONIASIS"]},{"id":"act_031","seq":31,"category":"臀交与摩擦","name":"臀交（臀缝摩擦）","en":"ass job","icon":"🍑","riskTier":"low","urgeDelta":-12,"anxietyDelta":10,"scoreGain":213,"staminaCost":16,"minStamina":14,"pathogens":["HPV","HERPES_HSV2","CRABS","SCABIES"]},{"id":"act_032","seq":32,"category":"臀交与摩擦","name":"双人臀交","en":"double assjob","icon":"🍑","riskTier":"low","urgeDelta":-11,"anxietyDelta":8,"scoreGain":241,"staminaCost":15,"minStamina":14,"pathogens":["HPV","HERPES_HSV2","CRABS","SCABIES"]},{"id":"act_033","seq":33,"category":"臀交与摩擦","name":"穿紧身裤臀交","en":"leggings assjob","icon":"🍑","riskTier":"low","urgeDelta":-11,"anxietyDelta":9,"scoreGain":199,"staminaCost":15,"minStamina":14,"pathogens":["HPV","HERPES_HSV2","CRABS","SCABIES"]},{"id":"act_034","seq":34,"category":"臀交与摩擦","name":"臀交射精","en":"assjob cumshot","icon":"🍑","riskTier":"low","urgeDelta":-10,"anxietyDelta":11,"scoreGain":227,"staminaCost":14,"minStamina":14,"pathogens":["HPV","HERPES_HSV2","CRABS","SCABIES"]},{"id":"act_035","seq":35,"category":"臀交与摩擦","name":"臀部磨蹭","en":"ass grinding","icon":"🍑","riskTier":"low","urgeDelta":-10,"anxietyDelta":8,"scoreGain":185,"staminaCost":14,"minStamina":14,"pathogens":["HPV","HERPES_HSV2","CRABS","SCABIES"]},{"id":"act_036","seq":36,"category":"臀交与摩擦","name":"腿交","en":"thighjob","icon":"🍑","riskTier":"low","urgeDelta":-12,"anxietyDelta":10,"scoreGain":213,"staminaCost":16,"minStamina":14,"pathogens":["HPV","HERPES_HSV2","CRABS","SCABIES"]},{"id":"act_037","seq":37,"category":"臀交与摩擦","name":"外阴夹蹭","en":"pussyjob","icon":"🍑","riskTier":"low","urgeDelta":-11,"anxietyDelta":8,"scoreGain":241,"staminaCost":15,"minStamina":14,"pathogens":["HPV","HERPES_HSV2","CRABS","SCABIES"]},{"id":"act_038","seq":38,"category":"臀交与摩擦","name":"在阴茎上抖臀","en":"twerking on dick","icon":"🍑","riskTier":"low","urgeDelta":-11,"anxietyDelta":9,"scoreGain":199,"staminaCost":15,"minStamina":14,"pathogens":["HPV","HERPES_HSV2","CRABS","SCABIES"]},{"id":"act_039","seq":39,"category":"臀交与摩擦","name":"剪刀式互磨","en":"scissoring","icon":"🍑","riskTier":"low","urgeDelta":-10,"anxietyDelta":11,"scoreGain":227,"staminaCost":14,"minStamina":14,"pathogens":["HPV","HERPES_HSV2","CRABS","SCABIES"]},{"id":"act_040","seq":40,"category":"臀交与摩擦","name":"外阴摩擦","en":"tribbing","icon":"🍑","riskTier":"low","urgeDelta":-10,"anxietyDelta":8,"scoreGain":185,"staminaCost":14,"minStamina":14,"pathogens":["HPV","HERPES_HSV2","CRABS","SCABIES"]},{"id":"act_041","seq":41,"category":"肛交与肛门刺激","name":"肛交","en":"anal","icon":"⚡","riskTier":"high","urgeDelta":-26,"anxietyDelta":28,"scoreGain":523,"staminaCost":30,"minStamina":28,"pathogens":["HIV","HEPATITIS_B","SYPHILIS","GONORRHEA","HPV"]},{"id":"act_042","seq":42,"category":"肛交与肛门刺激","name":"初次肛交","en":"first time anal","icon":"⚡","riskTier":"high","urgeDelta":-25,"anxietyDelta":26,"scoreGain":551,"staminaCost":29,"minStamina":28,"pathogens":["HIV","HEPATITIS_B","SYPHILIS","GONORRHEA","HPV"]},{"id":"act_043","seq":43,"category":"肛交与肛门刺激","name":"激烈肛交","en":"rough anal","icon":"⚡","riskTier":"high","urgeDelta":-25,"anxietyDelta":27,"scoreGain":509,"staminaCost":29,"minStamina":28,"pathogens":["HIV","HEPATITIS_B","SYPHILIS","GONORRHEA","HPV"]},{"id":"act_044","seq":44,"category":"肛交与肛门刺激","name":"舔肛","en":"rimjob","icon":"⚡","riskTier":"high","urgeDelta":-24,"anxietyDelta":29,"scoreGain":537,"staminaCost":28,"minStamina":28,"pathogens":["HIV","HEPATITIS_B","SYPHILIS","GONORRHEA","HPV"]},{"id":"act_045","seq":45,"category":"肛交与肛门刺激","name":"女方为男方舔肛","en":"girl rimming guy","icon":"⚡","riskTier":"high","urgeDelta":-24,"anxietyDelta":26,"scoreGain":495,"staminaCost":28,"minStamina":28,"pathogens":["HIV","HEPATITIS_B","SYPHILIS","GONORRHEA","HPV"]},{"id":"act_046","seq":46,"category":"肛交与肛门刺激","name":"三人舔肛","en":"rimming threesome","icon":"⚡","riskTier":"high","urgeDelta":-26,"anxietyDelta":28,"scoreGain":523,"staminaCost":30,"minStamina":28,"pathogens":["HIV","HEPATITIS_B","SYPHILIS","GONORRHEA","HPV"]},{"id":"act_047","seq":47,"category":"肛交与肛门刺激","name":"舔肛并为男方指交","en":"rimming and fingering a guy","icon":"⚡","riskTier":"high","urgeDelta":-25,"anxietyDelta":26,"scoreGain":551,"staminaCost":29,"minStamina":28,"pathogens":["HIV","HEPATITIS_B","SYPHILIS","GONORRHEA","HPV"]},{"id":"act_048","seq":48,"category":"肛交与肛门刺激","name":"前列腺按摩","en":"prostate massage","icon":"⚡","riskTier":"high","urgeDelta":-25,"anxietyDelta":27,"scoreGain":509,"staminaCost":29,"minStamina":28,"pathogens":["HIV","HEPATITIS_B","SYPHILIS","GONORRHEA","HPV"]},{"id":"act_049","seq":49,"category":"肛交与肛门刺激","name":"佩戴式假阴茎反向肛交","en":"pegging","icon":"⚡","riskTier":"high","urgeDelta":-24,"anxietyDelta":29,"scoreGain":537,"staminaCost":28,"minStamina":28,"pathogens":["HIV","HEPATITIS_B","SYPHILIS","GONORRHEA","HPV"]},{"id":"act_050","seq":50,"category":"肛交与肛门刺激","name":"假阴茎肛交","en":"anal dildo","icon":"⚡","riskTier":"high","urgeDelta":-24,"anxietyDelta":26,"scoreGain":495,"staminaCost":28,"minStamina":28,"pathogens":["HIV","HEPATITIS_B","SYPHILIS","GONORRHEA","HPV"]},{"id":"act_051","seq":51,"category":"手交与自慰","name":"手交","en":"handjob","icon":"✋","riskTier":"minimal","urgeDelta":-10,"anxietyDelta":6,"scoreGain":138,"staminaCost":10,"minStamina":0,"pathogens":["UTI_CANDIDA","HPV"]},{"id":"act_052","seq":52,"category":"手交与自慰","name":"快速手交","en":"fast handjob","icon":"✋","riskTier":"minimal","urgeDelta":-9,"anxietyDelta":4,"scoreGain":166,"staminaCost":9,"minStamina":0,"pathogens":["UTI_CANDIDA","HPV"]},{"id":"act_053","seq":53,"category":"手交与自慰","name":"言语挑逗配合手交","en":"dirty talk handjob","icon":"✋","riskTier":"minimal","urgeDelta":-9,"anxietyDelta":5,"scoreGain":124,"staminaCost":9,"minStamina":0,"pathogens":["UTI_CANDIDA","HPV"]},{"id":"act_054","seq":54,"category":"手交与自慰","name":"女主导手交","en":"femdom handjob","icon":"✋","riskTier":"minimal","urgeDelta":-8,"anxietyDelta":7,"scoreGain":152,"staminaCost":8,"minStamina":0,"pathogens":["UTI_CANDIDA","HPV"]},{"id":"act_055","seq":55,"category":"手交与自慰","name":"指交","en":"fingering","icon":"✋","riskTier":"minimal","urgeDelta":-8,"anxietyDelta":4,"scoreGain":110,"staminaCost":8,"minStamina":0,"pathogens":["UTI_CANDIDA","HPV"]},{"id":"act_056","seq":56,"category":"手交与自慰","name":"相互自慰","en":"mutual masturbation","icon":"✋","riskTier":"minimal","urgeDelta":-10,"anxietyDelta":6,"scoreGain":138,"staminaCost":10,"minStamina":0,"pathogens":["UTI_CANDIDA","HPV"]},{"id":"act_057","seq":57,"category":"手交与自慰","name":"男性自慰","en":"male masturbation","icon":"✋","riskTier":"minimal","urgeDelta":-9,"anxietyDelta":4,"scoreGain":166,"staminaCost":9,"minStamina":0,"pathogens":["UTI_CANDIDA","HPV"]},{"id":"act_058","seq":58,"category":"手交与自慰","name":"女性自慰","en":"solo female masturbation","icon":"✋","riskTier":"minimal","urgeDelta":-9,"anxietyDelta":5,"scoreGain":124,"staminaCost":9,"minStamina":0,"pathogens":["UTI_CANDIDA","HPV"]},{"id":"act_059","seq":59,"category":"手交与自慰","name":"自慰潮吹","en":"masturbation squirt","icon":"✋","riskTier":"minimal","urgeDelta":-8,"anxietyDelta":7,"scoreGain":152,"staminaCost":8,"minStamina":0,"pathogens":["UTI_CANDIDA","HPV"]},{"id":"act_060","seq":60,"category":"手交与自慰","name":"乳头自慰","en":"nipple masturbation","icon":"✋","riskTier":"minimal","urgeDelta":-8,"anxietyDelta":4,"scoreGain":110,"staminaCost":8,"minStamina":0,"pathogens":["UTI_CANDIDA","HPV"]},{"id":"act_061","seq":61,"category":"乳交与足交","name":"乳交","en":"titjob","icon":"👠","riskTier":"low","urgeDelta":-13,"anxietyDelta":9,"scoreGain":223,"staminaCost":14,"minStamina":12,"pathogens":["HPV","SCABIES","UTI_CANDIDA"]},{"id":"act_062","seq":62,"category":"乳交与足交","name":"乳交射精","en":"titjob cum","icon":"👠","riskTier":"low","urgeDelta":-12,"anxietyDelta":7,"scoreGain":251,"staminaCost":13,"minStamina":12,"pathogens":["HPV","SCABIES","UTI_CANDIDA"]},{"id":"act_063","seq":63,"category":"乳交与足交","name":"吸吮乳头","en":"nipple sucking","icon":"👠","riskTier":"low","urgeDelta":-12,"anxietyDelta":8,"scoreGain":209,"staminaCost":13,"minStamina":12,"pathogens":["HPV","SCABIES","UTI_CANDIDA"]},{"id":"act_064","seq":64,"category":"乳交与足交","name":"舔乳头","en":"nipple licking","icon":"👠","riskTier":"low","urgeDelta":-11,"anxietyDelta":10,"scoreGain":237,"staminaCost":12,"minStamina":12,"pathogens":["HPV","SCABIES","UTI_CANDIDA"]},{"id":"act_065","seq":65,"category":"乳交与足交","name":"咬乳头","en":"nipple biting","icon":"👠","riskTier":"low","urgeDelta":-11,"anxietyDelta":7,"scoreGain":195,"staminaCost":12,"minStamina":12,"pathogens":["HPV","SCABIES","UTI_CANDIDA"]},{"id":"act_066","seq":66,"category":"乳交与足交","name":"性交时吸吮乳头","en":"nipple sucking while fucking","icon":"👠","riskTier":"low","urgeDelta":-13,"anxietyDelta":9,"scoreGain":223,"staminaCost":14,"minStamina":12,"pathogens":["HPV","SCABIES","UTI_CANDIDA"]},{"id":"act_067","seq":67,"category":"乳交与足交","name":"足交","en":"feetjob","icon":"👠","riskTier":"low","urgeDelta":-12,"anxietyDelta":7,"scoreGain":251,"staminaCost":13,"minStamina":12,"pathogens":["HPV","SCABIES","UTI_CANDIDA"]},{"id":"act_068","seq":68,"category":"乳交与足交","name":"丝袜足交","en":"nylon footjob","icon":"👠","riskTier":"low","urgeDelta":-12,"anxietyDelta":8,"scoreGain":209,"staminaCost":13,"minStamina":12,"pathogens":["HPV","SCABIES","UTI_CANDIDA"]},{"id":"act_069","seq":69,"category":"乳交与足交","name":"穿袜足交","en":"sockjob","icon":"👠","riskTier":"low","urgeDelta":-11,"anxietyDelta":10,"scoreGain":237,"staminaCost":12,"minStamina":12,"pathogens":["HPV","SCABIES","UTI_CANDIDA"]},{"id":"act_070","seq":70,"category":"乳交与足交","name":"双人足交","en":"double footjob","icon":"👠","riskTier":"low","urgeDelta":-11,"anxietyDelta":7,"scoreGain":195,"staminaCost":12,"minStamina":12,"pathogens":["HPV","SCABIES","UTI_CANDIDA"]},{"id":"act_071","seq":71,"category":"体位与节奏","name":"传教士式","en":"missionary","icon":"🛏️","riskTier":"high","urgeDelta":-24,"anxietyDelta":22,"scoreGain":438,"staminaCost":26,"minStamina":24,"pathogens":["CHLAMYDIA","GONORRHEA","MYCOPLASMA","HPV","HIV"]},{"id":"act_072","seq":72,"category":"体位与节奏","name":"后入式","en":"doggystyle","icon":"🛏️","riskTier":"high","urgeDelta":-23,"anxietyDelta":20,"scoreGain":466,"staminaCost":25,"minStamina":24,"pathogens":["CHLAMYDIA","GONORRHEA","MYCOPLASMA","HPV","HIV"]},{"id":"act_073","seq":73,"category":"体位与节奏","name":"女上骑乘式","en":"cowgirl riding","icon":"🛏️","riskTier":"high","urgeDelta":-23,"anxietyDelta":21,"scoreGain":424,"staminaCost":25,"minStamina":24,"pathogens":["CHLAMYDIA","GONORRHEA","MYCOPLASMA","HPV","HIV"]},{"id":"act_074","seq":74,"category":"体位与节奏","name":"反向骑乘式（第一视角）","en":"reverse cowgirl pov","icon":"🛏️","riskTier":"high","urgeDelta":-22,"anxietyDelta":23,"scoreGain":452,"staminaCost":24,"minStamina":24,"pathogens":["CHLAMYDIA","GONORRHEA","MYCOPLASMA","HPV","HIV"]},{"id":"act_075","seq":75,"category":"体位与节奏","name":"亚马逊式","en":"amazon position","icon":"🛏️","riskTier":"high","urgeDelta":-22,"anxietyDelta":20,"scoreGain":410,"staminaCost":24,"minStamina":24,"pathogens":["CHLAMYDIA","GONORRHEA","MYCOPLASMA","HPV","HIV"]},{"id":"act_076","seq":76,"category":"体位与节奏","name":"侧抱后入式","en":"spooning sex","icon":"🛏️","riskTier":"high","urgeDelta":-24,"anxietyDelta":22,"scoreGain":438,"staminaCost":26,"minStamina":24,"pathogens":["CHLAMYDIA","GONORRHEA","MYCOPLASMA","HPV","HIV"]},{"id":"act_077","seq":77,"category":"体位与节奏","name":"侧卧性交","en":"side fuck","icon":"🛏️","riskTier":"high","urgeDelta":-23,"anxietyDelta":20,"scoreGain":466,"staminaCost":25,"minStamina":24,"pathogens":["CHLAMYDIA","GONORRHEA","MYCOPLASMA","HPV","HIV"]},{"id":"act_078","seq":78,"category":"体位与节奏","name":"手交控制高潮","en":"edging handjob","icon":"🛏️","riskTier":"high","urgeDelta":-23,"anxietyDelta":21,"scoreGain":424,"staminaCost":25,"minStamina":24,"pathogens":["CHLAMYDIA","GONORRHEA","MYCOPLASMA","HPV","HIV"]},{"id":"act_079","seq":79,"category":"体位与节奏","name":"激烈后入","en":"hard doggystyle","icon":"🛏️","riskTier":"high","urgeDelta":-22,"anxietyDelta":23,"scoreGain":452,"staminaCost":24,"minStamina":24,"pathogens":["CHLAMYDIA","GONORRHEA","MYCOPLASMA","HPV","HIV"]},{"id":"act_080","seq":80,"category":"体位与节奏","name":"缓慢深插","en":"slow deep fuck","icon":"🛏️","riskTier":"high","urgeDelta":-22,"anxietyDelta":20,"scoreGain":410,"staminaCost":24,"minStamina":24,"pathogens":["CHLAMYDIA","GONORRHEA","MYCOPLASMA","HPV","HIV"]},{"id":"act_081","seq":81,"category":"情趣用品","name":"骑乘假阴茎","en":"dildo ride","icon":"🎛️","riskTier":"medium","urgeDelta":-18,"anxietyDelta":14,"scoreGain":318,"staminaCost":18,"minStamina":16,"pathogens":["TRICHOMONIASIS","MYCOPLASMA","HPV","UTI_CANDIDA"]},{"id":"act_082","seq":82,"category":"情趣用品","name":"假阴茎自慰","en":"dildo masturbation","icon":"🎛️","riskTier":"medium","urgeDelta":-17,"anxietyDelta":12,"scoreGain":346,"staminaCost":17,"minStamina":16,"pathogens":["TRICHOMONIASIS","MYCOPLASMA","HPV","UTI_CANDIDA"]},{"id":"act_083","seq":83,"category":"情趣用品","name":"机器驱动假阴茎","en":"dildo machine","icon":"🎛️","riskTier":"medium","urgeDelta":-17,"anxietyDelta":13,"scoreGain":304,"staminaCost":17,"minStamina":16,"pathogens":["TRICHOMONIASIS","MYCOPLASMA","HPV","UTI_CANDIDA"]},{"id":"act_084","seq":84,"category":"情趣用品","name":"假阴茎辅助双重插入","en":"double penetration dildo","icon":"🎛️","riskTier":"medium","urgeDelta":-16,"anxietyDelta":15,"scoreGain":332,"staminaCost":16,"minStamina":16,"pathogens":["TRICHOMONIASIS","MYCOPLASMA","HPV","UTI_CANDIDA"]},{"id":"act_085","seq":85,"category":"情趣用品","name":"女性间佩戴式假阴茎性交","en":"lesbian strapon","icon":"🎛️","riskTier":"medium","urgeDelta":-16,"anxietyDelta":12,"scoreGain":290,"staminaCost":16,"minStamina":16,"pathogens":["TRICHOMONIASIS","MYCOPLASMA","HPV","UTI_CANDIDA"]},{"id":"act_086","seq":86,"category":"情趣用品","name":"振动器自慰","en":"vibrator masturbation","icon":"🎛️","riskTier":"medium","urgeDelta":-18,"anxietyDelta":14,"scoreGain":318,"staminaCost":18,"minStamina":16,"pathogens":["TRICHOMONIASIS","MYCOPLASMA","HPV","UTI_CANDIDA"]},{"id":"act_087","seq":87,"category":"情趣用品","name":"振动器辅助性交","en":"vibrator sex","icon":"🎛️","riskTier":"medium","urgeDelta":-17,"anxietyDelta":12,"scoreGain":346,"staminaCost":17,"minStamina":16,"pathogens":["TRICHOMONIASIS","MYCOPLASMA","HPV","UTI_CANDIDA"]},{"id":"act_088","seq":88,"category":"情趣用品","name":"振动器刺激潮吹","en":"vibrator squirt","icon":"🎛️","riskTier":"medium","urgeDelta":-17,"anxietyDelta":13,"scoreGain":304,"staminaCost":17,"minStamina":16,"pathogens":["TRICHOMONIASIS","MYCOPLASMA","HPV","UTI_CANDIDA"]},{"id":"act_089","seq":89,"category":"情趣用品","name":"捆绑配合振动器","en":"bondage vibrator","icon":"🎛️","riskTier":"medium","urgeDelta":-16,"anxietyDelta":15,"scoreGain":332,"staminaCost":16,"minStamina":16,"pathogens":["TRICHOMONIASIS","MYCOPLASMA","HPV","UTI_CANDIDA"]},{"id":"act_090","seq":90,"category":"情趣用品","name":"女性间使用振动器","en":"lesbian vibrator","icon":"🎛️","riskTier":"medium","urgeDelta":-16,"anxietyDelta":12,"scoreGain":290,"staminaCost":16,"minStamina":16,"pathogens":["TRICHOMONIASIS","MYCOPLASMA","HPV","UTI_CANDIDA"]},{"id":"act_091","seq":91,"category":"多人及组合行为","name":"三人性交","en":"threesome","icon":"💥","riskTier":"high","urgeDelta":-34,"anxietyDelta":32,"scoreGain":608,"staminaCost":34,"minStamina":32,"pathogens":["HIV","SYPHILIS","GONORRHEA","CHLAMYDIA","HERPES_HSV2","HEPATITIS_B"]},{"id":"act_092","seq":92,"category":"多人及组合行为","name":"多人轮流性交","en":"gangbang","icon":"💥","riskTier":"high","urgeDelta":-33,"anxietyDelta":30,"scoreGain":636,"staminaCost":33,"minStamina":32,"pathogens":["HIV","SYPHILIS","GONORRHEA","CHLAMYDIA","HERPES_HSV2","HEPATITIS_B"]},{"id":"act_093","seq":93,"category":"多人及组合行为","name":"反向多人轮流性交","en":"reverse gangbang","icon":"💥","riskTier":"high","urgeDelta":-33,"anxietyDelta":31,"scoreGain":594,"staminaCost":33,"minStamina":32,"pathogens":["HIV","SYPHILIS","GONORRHEA","CHLAMYDIA","HERPES_HSV2","HEPATITIS_B"]},{"id":"act_094","seq":94,"category":"多人及组合行为","name":"双重插入（素人）","en":"double penetration amateur","icon":"💥","riskTier":"high","urgeDelta":-32,"anxietyDelta":33,"scoreGain":622,"staminaCost":32,"minStamina":32,"pathogens":["HIV","SYPHILIS","GONORRHEA","CHLAMYDIA","HERPES_HSV2","HEPATITIS_B"]},{"id":"act_095","seq":95,"category":"多人及组合行为","name":"双重阴道插入","en":"double vaginal penetration","icon":"💥","riskTier":"high","urgeDelta":-32,"anxietyDelta":30,"scoreGain":580,"staminaCost":32,"minStamina":32,"pathogens":["HIV","SYPHILIS","GONORRHEA","CHLAMYDIA","HERPES_HSV2","HEPATITIS_B"]},{"id":"act_096","seq":96,"category":"多人及组合行为","name":"三重插入","en":"triple penetration","icon":"💥","riskTier":"high","urgeDelta":-34,"anxietyDelta":32,"scoreGain":608,"staminaCost":34,"minStamina":32,"pathogens":["HIV","SYPHILIS","GONORRHEA","CHLAMYDIA","HERPES_HSV2","HEPATITIS_B"]},{"id":"act_097","seq":97,"category":"多人及组合行为","name":"女性间口交","en":"lesbian oral sex","icon":"💥","riskTier":"high","urgeDelta":-33,"anxietyDelta":30,"scoreGain":636,"staminaCost":33,"minStamina":32,"pathogens":["HIV","SYPHILIS","GONORRHEA","CHLAMYDIA","HERPES_HSV2","HEPATITIS_B"]},{"id":"act_098","seq":98,"category":"多人及组合行为","name":"舔阴配合指交","en":"pussy licking and fingering","icon":"💥","riskTier":"high","urgeDelta":-33,"anxietyDelta":31,"scoreGain":594,"staminaCost":33,"minStamina":32,"pathogens":["HIV","SYPHILIS","GONORRHEA","CHLAMYDIA","HERPES_HSV2","HEPATITIS_B"]},{"id":"act_099","seq":99,"category":"多人及组合行为","name":"舔阴至高潮","en":"pussy licking orgasm","icon":"💥","riskTier":"high","urgeDelta":-32,"anxietyDelta":33,"scoreGain":622,"staminaCost":32,"minStamina":32,"pathogens":["HIV","SYPHILIS","GONORRHEA","CHLAMYDIA","HERPES_HSV2","HEPATITIS_B"]},{"id":"act_100","seq":100,"category":"多人及组合行为","name":"指交潮吹","en":"fingering squirt","icon":"💥","riskTier":"high","urgeDelta":-32,"anxietyDelta":30,"scoreGain":580,"staminaCost":32,"minStamina":32,"pathogens":["HIV","SYPHILIS","GONORRHEA","CHLAMYDIA","HERPES_HSV2","HEPATITIS_B"]}];
+    const EXTRA_CATEGORIES = ["全部", ...new Set(EXTRA_ACTIONS_100.map((a) => a.category))];
+
+    const CHARACTERS = {
+      lin: { id: "lin", name: "林晚", title: "正牌女友 · 财务审计师", color: "var(--lin)", trait: "熟背发票时间戳、医保流水与抽屉避孕套库存" },
+      xu: { id: "xu", name: "许柠", title: "同城暧昧学妹 · 摄影系", color: "var(--xu)", trait: "爱发胶片定位；近期隐约携带衣原体与 HSV-2 复发前兆" },
+      zhou: { id: "zhou", name: "周蔓", title: "前任 / 合作甲方总监", color: "var(--zhou)", trait: "掌握共享日历；上月海外团建后有隐匿淋病/梅毒高危史" }
+    };
+
+    // =========================================================================
+    // 3. 九块乱序时间碎片（融入真实体征线索、体力消耗与病原体暴露）
+    // =========================================================================
+    const SHARDS = [
+      {
+        id: "sun_2347",
+        time: "周日 23:47",
+        primary: "lin",
+        title: "玄关香水、垃圾桶与床头柜",
+        location: "你家客厅 1402",
+        brief: "林晚出差落地推开门，先是闻到客厅的柑橘香、看到沙发缝的真丝发圈，接着她顺手拉开床头柜想找充电线，目光扫过你的垃圾桶和药盒。",
+        incoming: "「你这三天不是一个人待着吗？发圈谁的？而且你脸色怎么这么潮红，床头柜怎么动过？」",
+        receipt: ["物证: 米色真丝发圈 x1", "审计项: 床头柜避孕套库存 / 垃圾桶药板", "距离对账: 13 分钟"],
+        bioClue: "【病理风险提醒】如果你在周五/周六已发生无套暴露，今晚若顺势和林晚亲热安抚她，将把潜伏病原体直接交叉传染给正牌女友。",
+        options: [
+          {
+            id: "s9_cat",
+            icon: "🎭",
+            actionName: "装病敷衍 · 蒙混过关",
+            riskTier: "minimal",
+            urgeDelta: 8, anxietyDelta: 6, scoreGain: 48,
+            text: "「邻居借洗手间落下的发圈，我感冒闷汗脸红！今晚太累了早点睡吧。」",
+            tags: ["claim_home_alone", "blame_neighbor"],
+            anchors: ["口径: 独居三天", "避免今晚交叉传染"],
+            staminaCost: 5,
+            suspicion: { lin: 12, xu: 0, zhou: 0 }
+          },
+          {
+            id: "s9_makeup_sex",
+            icon: "69",
+            actionName: "与林晚无套 69 互口安抚",
+            riskTier: "medium",
+            urgeDelta: -16, anxietyDelta: 18, scoreGain: 316,
+            text: "「别胡思乱想啦，过来抱抱！（试图用亲密安抚转移她对垃圾桶和发圈的注意力）」",
+            tags: ["claim_home_alone", "intimate_lin_sun"],
+            anchors: ["高危: 可能交叉传染林晚", "高刺激转移视线"],
+            staminaCost: 22,
+            minStamina: 24,
+            exposure: { partner: "lin", pathogens: ["UTI_CANDIDA"], crossTransmitToLin: true },
+            suspicion: { lin: 4, xu: 0, zhou: 0 }
+          },
+          {
+            id: "s9_zhou_work",
+            icon: "💼",
+            actionName: "甩锅甲方 · 谈工作借口",
+            riskTier: "low",
+            urgeDelta: 4, anxietyDelta: 10, scoreGain: 72,
+            text: "「周总下午来送合同顺便坐了十分钟，发圈是她扎头发落下的。」",
+            tags: ["admit_zhou_visited", "claim_work_only"],
+            anchors: ["口径: 周蔓来过", "定性: 纯谈工作"],
+            staminaCost: 4,
+            suspicion: { lin: 20, xu: 0, zhou: 14 }
+          },
+          {
+            id: "s9_delivery",
+            icon: "✈️",
+            actionName: "硬撑出差 · 甩锅保洁",
+            riskTier: "low",
+            urgeDelta: 6, anxietyDelta: 8, scoreGain: 64,
+            text: "「我刚从杭州出差赶回来，比你早十分钟进门，发圈肯定是保洁阿姨的！」",
+            tags: ["claim_hangzhou", "blame_cleaner"],
+            anchors: ["口径: 刚从杭州回", "推锅: 保洁"],
+            staminaCost: 6,
+            suspicion: { lin: 10, xu: 0, zhou: 0 }
+          }
+        ],
+        perspectives: {
+          lin: {
+            view: "她把登机牌折成方块，余光已经瞟到了垃圾桶边缘露出的半截铝箔或咖啡杯。",
+            os: "他呼吸有点急、耳根发红，要么是刚吃过扩张血管的药，要么就是心虚。"
+          },
+          xu: {
+            view: "许柠在出租车上发语音：「哥，我发圈是不是落你家了？对了，我今晚觉得嘴角有点起小水泡，可能是昨晚吃火锅上火啦～」",
+            os: "（嘴角亮晶晶的小簇水泡，正是 HSV-2 / 疱疹活跃期信号）"
+          },
+          zhou: {
+            view: "周蔓在公寓刷到林晚落地定位，顺手点开自己刚收到的体检提醒短信。",
+            os: "周一上午我要去医院复查分泌物，顺便看看某人还能嘴硬到什么时候。"
+          }
+        }
+      },
+      {
+        id: "fri_2340",
+        time: "周五 23:40",
+        primary: "xu",
+        title: "Livehouse 微醺与嘴角小水泡",
+        location: "工体东门 · 酒吧卡座",
+        brief: "许柠微醺地靠过来碰杯发朋友圈，拍到了你左腕的机械表。暗光下你隐约瞥见她嘴角边有一小簇发亮的小水泡，她笑着说吃火锅上火了。",
+        incoming: "「酒好上头呀，我们今晚去旁边酒店还是直接去你家拍私房胶片？对了照片我发朋友圈啦～」",
+        receipt: ["体征线索: 嘴角亮晶晶水泡 (HSV-2/衣原体警示)", "定位: 工体东门", "暴露风险: 接吻/无套亲密"],
+        bioClue: "【医学线索】嘴角成簇透明小水泡常被误认为“上火”，实为疱疹病毒活跃排毒期；微醺冲动下无套亲密还伴随沙眼衣原体与 HPV 风险。",
+        options: [
+          {
+            id: "s3_delete_safe",
+            icon: "💋",
+            actionName: "隔衣拥抱 · 哄删合照",
+            riskTier: "minimal",
+            urgeDelta: 10, anxietyDelta: 4, scoreGain: 56,
+            text: "「宝贝先把合照删了，今晚太晚了我送你回宿舍，咱俩隔着外套抱抱就好。」",
+            tags: ["at_bar_fri", "suppress_photo", "safe_distance_fri"],
+            anchors: ["哄删照片", "零体液暴露"],
+            staminaCost: 6,
+            suspicion: { lin: 4, xu: 12, zhou: 6 }
+          },
+          {
+            id: "s3_hotel_condom",
+            icon: "🛡️",
+            actionName: "酒店戴套 · 贴身缠绵",
+            riskTier: "low",
+            urgeDelta: -12, anxietyDelta: 10, scoreGain: 210,
+            text: "「先删合照！走，去旁边酒店（全程坚持戴套，尽量避开她嘴角水泡）。」",
+            tags: ["at_bar_fri", "suppress_photo", "used_condom_fri"],
+            anchors: ["戴套降体液风险", "皮肤接触仍存 HSV-2/HPV 隐患"],
+            staminaCost: 18,
+            minStamina: 20,
+            usesCondom: true,
+            exposure: { partner: "xu", pathogens: ["HERPES_HSV2", "HPV", "CHLAMYDIA"], shielded: true },
+            suspicion: { lin: 6, xu: 4, zhou: 6 }
+          },
+          {
+            id: "s3_hotel_69",
+            icon: "69",
+            actionName: "与她无套 69 互口",
+            riskTier: "medium",
+            urgeDelta: -14, anxietyDelta: 16, scoreGain: 316,
+            text: "「先删合照！去酒店先不越线，今晚咱俩微醺互相取悦就好。」",
+            tags: ["at_bar_fri", "suppress_photo", "oral_69_fri"],
+            anchors: ["高刺激互口", "黏膜/疱疹水泡高风险"],
+            staminaCost: 22,
+            minStamina: 22,
+            exposure: { partner: "xu", pathogens: ["HERPES_HSV2", "CHLAMYDIA", "GONORRHEA"], shielded: false },
+            suspicion: { lin: 8, xu: -4, zhou: 6 }
+          },
+          {
+            id: "s3_hotel_raw",
+            icon: "🔥",
+            actionName: "无套通宵 · 彻底放纵",
+            riskTier: "high",
+            urgeDelta: -26, anxietyDelta: 24, scoreGain: 468,
+            text: "「照片别管了，今晚气氛这么好，直接回酒店无套通宵！」",
+            tags: ["at_bar_fri", "public_photo_watch", "raw_sex_fri"],
+            anchors: ["放任发圈穿帮", "高危无套暴露(衣原体/HSV-2/HIV)"],
+            staminaCost: 28,
+            minStamina: 28,
+            exposure: { partner: "xu", pathogens: ["CHLAMYDIA", "HERPES_HSV2", "HPV", "HIV"], shielded: false },
+            suspicion: { lin: 22, xu: -6, zhou: 16 }
+          }
+        ],
+        perspectives: {
+          lin: {
+            view: "林晚在成都酒店刷手机，室友点赞了许柠的酒杯照（若未删）。",
+            os: "那块机械表盘的划痕，怎么跟我去年送他的一模一样？"
+          },
+          xu: {
+            view: "许柠压根没把嘴角那点小水泡当回事，只觉得今晚的霓虹灯格外暧昧。",
+            os: "只要他肯陪我，发不发朋友圈其实都行。"
+          },
+          zhou: {
+            view: "周蔓通过摄影社共同好友看到了那条定位。",
+            os: "半小时前还在钉钉跟我说去杭州，工体什么时候划归西湖区了？"
+          }
+        }
+      },
+      {
+        id: "sat_1420",
+        time: "周六 14:20",
+        primary: "zhou",
+        title: "甲方咖啡厅与“顺路去她公寓”",
+        location: "国贸三期 18F → 朝阳公园",
+        brief: "周蔓推来你的共享日历拆穿了杭州闭门会，随后话锋一转：「下午我公寓没人，要不要顺便去‘复盘’一下去年的旧账？」你在桌上瞥见她包里露出半盒阿奇霉素和妇科洗液。",
+        incoming: "「杭州客户取消了？那正好，跟我回公寓过方案还是在这儿干坐着？」",
+        receipt: ["日历冲突: 标注[杭州闭门会]", "隐蔽体征: 包内半盒阿奇霉素 (淋病/支原体/梅毒警示)"],
+        bioClue: "【医学线索】包中携带阿奇霉素常见于淋病、沙眼衣原体或支原体治疗期；未完成疗程前的无套接触极易引发急性淋病（3-4天即发病）及梅毒/HBV 暴露。",
+        options: [
+          {
+            id: "s5_cancelled_coffee",
+            icon: "☕",
+            actionName: "正经改方案 · 守住防线",
+            riskTier: "minimal",
+            urgeDelta: 8, anxietyDelta: 4, scoreGain: 68,
+            text: "「杭州行程临时取消了，咱俩就在咖啡厅把方案过完，我晚上还有硬仗要打。」",
+            tags: ["in_city_sat", "hangzhou_cancelled"],
+            anchors: ["口径: 行程取消", "零暴露"],
+            staminaCost: 8,
+            suspicion: { lin: 8, xu: 0, zhou: 8 }
+          },
+          {
+            id: "s5_car_quickie",
+            icon: "🚗",
+            actionName: "地库车震 · 午后无套速战",
+            riskTier: "high",
+            urgeDelta: -22, anxietyDelta: 20, scoreGain: 420,
+            text: "「去公寓太显眼了，直接坐你车去地库 B3 角落速战速决！」",
+            tags: ["in_city_sat", "hangzhou_cancelled", "flirt_zhou", "raw_sex_sat_zhou"],
+            anchors: ["高危无套(淋病/梅毒/支原体)", "车震刺激度爆表"],
+            staminaCost: 26,
+            minStamina: 26,
+            exposure: { partner: "zhou", pathogens: ["GONORRHEA", "SYPHILIS", "MYCOPLASMA"], shielded: false },
+            suspicion: { lin: 8, xu: 0, zhou: -2 }
+          },
+          {
+            id: "s5_zhou_apt_raw",
+            icon: "🔥",
+            actionName: "落地镜前无套 · 深入复盘",
+            riskTier: "high",
+            urgeDelta: -28, anxietyDelta: 24, scoreGain: 512,
+            text: "「走，去你公寓深入复盘！（刚熬完周五夜体力告急，但甲方姐姐怎么能拒绝）」",
+            tags: ["in_city_sat", "hangzhou_cancelled", "flirt_zhou", "raw_sex_sat_zhou"],
+            anchors: ["高危无套(淋病/梅毒/支原体/HBV)", "极高体力消耗"],
+            staminaCost: 30,
+            minStamina: 30,
+            exposure: { partner: "zhou", pathogens: ["GONORRHEA", "SYPHILIS", "MYCOPLASMA", "HEPATITIS_B"], shielded: false },
+            suspicion: { lin: 10, xu: 0, zhou: -4 }
+          },
+          {
+            id: "s5_grandma",
+            icon: "🏥",
+            actionName: "外婆急诊 · 极限溜号",
+            riskTier: "minimal",
+            urgeDelta: 4, anxietyDelta: 8, scoreGain: 45,
+            text: "「本来要去杭州的，结果我外婆低血糖进急诊，我退票守到现在，方案线上发你！」",
+            tags: ["in_city_sat", "use_grandma_card", "claim_hospital_er"],
+            anchors: ["口径: 外婆急诊", "高频借口警告"],
+            staminaCost: 5,
+            suspicion: { lin: 6, xu: 0, zhou: 14 }
+          }
+        ],
+        perspectives: {
+          lin: {
+            view: "林晚查了航旅纵横共享行程，发现你根本没买去杭州的票。",
+            os: "连票都没买，看你周日晚上怎么圆。"
+          },
+          xu: {
+            view: "许柠在国贸楼下买盐面包，觉得电梯口那个背影很像你。",
+            os: "他不是说下午在补觉吗？"
+          },
+          zhou: {
+            view: "周蔓把包拉链悄悄拉上，心想自己上周团建后还没复查完呢。",
+            os: "他要是连套都懒得戴就往上冲，那可别怪我没提醒过他。"
+          }
+        }
+      },
+      {
+        id: "thu_2110",
+        time: "周四 21:10",
+        primary: "lin",
+        title: "临行前的“出差”总口径",
+        location: "微信语音 · 林晚登机前",
+        brief: "林晚飞成都审计三天，临登机前要你报备周末安排。这是整个 96 小时所有谎言和药箱审计的第一块多米诺骨牌。",
+        incoming: "「我周日深夜才落地，你这三天老实待着，周末具体什么安排报备一下？」",
+        receipt: ["原始口供锚点", "亲情卡与医保提醒: 开启", "初始体力: 85%"],
+        options: [
+          {
+            id: "s1_hangzhou",
+            text: "「巧了，周总临时派我周五去杭州出差，周日晚上才回。」",
+            tags: ["claim_hangzhou", "blame_zhou_boss"],
+            anchors: ["总口径: 杭州出差"],
+            staminaCost: 2,
+            suspicion: { lin: 4, xu: 0, zhou: 10 }
+          },
+          {
+            id: "s1_home_sick",
+            text: "「我重感冒发烧，周末就窝在家里喝粥睡觉，哪儿都不去。」",
+            tags: ["claim_home_alone", "claim_sick_weekend"],
+            anchors: ["总口径: 在家养病三天"],
+            staminaCost: 2,
+            suspicion: { lin: 4, xu: 0, zhou: 0 }
+          },
+          {
+            id: "s1_overtime",
+            text: "「公司新项目封测，整个周末锁在工位加班，手机经常静音。」",
+            tags: ["claim_overtime", "pre_excuse_mute"],
+            anchors: ["总口径: 通宵加班 + 铺垫静音"],
+            staminaCost: 2,
+            suspicion: { lin: 8, xu: 0, zhou: 8 }
+          }
+        ],
+        perspectives: {
+          lin: {
+            view: "林晚把你的日程记进备忘录，顺手打开了亲情卡消费实时推送。",
+            os: "只要后面每一笔流水、每一句口供都对得上，我就信他。"
+          },
+          xu: {
+            view: "同一秒许柠发来消息：「周末终于没人管你啦，带我去看夜场展嘛！」",
+            os: "他回我比回工作消息还快。"
+          },
+          zhou: {
+            view: "周蔓正在批部门周报，压根没批过你的杭州差旅单。",
+            os: "拿我当出差挡箭牌？你最好祈祷别被我撞见。"
+          }
+        }
+      },
+      {
+        id: "sat_2005",
+        time: "周六 20:05",
+        primary: "xu",
+        title: "双份寿喜锅与带回家过夜",
+        location: "三里屯日料 → 1402 卧室",
+        brief: "你和许柠吃寿喜锅时林晚突然弹来视频，你手忙脚乱按了挂断，还误刷了林晚的亲情卡 ¥368。饭后许柠挽着你的胳膊说今晚想回你家睡。",
+        incoming: "林晚文字质问：「怎么秒挂视频？背景怎么有女生笑声？」（同时许柠正拉着你往出租车走）",
+        receipt: ["支付穿帮: 亲情卡扣款 [三里屯·鹤屋寿喜锅 ¥368]", "体力警告: 连轴转第二天"],
+        bioClue: "【体征/卫生提示】若带许柠回 1402 过夜，床单贴身摩擦除了体液/黏膜风险外，还可能附带阴虱/疥疮或遗留发圈与套盒审计漏洞。",
+        options: [
+          {
+            id: "s6_phone_soup",
+            icon: "🍲",
+            actionName: "手机掉汤 · 送走许柠",
+            riskTier: "minimal",
+            urgeDelta: 10, anxietyDelta: 6, scoreGain: 82,
+            text: "回林晚「跟男同事吃庆功火锅手机差点掉汤里」，同时哄许柠各自回家早点睡。",
+            tags: ["in_city_sat", "claim_colleagues_hotpot", "card_exposed"],
+            anchors: ["口径: 男同事火锅", "送走许柠避免留宿"],
+            staminaCost: 10,
+            suspicion: { lin: 14, xu: 8, zhou: 4 }
+          },
+          {
+            id: "s6_bring_home_condom",
+            icon: "🛡️",
+            actionName: "带回 1402 · 戴套女上位",
+            riskTier: "low",
+            urgeDelta: -14, anxietyDelta: 12, scoreGain: 248,
+            text: "回林晚「跟男同事聚餐」，并把许柠带回 1402 过夜（坚持戴套，体力消耗大）。",
+            tags: ["in_city_sat", "claim_colleagues_hotpot", "used_condom_sat", "xu_stayed_1402"],
+            anchors: ["消耗 1 只套", "皮肤接触仍有阴虱/疥疮/HPV 风险"],
+            staminaCost: 22,
+            minStamina: 24,
+            usesCondom: true,
+            exposure: { partner: "xu", pathogens: ["CRABS", "SCABIES", "HPV", "TRICHOMONIASIS"], shielded: true },
+            suspicion: { lin: 14, xu: -4, zhou: 4 }
+          },
+          {
+            id: "s6_hangzhou_client",
+            icon: "🔥",
+            actionName: "1402 无套通宵 · 硬撑杭州",
+            riskTier: "high",
+            urgeDelta: -26, anxietyDelta: 22, scoreGain: 488,
+            text: "回林晚「在杭州陪客户吃日料」，当晚把许柠带回 1402 无套通宵！",
+            tags: ["claim_hangzhou", "client_dinner_excuse", "raw_sex_sat_xu", "xu_stayed_1402"],
+            anchors: ["口径: 杭州陪客户(穿帮)", "无套高危(滴虫/衣原体/HSV-2/阴虱)"],
+            staminaCost: 30,
+            minStamina: 30,
+            exposure: { partner: "xu", pathogens: ["TRICHOMONIASIS", "CHLAMYDIA", "HERPES_HSV2", "CRABS"], shielded: false },
+            suspicion: { lin: 16, xu: -8, zhou: 10 }
+          },
+          {
+            id: "s6_grandma_canteen",
+            icon: "🏥",
+            actionName: "医院食堂 · 再次召唤外婆",
+            riskTier: "minimal",
+            urgeDelta: 6, anxietyDelta: 10, scoreGain: 42,
+            text: "回林晚「陪外婆在医院食堂喝汤，护士站不让开视频！」",
+            tags: ["use_grandma_card", "claim_hospital_er"],
+            anchors: ["口径: 医院食堂陪外婆", "高频借口警告"],
+            staminaCost: 8,
+            suspicion: { lin: 18, xu: 12, zhou: 0 }
+          }
+        ],
+        perspectives: {
+          lin: {
+            view: "三分钟后银行推送弹窗：「您的亲情卡在 [三里屯·鹤屋寿喜锅] 消费 ¥368.00」。",
+            os: "医院食堂卖 368 的和牛寿喜锅？还是三里屯分院？"
+          },
+          xu: {
+            view: "许柠觉得你有点体力不支，忍不住小声问：「你昨晚没睡好吗？怎么一直在喝水擦汗？」",
+            os: "他是不是太忙太累了呀，我待会给他按按肩。"
+          },
+          zhou: {
+            view: "周蔓散场路过三里屯日料店橱窗，随手拍了一张你的背影。",
+            os: "好一个“硬仗要打”，原来是寿喜锅硬仗。"
+          }
+        }
+      },
+      {
+        id: "sun_0940",
+        time: "周日 09:40",
+        primary: "zhou",
+        title: "早安外卖与备注乌龙",
+        location: "微信 · 醒酒美式订单",
+        brief: "你腰酸背痛地醒来，想给许柠点冰美式，结果手抖点成周蔓的地址，还带了备注：「昨晚折腾太晚了宝贝，醒了喝热的」。",
+        incoming: "周蔓发来小票截图：「谢谢你的热美式和备注。所以，昨晚谁折腾你太晚了？」",
+        receipt: ["外卖单号: #9941", "备注: 昨晚折腾太晚了宝贝", "收货人: 周蔓"],
+        options: [
+          {
+            id: "s7_template",
+            text: "「那是上次测试奶茶营销文案留下的历史备注！外卖 App 自动带出来的！」",
+            tags: ["blame_app_bug", "deny_intimate_sat"],
+            anchors: ["口径: 外卖 App 历史备注 Bug"],
+            staminaCost: 4,
+            suspicion: { lin: 0, xu: 0, zhou: 12 }
+          },
+          {
+            id: "s7_flirt_back",
+            text: "「哪有别人，就是昨晚梦见你没睡好，顺手给你点的，故意写肉麻点逗你。」",
+            tags: ["flirt_zhou", "claim_home_alone"],
+            anchors: ["口径: 反向撩周蔓"],
+            staminaCost: 4,
+            suspicion: { lin: 8, xu: 12, zhou: 8 }
+          },
+          {
+            id: "s7_mom",
+            text: "「本来是给我妈和外婆点的，点错地址了！我家里人都管我叫宝贝我打反了！」",
+            tags: ["use_grandma_card", "absurd_family_excuse"],
+            anchors: ["口径: 给外婆点的", "荒诞度拉满"],
+            staminaCost: 4,
+            suspicion: { lin: 4, xu: 0, zhou: 20 }
+          }
+        ],
+        perspectives: {
+          lin: { view: "林晚在成都机场候机，尚不知情，但周蔓已把截图归档。", os: "（直觉警报持续响起）" },
+          xu: { view: "许柠问你：「我的冰美式怎么还没到呀？」", os: "他怎么对着手机满头大汗？" },
+          zhou: { view: "周蔓把热美式倒进水池，把小票贴在了冰箱门上。", os: "给外婆备注‘昨晚折腾太晚了’？你当我是傻子？" }
+        }
+      },
+      {
+        id: "fri_1930",
+        time: "周五 19:30",
+        primary: "zhou",
+        title: "钉钉已读不回与地铁秒删自拍",
+        location: "10号线地铁站 / 朋友圈",
+        brief: "周蔓在工作群 @ 你交终稿，你在去见许柠的地铁上不小心把自拍发成了「全部可见」十秒钟才删。",
+        incoming: "周蔓私聊：「刚才那条地铁站自拍怎么秒删了？你不是说自己在公司封测加班吗？」",
+        receipt: ["钉钉记录: 未打卡下班", "背景线索: 地铁站周五新展海报"],
+        options: [
+          {
+            id: "s2_subway_hangzhou",
+            text: "「正坐地铁去南站赶去杭州的高铁呢！怕同事以为我摸鱼才秒删。」",
+            tags: ["claim_hangzhou", "in_transit_fri"],
+            anchors: ["口径: 赶去杭州高铁"],
+            staminaCost: 3,
+            suspicion: { lin: 4, xu: 0, zhou: 10 }
+          },
+          {
+            id: "s2_hospital_run",
+            text: "「突然高烧 39 度，正坐地铁去医院挂急诊，不想让你担心才删的。」",
+            tags: ["claim_hospital_er", "claim_sick_weekend"],
+            anchors: ["口径: 发烧去急诊"],
+            staminaCost: 3,
+            suspicion: { lin: 4, xu: 0, zhou: 10 }
+          },
+          {
+            id: "s2_old_photo",
+            text: "「那是上周的存图，我在工位清相册误触发出去的，人还在公司！」",
+            tags: ["claim_overtime", "old_photo_excuse"],
+            anchors: ["口径: 误发旧图 / 人在工位"],
+            staminaCost: 3,
+            suspicion: { lin: 6, xu: 0, zhou: 15 }
+          }
+        ],
+        perspectives: {
+          lin: { view: "林晚刚好错过那十秒，但周蔓已截屏。", os: "他今晚怎么这么安静？" },
+          xu: { view: "许柠在工体地铁口捧着两杯热红酒等你。", os: "他为了见我连工作群都不回！" },
+          zhou: { view: "周蔓放大了背景海报上的「本周五限定开展」。", os: "上周的存图能拍到今天才贴上的海报？" }
+        }
+      },
+      {
+        id: "sat_0115",
+        time: "周六 01:15",
+        primary: "lin",
+        title: "凌晨一点的步数与网易云",
+        location: "微信运动 / 网易云一起听",
+        brief: "微信运动步数飙到 16,842 步，林晚发来截图：你的网易云凌晨还在和别人「一起听」浪漫爵士。",
+        incoming: "「你不是睡了吗？半夜走了一万六千步，还在网易云跟谁一起听《Fly Me to the Moon》？」",
+        receipt: ["微信运动: 16,842 步", "网易云: 一起听在线 42 分钟"],
+        options: [
+          {
+            id: "s4_cat_phone",
+            text: "「手机绑在扫地机器人上测步数玩的！网易云是误点了陌生人随机房！」",
+            tags: ["claim_home_alone", "absurd_tech_excuse"],
+            anchors: ["口径: 扫地机器人刷步数"],
+            staminaCost: 4,
+            suspicion: { lin: 16, xu: 0, zhou: 0 }
+          },
+          {
+            id: "s4_hangzhou_walk",
+            text: "「在杭州西湖边陪客户散步谈完事，客户非拉我听他歌单。」",
+            tags: ["claim_hangzhou", "client_dinner_excuse"],
+            anchors: ["口径: 杭州陪客户散步"],
+            staminaCost: 4,
+            suspicion: { lin: 10, xu: 0, zhou: 8 }
+          },
+          {
+            id: "s4_hospital_pace",
+            text: "「在急诊大厅来回踱步等化验单走出来的步数！听歌是为了缓解头痛！」",
+            tags: ["claim_hospital_er", "claim_sick_weekend"],
+            anchors: ["口径: 急诊等化验单"],
+            staminaCost: 4,
+            suspicion: { lin: 10, xu: 0, zhou: 0 }
+          }
+        ],
+        perspectives: {
+          lin: { view: "林晚点开那个“陌生人”主页，头像是一只橘猫，全是富士胶片。", os: "随机匹配还能精准匹配到同城摄影系女生？" },
+          xu: { view: "许柠看着屏幕弹出「对方已退出房间」。", os: "是不是太晚直接睡着了呀？" },
+          zhou: { view: "周蔓记下了你的凌晨在线时间。", os: "有空听爵士没空改 PPT。" }
+        }
+      },
+      {
+        id: "sun_1600",
+        time: "周日 16:00",
+        primary: "xu",
+        title: "楼下电梯口的“擦肩而过”",
+        location: "你家小区 B 栋大厅",
+        brief: "许柠刚下楼，周蔓正好把车停在门口拿 U 盘，两人在电梯口对视了三秒。",
+        incoming: "许柠微信：「大厅遇到一个气场好强的姐姐，问我是不是从 1402 出来的……我怎么回答呀？」",
+        receipt: ["目击: 许柠与周蔓正面照面", "高危: 即将触发两线合并"],
+        options: [
+          {
+            id: "s8_cousin",
+            text: "「快说你是我表妹来借相机！她是我公司超级八卦的甲方周总！」",
+            tags: ["call_xu_cousin", "admit_zhou_visited"],
+            anchors: ["口径: 许柠=表妹"],
+            staminaCost: 4,
+            suspicion: { lin: 0, xu: 12, zhou: 14 }
+          },
+          {
+            id: "s8_deny_unit",
+            text: "「就说走错楼层了不认识我！千万别承认去过 1402！」",
+            tags: ["deny_xu_visited", "panic_coverup"],
+            anchors: ["口径: 装不认识", "许柠极度委屈"],
+            staminaCost: 4,
+            suspicion: { lin: 0, xu: 24, zhou: 10 }
+          },
+          {
+            id: "s8_photographer",
+            text: "「大方说你是帮我拍租房改造样片的摄影师，顺便夸一句周总气质好！」",
+            tags: ["admit_photographer", "admit_zhou_visited"],
+            anchors: ["口径: 摄影师拍样片"],
+            staminaCost: 4,
+            suspicion: { lin: 4, xu: 10, zhou: 10 }
+          }
+        ],
+        perspectives: {
+          lin: { view: "林晚的飞机还有七小时落地。", os: "（正在机场免税店给你挑领带）" },
+          xu: { view: "许柠看着周蔓意味深长的笑，心里咯噔一下。", os: "他为什么这么怕那个姐姐知道我去过 1402？" },
+          zhou: { view: "周蔓给林晚发了微信：「晚晚，今晚落地有空吗，有个好玩的事跟你对下账。」", os: "今晚让财务审计师亲自来盘点你的库存。" }
+        }
+      }
+    ];
+
+    // =========================================================================
+    // 4. 跨时间罗生门 + 药箱物证 + 病理交叉传染冲突检测引擎
+    // =========================================================================
+    function evaluateConflicts(choices, drugState) {
+      const conflicts = [];
+      const getChoice = (shardId) => {
+        const optId = choices[shardId];
+        if (!optId) return null;
+        const shard = SHARDS.find((s) => s.id === shardId);
+        return shard ? shard.options.find((o) => o.id === optId) : null;
+      };
+      const hasTag = (shardId, tag) => {
+        const c = getChoice(shardId);
+        return c ? c.tags.includes(tag) : false;
+      };
+      const shardsWithTag = (tag) => SHARDS.filter((s) => hasTag(s.id, tag)).map((s) => s.id);
+
+      // 1. 时空瞬移悖论
+      const hzShards = shardsWithTag("claim_hangzhou");
+      const localShards = [
+        ...shardsWithTag("in_city_sat"),
+        ...shardsWithTag("claim_overtime"),
+        ...shardsWithTag("claim_home_alone"),
+        ...shardsWithTag("claim_hospital_er"),
+        ...shardsWithTag("admit_zhou_visited"),
+        ...shardsWithTag("admit_photographer")
+      ];
+      if (hzShards.length > 0 && localShards.length > 0) {
+        const uniqLocal = [...new Set(localShards)].filter((id) => !hzShards.includes(id));
+        if (uniqLocal.length > 0) {
+          conflicts.push({
+            code: "时空瞬移悖论",
+            severity: 20,
+            shards: [hzShards[0], uniqLocal[0]],
+            who: ["lin", "zhou"],
+            desc: `你在「${shardName(hzShards[0])}」咬定自己在杭州，但在「${shardName(uniqLocal[0])}」暴露你人就在本市。`
+          });
+        }
+      }
+
+      // 2. 亲情卡打脸
+      if (hasTag("sat_2005", "claim_hangzhou") || hasTag("sat_2005", "claim_hospital_er")) {
+        conflicts.push({
+          code: "银行流水打脸",
+          severity: 24,
+          shards: ["sat_2005"],
+          who: ["lin"],
+          desc: "亲情卡推送了「三里屯·鹤屋寿喜锅 ¥368」，与你编的杭州/医院食堂完全对不上。"
+        });
+      }
+
+      // 3. 薛定谔的外婆
+      const grandmaShards = shardsWithTag("use_grandma_card");
+      if (grandmaShards.length >= 2) {
+        conflicts.push({
+          code: "薛定谔的外婆",
+          severity: 18,
+          shards: grandmaShards.slice(0, 2),
+          who: ["lin", "zhou", "xu"],
+          desc: `你把「外婆突发状况」当成挡箭牌用了 ${grandmaShards.length} 次，连外婆本人都不知道自己这么忙。`
+        });
+      }
+
+      // 4. 发圈手表穿帮
+      if (hasTag("fri_2340", "public_photo_watch")) {
+        const alibiFri = ["thu_2110", "fri_1930"].find(
+          (id) => hasTag(id, "claim_hangzhou") || hasTag(id, "claim_home_alone") || hasTag(id, "claim_overtime") || hasTag(id, "claim_hospital_er")
+        );
+        if (alibiFri) {
+          conflicts.push({
+            code: "朋友圈机械表穿帮",
+            severity: 22,
+            shards: ["fri_2340", alibiFri],
+            who: ["lin", "zhou"],
+            desc: `许柠的工体碰杯照拍到了你的机械表，直接击穿了你在「${shardName(alibiFri)}」立下的不在场证明。`
+          });
+        }
+      }
+
+      // 5. 1402 客流对账失败
+      if (hasTag("sun_2347", "claim_home_alone") && (hasTag("sun_1600", "admit_zhou_visited") || hasTag("sun_1600", "admit_photographer"))) {
+        conflicts.push({
+          code: "1402 客流对账失败",
+          severity: 18,
+          shards: ["sun_2347", "sun_1600"],
+          who: ["lin", "zhou"],
+          desc: "周日晚上你跟林晚发誓独居三天，但下午 16:00 周蔓和许柠已经在家门口电梯口四目相对。"
+        });
+      }
+
+      // 6. 拿甲方本人当挡箭牌
+      if (hasTag("thu_2110", "blame_zhou_boss") && choices["sat_1420"]) {
+        conflicts.push({
+          code: "拿甲方本人当挡箭牌",
+          severity: 16,
+          shards: ["thu_2110", "sat_1420"],
+          who: ["lin", "zhou"],
+          desc: "周四骗林晚说是「周总派我去杭州」，周六却和周蔓本人在国贸喝手冲。"
+        });
+      }
+
+      // 7. 【新增药箱冲突】西地那非蓝色铝箔板物证
+      if (drugState.used.sildenafil > 0 && hasTag("sun_2347", "claim_home_alone")) {
+        conflicts.push({
+          code: "药盒实锤：西地那非空铝箔",
+          severity: 20,
+          shards: ["sun_2347"],
+          who: ["lin"],
+          desc: `你吃了 ${drugState.used.sildenafil} 片医用伟哥硬撑多线，林晚在垃圾桶里翻出了蓝色铝箔板，问你“一个人独居吃什么西地那非？”`
+        });
+      }
+
+      // 8. 【新增药箱冲突】他达拉非医保亲情账单
+      if (drugState.used.tadalafil > 0 && choices["thu_2110"]) {
+        conflicts.push({
+          code: "医保账单：他达拉非购药记录",
+          severity: 16,
+          shards: ["thu_2110", "sun_2347"],
+          who: ["lin"],
+          desc: "林晚在亲情医保账单里看到了你周五下午买「他达拉非（周末长效药）」的消费记录。"
+        });
+      }
+
+      // 9. 【新增药箱冲突】抽屉避孕套库存审计
+      const condomsBurned =
+        (drugState.used.condom || 0) +
+        (hasTag("fri_2340", "used_condom_fri") ? 1 : 0) +
+        (hasTag("sat_2005", "used_condom_sat") ? 1 : 0);
+      if (condomsBurned > 0 && hasTag("sun_2347", "claim_home_alone")) {
+        conflicts.push({
+          code: "库存审计：床头柜避孕套少了",
+          severity: 18,
+          shards: ["sun_2347"],
+          who: ["lin"],
+          desc: `财务审计师林晚顺手清点了床头柜那盒避孕套，发现比她出差前少了 ${condomsBurned} 只，而你刚发誓三天没出门。`
+        });
+      }
+
+      // 10. 【新增药箱冲突】Rush 刺鼻化学气味
+      if (drugState.used.rush > 0 && choices["sun_2347"]) {
+        conflicts.push({
+          code: "气味穿帮：Rush 亚硝酸酯味",
+          severity: 16,
+          shards: ["sun_2347"],
+          who: ["lin"],
+          desc: "卧室里残留着 Rush 的刺鼻化学挥发味，根本不是普通除味喷雾能盖住的。"
+        });
+      }
+
+      return conflicts;
+    }
+
+    function shardName(id) {
+      const s = SHARDS.find((x) => x.id === id);
+      return s ? `${s.time}·${s.title}` : id;
+    }
+
+    // =========================================================================
+    // 5. 病理暴露与体力结算引擎
+    // =========================================================================
+    function computeBioAndStamina(choices, drugState) {
+      let stamina = 85;
+      let urge = 45;
+      let anxiety = 18;
+      let score = 0;
+      const tadalafilActive = (drugState.used.tadalafil || 0) > 0;
+      const sildenafilUsed = drugState.used.sildenafil || 0;
+      const rushUsed = drugState.used.rush || 0;
+      const pepUsed = drugState.used.pep || 0;
+      const prepActive = (drugState.used.prep || 0) > 0;
+      const condomBuff = (drugState.used.condom || 0) > 0;
+
+      // 药箱体力、欲望、焦虑与爽感倍率加成
+      stamina += sildenafilUsed * 45;
+      urge += sildenafilUsed * 16;
+      if (sildenafilUsed >= 2) stamina -= 20;
+      stamina -= pepUsed * 15;
+      anxiety += pepUsed * 12;
+      stamina += rushUsed * 25;
+      anxiety += rushUsed * 18;
+      const scoreMult = rushUsed > 0 ? 1.6 : 1;
+
+      const exposures = [];
+      let rawCount = 0;
+      let crossInfectedLin = false;
+
+      for (const s of SHARDS) {
+        const opt = s.options.find((o) => o.id === choices[s.id]);
+        if (!opt) continue;
+        const cost = tadalafilActive ? Math.ceil((opt.staminaCost || 0) * 0.5) : (opt.staminaCost || 0);
+        stamina -= cost;
+        urge += opt.urgeDelta ?? 4;
+        anxiety += opt.anxietyDelta ?? 5;
+        score += Math.round((opt.scoreGain ?? 55) * scoreMult);
+
+        // 累加本时间碎片中玩家追加的 100 动作库项目
+        const extras = (state.extraActions && state.extraActions[s.id]) || [];
+        for (const aid of extras) {
+          const act = EXTRA_ACTIONS_100.find((x) => x.id === aid);
+          if (!act) continue;
+          const eCost = tadalafilActive ? Math.ceil(act.staminaCost * 0.5) : act.staminaCost;
+          stamina -= eCost;
+          urge += act.urgeDelta;
+          anxiety += act.anxietyDelta;
+          score += Math.round(act.scoreGain * scoreMult);
+          const shielded = condomBuff;
+          if (!shielded && (act.riskTier === "high" || act.riskTier === "medium")) rawCount++;
+          for (const pid of act.pathogens) {
+            const p = PATHOGENS[pid];
+            if (!p) continue;
+            let risk = shielded
+              ? (p.riskType === "fluid" || p.riskType === "mucous" ? 0.07 : 0.25)
+              : (act.riskTier === "high" ? 0.55 : act.riskTier === "medium" ? 0.36 : 0.18);
+            if (rushUsed > 0 && ["fluid", "blood", "mucous"].includes(p.riskType)) risk *= 1.25;
+            if (prepActive && pid === "HIV") risk *= 0.05;
+            const blockedByPep = pid === "HIV" && pepUsed > 0;
+            if (blockedByPep) risk *= 0.1;
+            exposures.push({
+              pathogenId: pid,
+              source: `${s.time} · ${act.name}`,
+              riskPct: Math.min(95, Math.round(risk * 100)),
+              windowDays: p.windowDays,
+              blockedByPep
+            });
+          }
+        }
+
+        if (opt.exposure) {
+          if (opt.exposure.crossTransmitToLin) {
+            if (exposures.length > 0) crossInfectedLin = true;
+          } else {
+            const shielded = opt.exposure.shielded || condomBuff;
+            if (!shielded) rawCount++;
+            for (const pid of opt.exposure.pathogens) {
+              const p = PATHOGENS[pid];
+              let risk = shielded
+                ? (p.riskType === "fluid" || p.riskType === "mucous" ? 0.06 : 0.24)
+                : (p.riskType === "fluid" ? 0.34 : p.riskType === "blood" ? 0.30 : 0.62);
+              if (rushUsed > 0 && ["fluid", "blood", "mucous"].includes(p.riskType)) risk *= 1.25;
+              if (prepActive && pid === "HIV") risk *= 0.05;
+              const blockedByPep = pid === "HIV" && pepUsed > 0;
+              if (blockedByPep) risk *= 0.1;
+              exposures.push({
+                pathogenId: pid,
+                source: `${s.time} · ${CHARACTERS[opt.exposure.partner].name}`,
+                riskPct: Math.min(95, Math.round(risk * 100)),
+                windowDays: p.windowDays,
+                blockedByPep
+              });
+            }
+          }
+        }
+      }
+
+      // 若玩家未选主口径但已勾选了追加亲密动作，也实时结算
+      for (const s of SHARDS) {
+        if (choices[s.id]) continue;
+        const extras = (state.extraActions && state.extraActions[s.id]) || [];
+        for (const aid of extras) {
+          const act = EXTRA_ACTIONS_100.find((x) => x.id === aid);
+          if (!act) continue;
+          stamina -= tadalafilActive ? Math.ceil(act.staminaCost * 0.5) : act.staminaCost;
+          urge += act.urgeDelta;
+          anxiety += act.anxietyDelta;
+          score += Math.round(act.scoreGain * scoreMult);
+          const shielded = condomBuff;
+          if (!shielded && (act.riskTier === "high" || act.riskTier === "medium")) rawCount++;
+          for (const pid of act.pathogens) {
+            const p = PATHOGENS[pid];
+            if (!p) continue;
+            let risk = shielded
+              ? (p.riskType === "fluid" || p.riskType === "mucous" ? 0.07 : 0.25)
+              : (act.riskTier === "high" ? 0.55 : act.riskTier === "medium" ? 0.36 : 0.18);
+            if (rushUsed > 0 && ["fluid", "blood", "mucous"].includes(p.riskType)) risk *= 1.25;
+            if (prepActive && pid === "HIV") risk *= 0.05;
+            const blockedByPep = pid === "HIV" && pepUsed > 0;
+            if (blockedByPep) risk *= 0.1;
+            exposures.push({
+              pathogenId: pid,
+              source: `${s.time} · ${act.name}`,
+              riskPct: Math.min(95, Math.round(risk * 100)),
+              windowDays: p.windowDays,
+              blockedByPep
+            });
+          }
+        }
+      }
+
+      // 去重合并同类病原体取最高风险
+      const mergedMap = new Map();
+      for (const ex of exposures) {
+        const prev = mergedMap.get(ex.pathogenId);
+        if (!prev || ex.riskPct > prev.riskPct) mergedMap.set(ex.pathogenId, ex);
+      }
+
+      const finalStamina = Math.max(0, Math.min(100, stamina));
+      const overdose = sildenafilUsed >= 2 && rushUsed >= 1;
+      const exhausted = finalStamina < 20;
+
+      return {
+        stamina: finalStamina,
+        urge: Math.max(0, Math.min(100, urge)),
+        anxiety: Math.max(0, Math.min(100, anxiety)),
+        score,
+        exposures: [...mergedMap.values()],
+        rawCount,
+        crossInfectedLin,
+        overdose,
+        exhausted
+      };
+    }
+
+    // =========================================================================
+    // 6. 轻量级 Web Audio 音效
+    // =========================================================================
+    let audioCtx = null;
+    let soundOn = true;
+
+    function playTone(type) {
+      if (!soundOn) return;
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        if (type === "flip") {
+          osc.type = "triangle";
+          osc.frequency.setValueAtTime(240, now);
+          osc.frequency.exponentialRampToValueAtTime(140, now + 0.06);
+          gain.gain.setValueAtTime(0.05, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.07);
+          osc.start(now); osc.stop(now + 0.07);
+        } else if (type === "stamp") {
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(135, now);
+          osc.frequency.exponentialRampToValueAtTime(52, now + 0.11);
+          gain.gain.setValueAtTime(0.13, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.12);
+          osc.start(now); osc.stop(now + 0.12);
+        } else if (type === "pill") {
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(520, now);
+          osc.frequency.exponentialRampToValueAtTime(760, now + 0.09);
+          gain.gain.setValueAtTime(0.07, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.1);
+          osc.start(now); osc.stop(now + 0.1);
+        } else if (type === "alert") {
+          osc.type = "sawtooth";
+          osc.frequency.setValueAtTime(310, now);
+          osc.frequency.setValueAtTime(220, now + 0.08);
+          gain.gain.setValueAtTime(0.05, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.22);
+          osc.start(now); osc.stop(now + 0.22);
+        }
+      } catch (_) {}
+    }
+
+    // =========================================================================
+    // 6.5 自助图片/视频媒体库（IndexedDB 本地持久存储 + 支持图片/MP4自动循环）
+    // =========================================================================
+    const MEDIA_DB_NAME = "alibi_midnight_media_v1";
+    const MEDIA_STORE = "slots";
+    const mediaCache = {}; // { slotKey: { url, mime, name } }
+    let pendingUploadSlot = null;
+    let liveVideoMode = true;
+
+    const DEFAULT_MEDIA = {
+      char_lin: { img: "./media/lin.jpg?v=2", video: "./media/lin_live.mp4?v=2", name: "林晚 · AI 写实动态立绘" },
+      char_xu: { img: "./media/xu.jpg", video: "./media/xu_live.mp4", name: "许柠 · AI 写实动态立绘" },
+      char_zhou: { img: "./media/zhou.jpg?v=2", video: "./media/zhou_live.mp4?v=2", name: "周蔓 · AI 写实动态立绘" }
+    };
+
+    function getEffectiveMedia(slotKey) {
+      if (mediaCache[slotKey]) return { ...mediaCache[slotKey], isCustom: true };
+      const def = DEFAULT_MEDIA[slotKey];
+      if (!def) return null;
+      if (liveVideoMode && def.video) {
+        return { url: def.video, poster: def.img, mime: "video/mp4", name: def.name, isCustom: false };
+      }
+      return { url: def.img, mime: "image/jpeg", name: def.name, isCustom: false };
+    }
+
+    function openMediaDB() {
+      return new Promise((resolve, reject) => {
+        const req = indexedDB.open(MEDIA_DB_NAME, 1);
+        req.onupgradeneeded = () => {
+          if (!req.result.objectStoreNames.contains(MEDIA_STORE)) {
+            req.result.createObjectStore(MEDIA_STORE);
+          }
+        };
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    async function loadAllSavedMedia() {
+      try {
+        const db = await openMediaDB();
+        const tx = db.transaction(MEDIA_STORE, "readonly");
+        const store = tx.objectStore(MEDIA_STORE);
+        const keysReq = store.getAllKeys();
+        keysReq.onsuccess = () => {
+          const keys = keysReq.result || [];
+          if (keys.length === 0) return;
+          let remaining = keys.length;
+          for (const key of keys) {
+            const getReq = store.get(key);
+            getReq.onsuccess = () => {
+              const rec = getReq.result;
+              if (rec && rec.blob) {
+                mediaCache[key] = {
+                  url: URL.createObjectURL(rec.blob),
+                  mime: rec.mime || rec.blob.type || "image/jpeg",
+                  name: rec.name || key
+                };
+              }
+              remaining--;
+              if (remaining === 0) renderAll();
+            };
+          }
+        };
+      } catch (_) {}
+    }
+
+    async function saveMediaSlot(slotKey, file) {
+      if (mediaCache[slotKey] && mediaCache[slotKey].url) {
+        URL.revokeObjectURL(mediaCache[slotKey].url);
+      }
+      mediaCache[slotKey] = {
+        url: URL.createObjectURL(file),
+        mime: file.type || (file.name.endsWith(".mp4") ? "video/mp4" : "image/jpeg"),
+        name: file.name
+      };
+      try {
+        const db = await openMediaDB();
+        const tx = db.transaction(MEDIA_STORE, "readwrite");
+        tx.objectStore(MEDIA_STORE).put({ blob: file, mime: mediaCache[slotKey].mime, name: file.name }, slotKey);
+      } catch (_) {}
+      playTone("stamp");
+      renderAll();
+      if (document.getElementById("mediaOverlay").classList.contains("open")) openMediaManager();
+    }
+
+    async function clearMediaSlot(slotKey) {
+      if (mediaCache[slotKey] && mediaCache[slotKey].url) {
+        URL.revokeObjectURL(mediaCache[slotKey].url);
+      }
+      delete mediaCache[slotKey];
+      try {
+        const db = await openMediaDB();
+        const tx = db.transaction(MEDIA_STORE, "readwrite");
+        tx.objectStore(MEDIA_STORE).delete(slotKey);
+      } catch (_) {}
+      playTone("flip");
+      renderAll();
+      if (document.getElementById("mediaOverlay").classList.contains("open")) openMediaManager();
+    }
+
+    function triggerMediaUpload(slotKey) {
+      pendingUploadSlot = slotKey;
+      const input = document.getElementById("hiddenMediaInput");
+      input.value = "";
+      input.click();
+    }
+
+    function renderMediaSlotHtml(slotKey, title, sub) {
+      const m = getEffectiveMedia(slotKey);
+      if (!m) {
+        return `
+          <div class="media-slot" data-upload-slot="${slotKey}">
+            <div class="media-placeholder-title">${title}</div>
+            <div class="media-placeholder-sub">${sub}</div>
+            <button type="button" class="media-mini-btn" style="position:static;margin-top:4px;" data-upload-btn="${slotKey}">+ 添加图片 / MP4</button>
+          </div>
+        `;
+      }
+      const isVideo = m.mime.startsWith("video/");
+      const tag = isVideo
+        ? `<video src="${m.url}" ${m.poster ? `poster="${m.poster}"` : ""} autoplay loop muted playsinline data-zoom-slot="${slotKey}"></video>`
+        : `<img src="${m.url}" alt="${title}" data-zoom-slot="${slotKey}" />`;
+      return `
+        <div class="media-slot has-media">
+          ${tag}
+          <div class="media-toolbar">
+            <button type="button" class="media-mini-btn" data-upload-btn="${slotKey}">更换</button>
+            ${m.isCustom ? `<button type="button" class="media-mini-btn" data-clear-btn="${slotKey}">恢复默认</button>` : ""}
+          </div>
+        </div>
+      `;
+    }
+
+    function openLightbox(slotKey) {
+      const m = getEffectiveMedia(slotKey);
+      if (!m) return;
+      const isVideo = m.mime.startsWith("video/");
+      const inner = document.getElementById("lightboxInner");
+      inner.innerHTML = `
+        ${isVideo ? `<video src="${m.url}" ${m.poster ? `poster="${m.poster}"` : ""} controls autoplay loop playsinline></video>` : `<img src="${m.url}" alt="预览" />`}
+        <button type="button" class="btn-ghost" id="btnCloseLightbox" style="background:var(--desk-elev);color:var(--paper);">关闭全屏预览</button>
+      `;
+      document.getElementById("lightboxOverlay").classList.add("open");
+      document.getElementById("btnCloseLightbox").addEventListener("click", () => {
+        document.getElementById("lightboxOverlay").classList.remove("open");
+      });
+    }
+
+    function openMediaManager() {
+      const slots = [
+        ...Object.values(CHARACTERS).map((c) => ({ key: `char_${c.id}`, label: `角色立绘 · ${c.name}（${c.title}）` })),
+        ...SHARDS.map((s) => ({ key: `scene_${s.id}`, label: `现场图/视频 · ${s.time} ${s.title}` }))
+      ];
+      const sheet = document.getElementById("mediaSheet");
+      sheet.innerHTML = `
+        <div class="ending-kicker">本地媒体库 · 支持图片 (JPG/PNG/WebP/GIF) 与视频 (MP4/WebM)</div>
+        <h2 class="ending-headline" style="font-size:1.4rem;">自助添加角色立绘与现场图片/视频</h2>
+        <p class="ending-lead" style="font-size:0.84rem;margin-bottom:10px;">
+          直接点击右侧按钮选择你电脑里的图片或 MP4 短视频即可生效。所有文件仅保存在你当前浏览器的本地 IndexedDB 中，刷新页面不会丢失，也无需上传服务器。
+        </p>
+        <div class="media-manager-list">
+          ${slots
+            .map((sl) => {
+              const m = mediaCache[sl.key];
+              return `
+                <div class="media-manager-row">
+                  <div>
+                    <strong>${sl.label}</strong>
+                    <div style="font-family:var(--font-mono);font-size:0.71rem;color:var(--ink-muted);">
+                      ${m ? `已绑定: ${m.name}` : "未绑定（点击右侧添加）"}
+                    </div>
+                  </div>
+                  <div style="display:flex;gap:6px;flex-shrink:0;">
+                    <button type="button" class="btn-paper-dark" style="padding:5px 10px;font-size:0.75rem;" data-mgr-upload="${sl.key}">${m ? "更换" : "选择文件"}</button>
+                    ${m ? `<button type="button" class="btn-paper-outline" style="padding:5px 9px;font-size:0.75rem;" data-mgr-clear="${sl.key}">清除</button>` : ""}
+                  </div>
+                </div>
+              `;
+            })
+            .join("")}
+        </div>
+        <div class="ending-actions" style="margin-top:16px;">
+          <button type="button" class="btn-paper-dark" id="btnCloseMediaMgr">完成并返回</button>
+        </div>
+      `;
+      document.getElementById("mediaOverlay").classList.add("open");
+      sheet.querySelectorAll("[data-mgr-upload]").forEach((b) =>
+        b.addEventListener("click", () => triggerMediaUpload(b.dataset.mgrUpload))
+      );
+      sheet.querySelectorAll("[data-mgr-clear]").forEach((b) =>
+        b.addEventListener("click", () => clearMediaSlot(b.dataset.mgrClear))
+      );
+      document.getElementById("btnCloseMediaMgr").addEventListener("click", () => {
+        document.getElementById("mediaOverlay").classList.remove("open");
+      });
+    }
+
+    // =========================================================================
+    // 7. 应用状态与渲染
+    // =========================================================================
+    const state = {
+      order: SHARDS.map((s) => s.id),
+      activeShardId: "sun_2347",
+      activePerspective: "lin",
+      filter: "all",
+      choices: {},
+      extraActions: {}, // { shardId: [act_001, ...] }
+      extraOpen: false,
+      extraCat: "全部",
+      extraSearch: "",
+      edits: 0,
+      drugState: {
+        used: { sildenafil: 0, tadalafil: 0, condom: 0, prep: 0, pep: 0, testkit: 0, rush: 0 },
+        lastTestResult: null
+      }
+    };
+
+    function computeSuspicion(conflicts, bio) {
+      const base = { lin: 10, xu: 8, zhou: 10 };
+      for (const s of SHARDS) {
+        const opt = s.options.find((o) => o.id === state.choices[s.id]);
+        if (!opt) continue;
+        base.lin += opt.suspicion.lin || 0;
+        base.xu += opt.suspicion.xu || 0;
+        base.zhou += opt.suspicion.zhou || 0;
+      }
+      for (const c of conflicts) {
+        for (const w of c.who) base[w] += Math.round(c.severity * 0.6);
+      }
+      // 体力见底引发“临阵疲软”额外起疑
+      if (bio.exhausted) { base.lin += 8; base.xu += 10; base.zhou += 10; }
+      const editPenalty = state.edits * 3;
+      return {
+        lin: Math.max(0, Math.min(100, base.lin + editPenalty)),
+        xu: Math.max(0, Math.min(100, base.xu + editPenalty)),
+        zhou: Math.max(0, Math.min(100, base.zhou + editPenalty))
+      };
+    }
+
+    function renderAll() {
+      const conflicts = evaluateConflicts(state.choices, state.drugState);
+      const bio = computeBioAndStamina(state.choices, state.drugState);
+      const suspicion = computeSuspicion(conflicts, bio);
+      const filled = Object.keys(state.choices).length;
+
+      document.getElementById("filledCount").textContent = filled;
+      document.getElementById("topScore").textContent = bio.score;
+      document.getElementById("topStamina").textContent = bio.stamina;
+      document.getElementById("editCount").textContent = state.edits;
+      document.getElementById("conflictCount").textContent = conflicts.length;
+      document.getElementById("exposureCount").textContent = bio.exposures.length;
+
+      renderShardList(conflicts);
+      renderStage(conflicts, bio);
+      renderMeters(suspicion, bio);
+      renderDrugs(bio);
+      renderExposures(bio);
+      renderLedger(conflicts);
+    }
+
+    function renderShardList(conflicts) {
+      const container = document.getElementById("shardList");
+      container.innerHTML = "";
+      const conflictSet = new Set();
+      conflicts.forEach((c) => c.shards.forEach((id) => conflictSet.add(id)));
+
+      const orderedShards = state.order
+        .map((id) => SHARDS.find((s) => s.id === id))
+        .filter((s) => state.filter === "all" || s.primary === state.filter);
+
+      for (const s of orderedShards) {
+        const isActive = s.id === state.activeShardId;
+        const isFilled = Boolean(state.choices[s.id]);
+        const hasConflict = conflictSet.has(s.id);
+        const char = CHARACTERS[s.primary];
+
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `shard-btn${isActive ? " active" : ""}${hasConflict ? " has-conflict" : ""}`;
+
+        let badgeHtml = `<span class="shard-badge badge-empty">待圆谎</span>`;
+        if (hasConflict) badgeHtml = `<span class="shard-badge badge-conflict">红线冲突</span>`;
+        else if (isFilled) badgeHtml = `<span class="shard-badge badge-filled">已立口径</span>`;
+
+        btn.innerHTML = `
+          <div class="shard-top">
+            <span class="shard-time">${s.time}</span>
+            ${badgeHtml}
+          </div>
+          <div class="shard-title">${s.title}</div>
+          <div class="shard-meta">
+            <span class="who-dot"><span class="dot-swatch" style="background:${char.color}"></span>${char.name}</span>
+            <span>${s.location}</span>
+          </div>
+        `;
+        btn.addEventListener("click", () => {
+          state.activeShardId = s.id;
+          state.activePerspective = s.primary;
+          playTone("flip");
+          renderAll();
+        });
+        container.appendChild(btn);
+      }
+    }
+
+    function renderStage(conflicts, bio) {
+      const s = SHARDS.find((x) => x.id === state.activeShardId) || SHARDS[0];
+      const char = CHARACTERS[s.primary];
+      const selectedId = state.choices[s.id];
+      const localConflicts = conflicts.filter((c) => c.shards.includes(s.id));
+
+      let stampHtml = `<div class="stamp-mark pending">尚未编造口径</div>`;
+      if (localConflicts.length > 0) stampHtml = `<div class="stamp-mark">穿帮 · ${localConflicts.length} 处红线</div>`;
+      else if (selectedId) stampHtml = `<div class="stamp-mark safe">暂未穿帮</div>`;
+
+      const riskLabelMap = {
+        minimal: { text: "极低风险", cls: "risk-minimal" },
+        low: { text: "低风险", cls: "risk-low" },
+        medium: { text: "中等风险", cls: "risk-medium" },
+        high: { text: "高危无套", cls: "risk-high" }
+      };
+      const rushMult = state.drugState.used.rush > 0 ? 1.6 : 1;
+      const tadaMult = state.drugState.used.tadalafil > 0 ? 0.5 : 1;
+
+      const optionsHtml = s.options
+        .map((opt) => {
+          const isSel = opt.id === selectedId;
+          const lockedByFatigue = opt.minStamina && bio.stamina < opt.minStamina && !isSel && (state.drugState.used.rush === 0);
+          const tier = riskLabelMap[opt.riskTier || "minimal"];
+          const uDelta = opt.urgeDelta ?? 4;
+          const aDelta = opt.anxietyDelta ?? 5;
+          const sGain = Math.round((opt.scoreGain ?? 55) * rushMult);
+          const stCost = Math.ceil((opt.staminaCost ?? 4) * tadaMult);
+          const icon = lockedByFatigue ? "🔒" : (opt.icon || "💬");
+          const title = lockedByFatigue ? "体力不足 · 未知高强度选项" : (opt.actionName || opt.anchors[0] || "圆谎策略");
+
+          return `
+            <button type="button" class="alibi-btn${isSel ? " selected" : ""}${lockedByFatigue ? " locked-fatigue" : ""}" data-opt="${opt.id}" ${lockedByFatigue ? "disabled" : ""}>
+              <div class="action-icon-box">${icon}</div>
+              <div class="alibi-content">
+                <div class="alibi-title-row">
+                  <span class="alibi-action-name">${title}</span>
+                  <span class="risk-badge ${tier.cls}">${tier.text}</span>
+                </div>
+                <div class="alibi-line">${lockedByFatigue ? `需要体力 ≥ ${opt.minStamina}%（请去右侧随身药箱服用西地那非/伟哥或 Rush 解锁）` : opt.text}</div>
+                <div class="stat-deltas">
+                  <span class="delta-urge">🔥 ${uDelta >= 0 ? "+" : ""}${uDelta}%</span>
+                  <span class="delta-anx">💓 ${aDelta >= 0 ? "+" : ""}${aDelta}%</span>
+                  <span class="delta-score">✨ +${sGain}</span>
+                  <span class="delta-stam">⚡ -${stCost}</span>
+                </div>
+                <div class="alibi-tags">
+                  ${opt.anchors.map((a) => `<span class="tag-pill${a.includes("高危") ? " risk-hi" : ""}">${a}</span>`).join("")}
+                </div>
+              </div>
+            </button>
+          `;
+        })
+        .join("");
+
+      const pChar = CHARACTERS[state.activePerspective];
+      const pData = s.perspectives[state.activePerspective];
+
+      const localConflictHtml = localConflicts.length
+        ? `
+          <div class="local-conflicts">
+            <div class="local-conflicts-title">检测到与本碎片直接碰撞的逻辑/物证漏洞：</div>
+            ${localConflicts
+              .map((c) => {
+                const otherId = c.shards.find((id) => id !== s.id);
+                const jumpHtml = otherId
+                  ? `<button type="button" class="jump-link" data-jump="${otherId}">跳去改「${shardName(otherId)}」</button>`
+                  : "";
+                return `<div class="local-conflict-item"><span><strong>[${c.code}]</strong> ${c.desc}</span>${jumpHtml}</div>`;
+              })
+              .join("")}
+          </div>
+        `
+        : "";
+
+      const bioClueHtml = s.bioClue
+        ? `<div class="bio-clue-box"><strong>流行病学体征与交叉风险观察</strong>${s.bioClue}</div>`
+        : "";
+
+
+      const selectedExtras = state.extraActions[s.id] || [];
+      const filteredExtras = EXTRA_ACTIONS_100.filter((a) => {
+        if (state.extraCat !== "全部" && a.category !== state.extraCat) return false;
+        if (state.extraSearch.trim()) {
+          const q = state.extraSearch.trim().toLowerCase();
+          return a.name.toLowerCase().includes(q) || a.en.toLowerCase().includes(q) || a.category.toLowerCase().includes(q);
+        }
+        return true;
+      });
+
+      const extraPanelHtml = `
+        <div class="extra-actions-panel">
+          <div class="extra-bar">
+            <div>
+              <h3 style="font-family:var(--font-serif);font-size:0.98rem;margin:0;">🔥 追加高刺激亲密动作库（已导入 ${EXTRA_ACTIONS_100.length} 种）</h3>
+              <span class="alibi-hint">可自由叠加到当前时间碎片，实时结算四维数值、体力锁与 12 种病原体风险</span>
+            </div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <button type="button" class="btn-paper-outline" id="btnRandom3" style="padding:4px 9px;font-size:0.74rem;">随机抽 3 招</button>
+              <button type="button" class="btn-paper-dark" id="btnToggleExtra" style="padding:4px 10px;font-size:0.74rem;">${state.extraOpen ? "收起 100 动作库" : "展开挑选 (" + selectedExtras.length + " 已选)"}</button>
+            </div>
+          </div>
+
+          ${selectedExtras.length > 0 ? `
+            <div class="selected-extras-strip">
+              ${selectedExtras.map((aid) => {
+                const a = EXTRA_ACTIONS_100.find((x) => x.id === aid);
+                return a ? `<button type="button" class="selected-extra-chip" data-toggle-extra="${a.id}">${a.icon} ${a.name} <span>×</span></button>` : "";
+              }).join("")}
+            </div>
+          ` : ""}
+
+          ${state.extraOpen ? `
+            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;flex-wrap:wrap;">
+              <input type="text" class="extra-search" id="extraSearchInput" placeholder="搜索动作名 / 分类 / 英文..." value="${state.extraSearch.replace(/"/g, "&quot;")}" />
+              <span class="alibi-hint">当前匹配 ${filteredExtras.length} / ${EXTRA_ACTIONS_100.length} 项</span>
+            </div>
+            <div class="cat-pills">
+              ${EXTRA_CATEGORIES.map((cat) => `<button type="button" class="cat-pill${state.extraCat === cat ? " active" : ""}" data-extra-cat="${cat}">${cat}</button>`).join("")}
+            </div>
+            <div class="extra-grid">
+              ${filteredExtras.map((act) => {
+                const isSel = selectedExtras.includes(act.id);
+                const locked = act.minStamina > 0 && bio.stamina < act.minStamina && !isSel && (state.drugState.used.rush === 0);
+                const tier = riskLabelMap[act.riskTier || "medium"];
+                const sGain = Math.round(act.scoreGain * rushMult);
+                const stCost = Math.ceil(act.staminaCost * tadaMult);
+                return `
+                  <button type="button" class="alibi-btn${isSel ? " selected" : ""}${locked ? " locked-fatigue" : ""}" style="padding:9px 10px;gap:9px;" data-toggle-extra="${act.id}" ${locked ? "disabled" : ""}>
+                    <div class="action-icon-box" style="width:32px;height:32px;font-size:0.82rem;">${locked ? "🔒" : act.icon}</div>
+                    <div class="alibi-content">
+                      <div class="alibi-title-row" style="margin-bottom:2px;">
+                        <span class="alibi-action-name" style="font-size:0.83rem;">${locked ? "体力不足 · 需吃伟哥解锁" : act.name}</span>
+                        <span class="risk-badge ${tier.cls}">${tier.text}</span>
+                      </div>
+                      <div style="font-family:var(--font-mono);font-size:0.67rem;opacity:0.7;margin-bottom:4px;">#${act.seq} · ${act.category} · ${act.en}</div>
+                      <div class="stat-deltas" style="font-size:0.7rem;gap:8px;margin-bottom:0;">
+                        <span class="delta-urge">🔥 ${act.urgeDelta}%</span>
+                        <span class="delta-anx">💓 +${act.anxietyDelta}%</span>
+                        <span class="delta-score">✨ +${sGain}</span>
+                        <span class="delta-stam">⚡ -${stCost}</span>
+                      </div>
+                    </div>
+                  </button>
+                `;
+              }).join("")}
+            </div>
+          ` : ""}
+        </div>
+      `;
+
+      const stage = document.getElementById("stagePaper");
+      stage.innerHTML = `
+        <div class="paper-header">
+          <div>
+            <div class="paper-kicker">
+              <span>${s.time}</span><span>/</span><span>${s.location}</span><span>/</span><span>主当事方: ${char.name}</span>
+            </div>
+            <h2 class="paper-title">${s.title}</h2>
+          </div>
+          ${stampHtml}
+        </div>
+
+        <div class="paper-body">
+          <div class="media-stage-row">
+            ${renderMediaSlotHtml(`char_${char.id}`, `${char.name} · 立绘/视频`, "支持 JPG/PNG/WebP/MP4")}
+            ${renderMediaSlotHtml(`scene_${s.id}`, `${s.time} · 现场照片/聊天截图/短视频`, "点击直接从本地选文件，自动循环播放与保存")}
+          </div>
+
+          <p class="scene-brief">${s.brief}</p>
+
+          <div class="incoming-box">
+            <div class="incoming-who">
+              <span class="who-dot"><span class="dot-swatch" style="background:${char.color}"></span>${char.name} 发来质问</span>
+              <span style="font-family:var(--font-mono);font-size:0.71rem;color:var(--ink-muted);">${s.time}</span>
+            </div>
+            <p class="incoming-msg">${s.incoming}</p>
+            <div class="receipt-strip">${s.receipt.map((r) => `<span>${r}</span>`).join("")}</div>
+          </div>
+
+          ${bioClueHtml}
+          ${localConflictHtml}
+
+          <div>
+            <div class="alibi-heading">
+              <h3>你的圆谎与行动口径（可随时回溯改口，但会留痕）</h3>
+              <span class="alibi-hint">高体能选项在疲软时需服用西地那非解锁</span>
+            </div>
+            <div class="alibi-options">${optionsHtml}</div>
+          </div>
+
+          ${extraPanelHtml}
+
+          <div class="rashomon-panel">
+            <div class="alibi-heading" style="margin-bottom:8px;">
+              <h3>同一时刻 · 罗生门三重视角</h3>
+              <span class="alibi-hint">切换查看她们的真实物证、症状与内心 OS</span>
+            </div>
+            <div class="rashomon-tabs">
+              ${Object.values(CHARACTERS)
+                .map(
+                  (c) => `
+                  <button type="button" class="r-tab${state.activePerspective === c.id ? " active" : ""}" data-persp="${c.id}">
+                    <span class="dot-swatch" style="background:${c.color}"></span>${c.name}视角
+                  </button>`
+                )
+                .join("")}
+            </div>
+            <div class="rashomon-card">
+              <div class="rashomon-role"><span>${pChar.name} · ${pChar.title}</span><span>${pChar.trait}</span></div>
+              <p class="rashomon-view">${pData.view}</p>
+              <p class="rashomon-os"><strong>内心 OS：</strong>「${pData.os}」</p>
+            </div>
+          </div>
+        </div>
+      `;
+
+      stage.querySelectorAll(".alibi-btn:not(:disabled)").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const optId = btn.dataset.opt;
+          const prev = state.choices[s.id];
+          if (prev && prev !== optId) state.edits += 1;
+          state.choices[s.id] = optId;
+          const nextConflicts = evaluateConflicts(state.choices, state.drugState);
+          playTone(nextConflicts.some((c) => c.shards.includes(s.id)) ? "alert" : "stamp");
+          renderAll();
+        });
+      });
+
+      stage.querySelectorAll(".r-tab").forEach((tab) => {
+        tab.addEventListener("click", () => {
+          state.activePerspective = tab.dataset.persp;
+          playTone("flip");
+          renderStage(evaluateConflicts(state.choices, state.drugState), computeBioAndStamina(state.choices, state.drugState));
+        });
+      });
+
+      stage.querySelectorAll("[data-jump]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const targetId = btn.dataset.jump;
+          const targetShard = SHARDS.find((x) => x.id === targetId);
+          if (targetShard) {
+            state.activeShardId = targetId;
+            state.activePerspective = targetShard.primary;
+            playTone("flip");
+            renderAll();
+          }
+        });
+      });
+
+      // 绑定 100 种亲密动作库交互
+      const btnToggleExtra = stage.querySelector("#btnToggleExtra");
+      if (btnToggleExtra) {
+        btnToggleExtra.addEventListener("click", () => {
+          state.extraOpen = !state.extraOpen;
+          playTone("flip");
+          renderStage(evaluateConflicts(state.choices, state.drugState), computeBioAndStamina(state.choices, state.drugState));
+        });
+      }
+      const btnRandom3 = stage.querySelector("#btnRandom3");
+      if (btnRandom3) {
+        btnRandom3.addEventListener("click", () => {
+          state.extraOpen = true;
+          const pool = EXTRA_ACTIONS_100.filter((a) => a.minStamina <= bio.stamina || state.drugState.used.rush > 0);
+          const pick = [...pool].sort(() => Math.random() - 0.5).slice(0, 3).map((a) => a.id);
+          state.extraActions[s.id] = pick;
+          playTone("stamp");
+          renderAll();
+        });
+      }
+      const searchEl = stage.querySelector("#extraSearchInput");
+      if (searchEl) {
+        searchEl.addEventListener("input", (e) => {
+          const pos = e.target.selectionStart;
+          state.extraSearch = e.target.value;
+          renderStage(evaluateConflicts(state.choices, state.drugState), computeBioAndStamina(state.choices, state.drugState));
+          const nextInput = document.getElementById("extraSearchInput");
+          if (nextInput) { nextInput.focus(); nextInput.setSelectionRange(pos, pos); }
+        });
+      }
+      stage.querySelectorAll("[data-extra-cat]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.extraCat = btn.dataset.extraCat;
+          playTone("flip");
+          renderStage(evaluateConflicts(state.choices, state.drugState), computeBioAndStamina(state.choices, state.drugState));
+        });
+      });
+      stage.querySelectorAll("[data-toggle-extra]:not(:disabled)").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const aid = btn.dataset.toggleExtra;
+          const cur = state.extraActions[s.id] || [];
+          if (cur.includes(aid)) {
+            state.extraActions[s.id] = cur.filter((x) => x !== aid);
+            playTone("flip");
+          } else {
+            state.extraActions[s.id] = [...cur, aid];
+            playTone("stamp");
+          }
+          renderAll();
+        });
+      });
+
+      // 绑定媒体槽位上传 / 清除 / 点击放大
+      stage.querySelectorAll("[data-upload-btn]").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          triggerMediaUpload(btn.dataset.uploadBtn);
+        });
+      });
+      stage.querySelectorAll("[data-clear-btn]").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          clearMediaSlot(btn.dataset.clearBtn);
+        });
+      });
+      stage.querySelectorAll("[data-zoom-slot]").forEach((el) => {
+        el.addEventListener("click", () => openLightbox(el.dataset.zoomSlot));
+      });
+    }
+
+    function renderMeters(suspicion, bio) {
+      const list = document.getElementById("meterList");
+      const staminaStatus = bio.overdose ? "药物超载危险!" : bio.exhausted ? "疲软锁触发" : bio.stamina < 45 ? "腰酸乏力" : "状态在线";
+      const rows = [
+        `
+        <div class="meter-row">
+          <div class="meter-head">
+            <span class="meter-name">🔥 欲望指数 (Urge)</span>
+            <span class="meter-val">${bio.urge}%${bio.urge >= 80 ? " · 精虫上脑" : ""}</span>
+          </div>
+          <div class="meter-track"><div class="meter-fill" style="width:${bio.urge}%;background:oklch(0.62 0.20 18);"></div></div>
+        </div>
+        `,
+        `
+        <div class="meter-row">
+          <div class="meter-head">
+            <span class="meter-name">💓 焦虑指数 (Anxiety)</span>
+            <span class="meter-val">${bio.anxiety}%${bio.anxiety >= 80 ? " · 心跳狂飙" : ""}</span>
+          </div>
+          <div class="meter-track"><div class="meter-fill" style="width:${bio.anxiety}%;background:oklch(0.58 0.17 292);"></div></div>
+        </div>
+        `,
+        `
+        <div class="meter-row">
+          <div class="meter-head">
+            <span class="meter-name">⚡ 生理体力 (Stamina)</span>
+            <span class="meter-val">${bio.stamina}% · ${staminaStatus}</span>
+          </div>
+          <div class="meter-track"><div class="meter-fill" style="width:${bio.stamina}%;background:${bio.exhausted ? "var(--stamp-red)" : "var(--amber)"};"></div></div>
+        </div>
+        `
+      ];
+
+      for (const c of Object.values(CHARACTERS)) {
+        const val = suspicion[c.id];
+        const status = val >= 80 ? "即将拉群" : val >= 55 ? "高度起疑" : val >= 30 ? "暗中核对" : "暂且安稳";
+        rows.push(`
+          <div class="meter-row">
+            <div class="meter-head">
+              <span class="meter-name"><span class="dot-swatch" style="background:${c.color}"></span>${c.name}</span>
+              <span class="meter-val">${val}% · ${status}</span>
+            </div>
+            <div class="meter-track"><div class="meter-fill" style="width:${val}%;background:${val >= 75 ? "var(--stamp-red)" : c.color};"></div></div>
+          </div>
+        `);
+      }
+      list.innerHTML = rows.join("");
+
+      const buffs = [];
+      if (state.drugState.used.sildenafil > 0) buffs.push(`<span class="buff-pill">西地那非 ×${state.drugState.used.sildenafil} (留蓝板)</span>`);
+      if (state.drugState.used.tadalafil > 0) buffs.push(`<span class="buff-pill">他达拉非长效 (留医保单)</span>`);
+      if (state.drugState.used.prep > 0) buffs.push(`<span class="buff-pill">PrEP (HIV -95%)</span>`);
+      if (state.drugState.used.pep > 0) buffs.push(`<span class="buff-pill">72h PEP 已服</span>`);
+      if (state.drugState.used.rush > 0) buffs.push(`<span class="buff-pill warn">Rush (黏膜传染 ×1.25)</span>`);
+      if (bio.crossInfectedLin) buffs.push(`<span class="buff-pill warn">高危: 已波及林晚</span>`);
+      document.getElementById("activeBuffs").innerHTML = buffs.join("");
+    }
+
+    function renderDrugs(bio) {
+      const grid = document.getElementById("drugGrid");
+      grid.innerHTML = DRUGS.map((d) => {
+        const used = state.drugState.used[d.id] || 0;
+        const left = d.stock - used;
+        return `
+          <div class="drug-item${used > 0 ? " active-drug" : ""}">
+            <div class="drug-info">
+              <div class="drug-name">${d.name} <span style="font-family:var(--font-mono);font-size:0.7rem;color:var(--desk-muted);">(余 ${left})</span></div>
+              <div class="drug-sub">${d.sub}</div>
+            </div>
+            <button type="button" class="drug-btn" data-drug="${d.id}" ${left <= 0 ? "disabled" : ""}>
+              ${d.id === "testkit" ? "自测" : used > 0 ? "再用" : "服用/使用"}
+            </button>
+          </div>
+        `;
+      }).join("");
+
+      grid.querySelectorAll("[data-drug]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const id = btn.dataset.drug;
+          state.drugState.used[id] = (state.drugState.used[id] || 0) + 1;
+          if (id === "testkit") {
+            const detectableNow = bio.exposures.filter((e) => e.windowDays <= 4);
+            state.drugState.lastTestResult = detectableNow.length
+              ? `快检阳性警报：检出短窗口病原体 ${detectableNow.map((x) => PATHOGENS[x.pathogenId].name).join("、")}！（HIV/梅毒等长窗口期病原体仍处于假阴性盲区）`
+              : "快检结果：全项阴性。（警告：96小时内 HIV/梅毒/HPV/疱疹均处于窗口期，此结果极可能是“假阴性安慰剂”！）";
+          }
+          playTone("pill");
+          renderAll();
+        });
+      });
+    }
+
+    function renderExposures(bio) {
+      const box = document.getElementById("exposureList");
+      const lines = [];
+      if (state.drugState.lastTestResult) {
+        lines.push(`<div class="exposure-row" style="border-color:var(--amber);color:var(--amber);">${state.drugState.lastTestResult}</div>`);
+      }
+      if (bio.exposures.length === 0) {
+        lines.push(`<div class="ledger-empty">当前 96 小时内暂无记录在案的病原体暴露。</div>`);
+      } else {
+        for (const ex of bio.exposures) {
+          const p = PATHOGENS[ex.pathogenId];
+          lines.push(`
+            <div class="exposure-row">
+              <div class="exposure-head">
+                <span>${p.name}</span>
+                <span>暴露风险 ${ex.riskPct}%${ex.blockedByPep ? " (PEP阻断中)" : ""}</span>
+              </div>
+              <div style="color:var(--desk-muted);font-family:var(--font-mono);font-size:0.69rem;">
+                来源: ${ex.source} · 窗口期 ${p.windowDays} 天 · 潜伏期 ~${p.incubationDays} 天
+              </div>
+            </div>
+          `);
+        }
+      }
+      box.innerHTML = lines.join("");
+    }
+
+    function renderLedger(conflicts) {
+      const ledger = document.getElementById("conflictLedger");
+      if (conflicts.length === 0) {
+        ledger.innerHTML = `<div class="ledger-empty">目前尚未触发跨时间逻辑或药箱物证碰撞。</div>`;
+        return;
+      }
+      ledger.innerHTML = conflicts
+        .map(
+          (c) => `
+          <div class="ledger-card">
+            <div class="ledger-code">[红线] ${c.code}</div>
+            <div class="ledger-desc">${c.desc}</div>
+            <div class="ledger-jumps">
+              ${c.shards.map((id) => `<button type="button" class="ledger-jump-btn" data-jump="${id}">前往 ${shardName(id)}</button>`).join("")}
+            </div>
+          </div>
+        `
+        )
+        .join("");
+
+      ledger.querySelectorAll("[data-jump]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const targetId = btn.dataset.jump;
+          const targetShard = SHARDS.find((x) => x.id === targetId);
+          if (targetShard) {
+            state.activeShardId = targetId;
+            state.activePerspective = targetShard.primary;
+            playTone("flip");
+            renderAll();
+          }
+        });
+      });
+    }
+
+    // =========================================================================
+    // 8. 终局结算（8 种黑色幽默结局：新增 2 种病理/伟哥超载结局）
+    // =========================================================================
+    function judgeEnding() {
+      const conflicts = evaluateConflicts(state.choices, state.drugState);
+      const bio = computeBioAndStamina(state.choices, state.drugState);
+      const suspicion = computeSuspicion(conflicts, bio);
+      const filled = Object.keys(state.choices).length;
+      const grandmaCount = SHARDS.filter((s) => {
+        const opt = s.options.find((o) => o.id === state.choices[s.id]);
+        return opt && opt.tags.includes("use_grandma_card");
+      }).length;
+      const highBioDanger = bio.exposures.some((e) => e.riskPct >= 45 && !e.blockedByPep) || bio.crossInfectedLin;
+
+      let ending;
+
+      if (bio.overdose) {
+        ending = {
+          kicker: "结局 08 · 蓝片超载：时间管理大师进急诊",
+          headline: "连吞西地那非配 Rush，三位紧急联系人同时收到 120 短信",
+          lead: "96 小时多线连轴转，你把医用西地那非和亚硝酸酯类 Rush 混着当糖豆吃，引发严重血管扩张与低血压休克。三位对象根本没来得及对账，先在急诊抢救室门口胜利会师。",
+          chat: [
+            "<strong>急诊医生：</strong>「西地那非严禁与硝酸酯/亚硝酸酯（Rush）同服，这人差点把命管理没了。」",
+            "<strong>林晚：</strong>「所以他垃圾桶里那半板蓝片，真是用来跑三线马拉松的？」",
+            "<strong>周蔓：</strong>「先把医药费结了，下周一的 Q1 终稿我找别人写。」"
+          ]
+        };
+      } else if (filled < 5) {
+        ending = {
+          kicker: "结局 06 · 赛博剃度 / 放弃治疗",
+          headline: "你连一半的谎都没编完，干脆把手机扔进了微波炉",
+          lead: `周日 23:59，还有 ${9 - filled} 块时间线处于已读不回状态。客厅里站着林晚，微信里躺着 19 条语音。`,
+          chat: [
+            "<strong>林晚：</strong>「不说话了？行，你的行李箱我帮你放电梯口了。」",
+            "<strong>许柠：</strong>「所以你连骗我都懒得骗完吗……」",
+            "<strong>周蔓：</strong>「方案明天九点前发邮箱，顺便把上次借我的伞寄回来。」"
+          ]
+        };
+      } else if (highBioDanger && (bio.crossInfectedLin || bio.rawCount >= 2)) {
+        const names = bio.exposures.slice(0, 3).map((e) => PATHOGENS[e.pathogenId].name).join("、");
+        ending = {
+          kicker: "结局 07 · 皮肤性病科候诊室的世纪重逢",
+          headline: "你以为熬过了周日午夜，结果两周后在三甲医院挂号口四目相对",
+          lead: `窗口期一过，你在多线无套冲刺中带回的 ${names} 陆续显形。更荒诞的是，你试图在周日用亲密安抚林晚，直接完成了闭环交叉传染。`,
+          chat: [
+            "<strong>医院叫号屏：</strong>「请 042 号患者到皮肤性病科 3 号诊室就诊。」",
+            "<strong>林晚（拎着化验单）：</strong>「巧了，我和周总、还有这位摄影系小妹妹，挂的也是 3 号诊室。」",
+            "<strong>科普提示：</strong>「安全套、定期规范检测与 72h PEP 阻断，永远比嘴硬靠谱。」"
+          ]
+        };
+      } else if (grandmaCount >= 2) {
+        ending = {
+          kicker: "结局 03 · 薛定谔的外婆",
+          headline: "三位女性联名慰问了你那位 96 小时连轴转的外婆",
+          lead: "你在不同时间线里让外婆同时出现在急诊、食堂与热美式订单里。林晚用 Excel 算出你外婆周末比骑手跑得还勤。",
+          chat: [
+            "<strong>林晚：</strong>「外婆这周末在海南跳广场舞，跳得挺开心。」",
+            "<strong>周蔓：</strong>「你给外婆点的那杯‘昨晚折腾太晚了’热美式，我帮你报销了。」",
+            "<strong>许柠：</strong>「原来我连你外婆的档期都排不上。」"
+          ]
+        };
+      } else if (state.edits >= 6) {
+        ending = {
+          kicker: "结局 05 · 撤回大师的自我毁灭",
+          headline: "她们没抓到实锤，但你满屏的“撤回消息”把三个人全逼疯了",
+          lead: `你在 13 分钟内来回改口了 ${state.edits} 次，满屏的撤回提示彻底坐实了心虚。`,
+          chat: [
+            "<strong>林晚：</strong>「你刚才撤回的那句杭州和现在这句保洁阿姨，我截图都存好了。」",
+            "<strong>周蔓：</strong>「改 PPT 要是有你改口这么勤快，咱俩早就上市了。」"
+          ]
+        };
+      } else if (conflicts.length === 0 && suspicion.lin < 78 && suspicion.xu < 78 && suspicion.zhou < 78 && filled === 9 && !highBioDanger) {
+        ending = {
+          kicker: "结局 01 · 时间管理大师的完美犯罪",
+          headline: "零逻辑漏洞 + 零高危失守！你奇迹般地活过了这个周日午夜",
+          lead: "9 块错乱的时间碎片严丝合缝，药箱没留把柄，体能与防线全部拉满。你长舒一口气倒在沙发上，以为自己赢了。",
+          chat: [
+            "<strong>系统旁白：</strong>「周一清晨 08:02，林晚帮你给手机充电时，屏幕亮起一条新消息。」",
+            "<strong>未知备注 [健身私教-小陈]：</strong>「哥，昨晚你落在我车里的墨镜我放你公司前台啦～」",
+            "<strong>系统旁白：</strong>「恭喜，下一轮 96 小时已经开始。」"
+          ]
+        };
+      } else if (conflicts.length >= 3 || (suspicion.lin >= 80 && suspicion.xu >= 80)) {
+        ending = {
+          kicker: "结局 02 · 三堂会审：她们建了个没有你的群",
+          headline: "周日 23:58，一个名为「受害者对账小组」的三人群成立了",
+          lead: `你留下的 ${conflicts.length} 处红线漏洞成了最完美的拼图。林晚贡献了亲情卡和医保账单，许柠上传了原图，周蔓做成了 12 页复盘 PPT。`,
+          chat: [
+            "<strong>林晚（群主）：</strong>「先对一下垃圾桶里的西地那非和周五 23:40 的工体定位。」",
+            "<strong>许柠：</strong>「原来周六晚上那顿 368 寿喜锅刷的是姐姐的亲情卡！」",
+            "<strong>周蔓：</strong>「别急，周一早上我顺便抄送给他们部门 HR。」"
+          ]
+        };
+      } else {
+        ending = {
+          kicker: "结局 04 · 唯一幸存线：但留下来的是甲方",
+          headline: "林晚和许柠双双拉黑，只有周蔓冷静地留了下来",
+          lead: `带着 ${conflicts.length} 处无法抹平的破绽，你的感情线在午夜零点全线熔断，唯一没删你好友的是手里攥着尾款的周蔓。`,
+          chat: [
+            "<strong>林晚：</strong>「消息已发出，但被对方拒收了。」",
+            "<strong>周蔓：</strong>「感情的事翻篇了，明天上午十点把 Q1 终稿发我，别再写你在杭州了。」"
+          ]
+        };
+      }
+
+      const shareText = `【不在场证明：周日午夜】填完 ${filled}/9 碎片，体力余 ${bio.stamina}%，红线 ${conflicts.length} 处，暴露病原体 ${bio.exposures.length} 项，触发结局「${ending.headline}」`;
+
+      const sheet = document.getElementById("endingSheet");
+      sheet.innerHTML = `
+        <div class="ending-kicker">${ending.kicker}</div>
+        <h2 class="ending-headline">${ending.headline}</h2>
+        <p class="ending-lead">${ending.lead}</p>
+        <div class="ending-chatlog">${ending.chat.map((line) => `<p>${line}</p>`).join("")}</div>
+        <div class="ending-audit">
+          <div class="audit-cell">爽感总分<strong>✨ ${bio.score}</strong></div>
+          <div class="audit-cell">红线漏洞<strong>${conflicts.length} 处</strong></div>
+          <div class="audit-cell">剩余体力<strong>⚡ ${bio.stamina}%</strong></div>
+          <div class="audit-cell">潜伏暴露<strong>${bio.exposures.length} 项</strong></div>
+        </div>
+        <div class="ending-actions">
+          <button type="button" class="btn-paper-outline" id="btnCopyReport">复制翻车战报</button>
+          <button type="button" class="btn-paper-outline" id="btnBackBoard">回去继续补锅</button>
+          <button type="button" class="btn-paper-dark" id="btnReplay">清空重开一局</button>
+        </div>
+      `;
+
+      document.getElementById("endingOverlay").classList.add("open");
+      playTone(conflicts.length === 0 && filled === 9 && !highBioDanger ? "stamp" : "alert");
+
+      document.getElementById("btnCopyReport").addEventListener("click", async (e) => {
+        try { await navigator.clipboard.writeText(shareText); e.target.textContent = "已复制战报"; }
+        catch (_) { e.target.textContent = "复制失败"; }
+      });
+      document.getElementById("btnBackBoard").addEventListener("click", () => {
+        document.getElementById("endingOverlay").classList.remove("open");
+      });
+      document.getElementById("btnReplay").addEventListener("click", () => {
+        document.getElementById("endingOverlay").classList.remove("open");
+        resetGame();
+      });
+    }
+
+    function openCodex() {
+      const sheet = document.getElementById("codexSheet");
+      sheet.innerHTML = `
+        <div class="ending-kicker">健康科普档案 · 12 种常见病原体与药物禁忌</div>
+        <h2 class="ending-headline" style="font-size:1.45rem;">窗口期、传播路径与多线用药禁忌</h2>
+        <p class="ending-lead" style="font-size:0.86rem;margin-bottom:10px;">
+          警告：医用西地那非（伟哥）/ 他达拉非严禁与亚硝酸酯类（如 Poppers/Rush）同服，否则可能引发致命性低血压；窗口期内快检阴性不代表未感染。本游戏仅作黑色幽默反讽与性健康科普，不可替代临床诊断。
+        </p>
+        <table class="codex-table">
+          <thead>
+            <tr><th>病原体</th><th>路径</th><th>窗口期</th><th>潜伏期</th><th>说明</th></tr>
+          </thead>
+          <tbody>
+            ${Object.values(PATHOGENS)
+              .map(
+                (p) => `
+              <tr>
+                <td><strong>${p.name}</strong></td>
+                <td style="font-family:var(--font-mono);">${p.riskType}</td>
+                <td style="font-family:var(--font-mono);">${p.windowDays}天</td>
+                <td style="font-family:var(--font-mono);">${p.incubationDays}天</td>
+                <td>${p.desc}</td>
+              </tr>`
+              )
+              .join("")}
+          </tbody>
+        </table>
+        <div class="ending-actions" style="margin-top:16px;">
+          <button type="button" class="btn-paper-dark" id="btnCloseCodex">返回案卷桌面</button>
+        </div>
+      `;
+      document.getElementById("codexOverlay").classList.add("open");
+      document.getElementById("btnCloseCodex").addEventListener("click", () => {
+        document.getElementById("codexOverlay").classList.remove("open");
+      });
+    }
+
+    function resetGame() {
+      state.choices = {};
+      state.extraActions = {};
+      state.edits = 0;
+      state.activeShardId = "sun_2347";
+      state.activePerspective = "lin";
+      state.drugState = {
+        used: { sildenafil: 0, tadalafil: 0, condom: 0, prep: 0, pep: 0, testkit: 0, rush: 0 },
+        lastTestResult: null
+      };
+      playTone("flip");
+      renderAll();
+    }
+
+    document.getElementById("btnLiveMode").addEventListener("click", (e) => {
+      liveVideoMode = !liveVideoMode;
+      e.target.textContent = `Live动态: ${liveVideoMode ? "开" : "关"}`;
+      playTone("flip");
+      renderAll();
+    });
+    document.getElementById("btnMediaMgr").addEventListener("click", openMediaManager);
+    document.getElementById("btnCodex").addEventListener("click", openCodex);
+    document.getElementById("hiddenMediaInput").addEventListener("change", (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (file && pendingUploadSlot) saveMediaSlot(pendingUploadSlot, file);
+    });
+    document.getElementById("lightboxOverlay").addEventListener("click", (e) => {
+      if (e.target.id === "lightboxOverlay") e.target.classList.remove("open");
+    });
+    document.getElementById("btnSound").addEventListener("click", (e) => {
+      soundOn = !soundOn;
+      e.target.textContent = `音效: ${soundOn ? "开" : "关"}`;
+    });
+    document.getElementById("btnReset").addEventListener("click", resetGame);
+    document.getElementById("btnJudge").addEventListener("click", judgeEnding);
+    document.getElementById("btnShuffleOrder").addEventListener("click", () => {
+      for (let i = state.order.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [state.order[i], state.order[j]] = [state.order[j], state.order[i]];
+      }
+      playTone("flip");
+      renderAll();
+    });
+    document.getElementById("filterRow").addEventListener("click", (e) => {
+      const btn = e.target.closest(".filter-chip");
+      if (!btn) return;
+      state.filter = btn.dataset.filter;
+      document.querySelectorAll(".filter-chip").forEach((c) => c.classList.remove("active"));
+      btn.classList.add("active");
+      playTone("flip");
+      renderShardList(evaluateConflicts(state.choices, state.drugState));
+    });
+
+    renderAll();
+    loadAllSavedMedia();
+  </script>
+</body>
+</html>

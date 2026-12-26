@@ -1,0 +1,2022 @@
+[
+  {
+    "id": "act_001",
+    "seq": 1,
+    "category": "口交",
+    "name": "口交",
+    "en": "oral",
+    "icon": "69",
+    "riskTier": "medium",
+    "urgeDelta": -16,
+    "anxietyDelta": 16,
+    "scoreGain": 288,
+    "staminaCost": 18,
+    "minStamina": 18,
+    "pathogens": [
+      "HERPES_HSV2",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "SYPHILIS"
+    ]
+  },
+  {
+    "id": "act_002",
+    "seq": 2,
+    "category": "口交",
+    "name": "吮吸阴茎",
+    "en": "blowjob",
+    "icon": "69",
+    "riskTier": "medium",
+    "urgeDelta": -15,
+    "anxietyDelta": 14,
+    "scoreGain": 316,
+    "staminaCost": 17,
+    "minStamina": 18,
+    "pathogens": [
+      "HERPES_HSV2",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "SYPHILIS"
+    ]
+  },
+  {
+    "id": "act_003",
+    "seq": 3,
+    "category": "口交",
+    "name": "舔阴",
+    "en": "eating pussy",
+    "icon": "69",
+    "riskTier": "medium",
+    "urgeDelta": -15,
+    "anxietyDelta": 15,
+    "scoreGain": 274,
+    "staminaCost": 17,
+    "minStamina": 18,
+    "pathogens": [
+      "HERPES_HSV2",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "SYPHILIS"
+    ]
+  },
+  {
+    "id": "act_004",
+    "seq": 4,
+    "category": "口交",
+    "name": "深喉",
+    "en": "deep throat",
+    "icon": "69",
+    "riskTier": "medium",
+    "urgeDelta": -14,
+    "anxietyDelta": 17,
+    "scoreGain": 302,
+    "staminaCost": 16,
+    "minStamina": 18,
+    "pathogens": [
+      "HERPES_HSV2",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "SYPHILIS"
+    ]
+  },
+  {
+    "id": "act_005",
+    "seq": 5,
+    "category": "口交",
+    "name": "双人口交",
+    "en": "double blowjob",
+    "icon": "69",
+    "riskTier": "medium",
+    "urgeDelta": -14,
+    "anxietyDelta": 14,
+    "scoreGain": 260,
+    "staminaCost": 16,
+    "minStamina": 18,
+    "pathogens": [
+      "HERPES_HSV2",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "SYPHILIS"
+    ]
+  },
+  {
+    "id": "act_006",
+    "seq": 6,
+    "category": "口交",
+    "name": "慢速口交",
+    "en": "slow blowjob",
+    "icon": "69",
+    "riskTier": "medium",
+    "urgeDelta": -16,
+    "anxietyDelta": 16,
+    "scoreGain": 288,
+    "staminaCost": 18,
+    "minStamina": 18,
+    "pathogens": [
+      "HERPES_HSV2",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "SYPHILIS"
+    ]
+  },
+  {
+    "id": "act_007",
+    "seq": 7,
+    "category": "口交",
+    "name": "颜面性交",
+    "en": "face fuck",
+    "icon": "69",
+    "riskTier": "medium",
+    "urgeDelta": -15,
+    "anxietyDelta": 14,
+    "scoreGain": 316,
+    "staminaCost": 17,
+    "minStamina": 18,
+    "pathogens": [
+      "HERPES_HSV2",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "SYPHILIS"
+    ]
+  },
+  {
+    "id": "act_008",
+    "seq": 8,
+    "category": "口交",
+    "name": "坐脸",
+    "en": "face sitting",
+    "icon": "69",
+    "riskTier": "medium",
+    "urgeDelta": -15,
+    "anxietyDelta": 15,
+    "scoreGain": 274,
+    "staminaCost": 17,
+    "minStamina": 18,
+    "pathogens": [
+      "HERPES_HSV2",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "SYPHILIS"
+    ]
+  },
+  {
+    "id": "act_009",
+    "seq": 9,
+    "category": "口交",
+    "name": "69式互相口交",
+    "en": "69 sex",
+    "icon": "69",
+    "riskTier": "medium",
+    "urgeDelta": -14,
+    "anxietyDelta": 17,
+    "scoreGain": 302,
+    "staminaCost": 16,
+    "minStamina": 18,
+    "pathogens": [
+      "HERPES_HSV2",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "SYPHILIS"
+    ]
+  },
+  {
+    "id": "act_010",
+    "seq": 10,
+    "category": "口交",
+    "name": "站立69式",
+    "en": "standing 69",
+    "icon": "69",
+    "riskTier": "medium",
+    "urgeDelta": -14,
+    "anxietyDelta": 14,
+    "scoreGain": 260,
+    "staminaCost": 16,
+    "minStamina": 18,
+    "pathogens": [
+      "HERPES_HSV2",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "SYPHILIS"
+    ]
+  },
+  {
+    "id": "act_011",
+    "seq": 11,
+    "category": "口爆与外射",
+    "name": "口爆",
+    "en": "cum in mouth",
+    "icon": "💧",
+    "riskTier": "medium",
+    "urgeDelta": -20,
+    "anxietyDelta": 18,
+    "scoreGain": 338,
+    "staminaCost": 20,
+    "minStamina": 20,
+    "pathogens": [
+      "HERPES_HSV2",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "HIV"
+    ]
+  },
+  {
+    "id": "act_012",
+    "seq": 12,
+    "category": "口爆与外射",
+    "name": "吞精",
+    "en": "cum swallow",
+    "icon": "💧",
+    "riskTier": "medium",
+    "urgeDelta": -19,
+    "anxietyDelta": 16,
+    "scoreGain": 366,
+    "staminaCost": 19,
+    "minStamina": 20,
+    "pathogens": [
+      "HERPES_HSV2",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "HIV"
+    ]
+  },
+  {
+    "id": "act_013",
+    "seq": 13,
+    "category": "口爆与外射",
+    "name": "射入喉咙",
+    "en": "cum in throat",
+    "icon": "💧",
+    "riskTier": "medium",
+    "urgeDelta": -19,
+    "anxietyDelta": 17,
+    "scoreGain": 324,
+    "staminaCost": 19,
+    "minStamina": 20,
+    "pathogens": [
+      "HERPES_HSV2",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "HIV"
+    ]
+  },
+  {
+    "id": "act_014",
+    "seq": 14,
+    "category": "口爆与外射",
+    "name": "深喉吞精",
+    "en": "deepthroat swallow",
+    "icon": "💧",
+    "riskTier": "medium",
+    "urgeDelta": -18,
+    "anxietyDelta": 19,
+    "scoreGain": 352,
+    "staminaCost": 18,
+    "minStamina": 20,
+    "pathogens": [
+      "HERPES_HSV2",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "HIV"
+    ]
+  },
+  {
+    "id": "act_015",
+    "seq": 15,
+    "category": "口爆与外射",
+    "name": "69式口爆",
+    "en": "69 cum in mouth",
+    "icon": "💧",
+    "riskTier": "medium",
+    "urgeDelta": -18,
+    "anxietyDelta": 16,
+    "scoreGain": 310,
+    "staminaCost": 18,
+    "minStamina": 20,
+    "pathogens": [
+      "HERPES_HSV2",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "HIV"
+    ]
+  },
+  {
+    "id": "act_016",
+    "seq": 16,
+    "category": "口爆与外射",
+    "name": "颜射",
+    "en": "cum on face",
+    "icon": "💧",
+    "riskTier": "medium",
+    "urgeDelta": -20,
+    "anxietyDelta": 18,
+    "scoreGain": 338,
+    "staminaCost": 20,
+    "minStamina": 20,
+    "pathogens": [
+      "HERPES_HSV2",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "HIV"
+    ]
+  },
+  {
+    "id": "act_017",
+    "seq": 17,
+    "category": "口爆与外射",
+    "name": "臀射",
+    "en": "cum on ass",
+    "icon": "💧",
+    "riskTier": "medium",
+    "urgeDelta": -19,
+    "anxietyDelta": 16,
+    "scoreGain": 366,
+    "staminaCost": 19,
+    "minStamina": 20,
+    "pathogens": [
+      "HERPES_HSV2",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "HIV"
+    ]
+  },
+  {
+    "id": "act_018",
+    "seq": 18,
+    "category": "口爆与外射",
+    "name": "胸射",
+    "en": "cum on tits",
+    "icon": "💧",
+    "riskTier": "medium",
+    "urgeDelta": -19,
+    "anxietyDelta": 17,
+    "scoreGain": 324,
+    "staminaCost": 19,
+    "minStamina": 20,
+    "pathogens": [
+      "HERPES_HSV2",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "HIV"
+    ]
+  },
+  {
+    "id": "act_019",
+    "seq": 19,
+    "category": "口爆与外射",
+    "name": "足射",
+    "en": "cum on feet",
+    "icon": "💧",
+    "riskTier": "medium",
+    "urgeDelta": -18,
+    "anxietyDelta": 19,
+    "scoreGain": 352,
+    "staminaCost": 18,
+    "minStamina": 20,
+    "pathogens": [
+      "HERPES_HSV2",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "HIV"
+    ]
+  },
+  {
+    "id": "act_020",
+    "seq": 20,
+    "category": "口爆与外射",
+    "name": "多次射精",
+    "en": "multiple cumshots",
+    "icon": "💧",
+    "riskTier": "medium",
+    "urgeDelta": -18,
+    "anxietyDelta": 16,
+    "scoreGain": 310,
+    "staminaCost": 18,
+    "minStamina": 20,
+    "pathogens": [
+      "HERPES_HSV2",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "HIV"
+    ]
+  },
+  {
+    "id": "act_021",
+    "seq": 21,
+    "category": "内射",
+    "name": "内射",
+    "en": "creampie",
+    "icon": "🔥",
+    "riskTier": "high",
+    "urgeDelta": -28,
+    "anxietyDelta": 26,
+    "scoreGain": 508,
+    "staminaCost": 28,
+    "minStamina": 26,
+    "pathogens": [
+      "HIV",
+      "CHLAMYDIA",
+      "GONORRHEA",
+      "SYPHILIS",
+      "TRICHOMONIASIS"
+    ]
+  },
+  {
+    "id": "act_022",
+    "seq": 22,
+    "category": "内射",
+    "name": "阴道内射",
+    "en": "cum inside pussy",
+    "icon": "🔥",
+    "riskTier": "high",
+    "urgeDelta": -27,
+    "anxietyDelta": 24,
+    "scoreGain": 536,
+    "staminaCost": 27,
+    "minStamina": 26,
+    "pathogens": [
+      "HIV",
+      "CHLAMYDIA",
+      "GONORRHEA",
+      "SYPHILIS",
+      "TRICHOMONIASIS"
+    ]
+  },
+  {
+    "id": "act_023",
+    "seq": 23,
+    "category": "内射",
+    "name": "肛内射",
+    "en": "anal creampie",
+    "icon": "🔥",
+    "riskTier": "high",
+    "urgeDelta": -27,
+    "anxietyDelta": 25,
+    "scoreGain": 494,
+    "staminaCost": 27,
+    "minStamina": 26,
+    "pathogens": [
+      "HIV",
+      "CHLAMYDIA",
+      "GONORRHEA",
+      "SYPHILIS",
+      "TRICHOMONIASIS"
+    ]
+  },
+  {
+    "id": "act_024",
+    "seq": 24,
+    "category": "内射",
+    "name": "传教士式内射",
+    "en": "missionary creampie",
+    "icon": "🔥",
+    "riskTier": "high",
+    "urgeDelta": -26,
+    "anxietyDelta": 27,
+    "scoreGain": 522,
+    "staminaCost": 26,
+    "minStamina": 26,
+    "pathogens": [
+      "HIV",
+      "CHLAMYDIA",
+      "GONORRHEA",
+      "SYPHILIS",
+      "TRICHOMONIASIS"
+    ]
+  },
+  {
+    "id": "act_025",
+    "seq": 25,
+    "category": "内射",
+    "name": "反骑乘内射",
+    "en": "reverse cowgirl creampie",
+    "icon": "🔥",
+    "riskTier": "high",
+    "urgeDelta": -26,
+    "anxietyDelta": 24,
+    "scoreGain": 480,
+    "staminaCost": 26,
+    "minStamina": 26,
+    "pathogens": [
+      "HIV",
+      "CHLAMYDIA",
+      "GONORRHEA",
+      "SYPHILIS",
+      "TRICHOMONIASIS"
+    ]
+  },
+  {
+    "id": "act_026",
+    "seq": 26,
+    "category": "内射",
+    "name": "侧抱式内射",
+    "en": "spooning creampie",
+    "icon": "🔥",
+    "riskTier": "high",
+    "urgeDelta": -28,
+    "anxietyDelta": 26,
+    "scoreGain": 508,
+    "staminaCost": 28,
+    "minStamina": 26,
+    "pathogens": [
+      "HIV",
+      "CHLAMYDIA",
+      "GONORRHEA",
+      "SYPHILIS",
+      "TRICHOMONIASIS"
+    ]
+  },
+  {
+    "id": "act_027",
+    "seq": 27,
+    "category": "内射",
+    "name": "双重插入内射",
+    "en": "double penetration creampie",
+    "icon": "🔥",
+    "riskTier": "high",
+    "urgeDelta": -27,
+    "anxietyDelta": 24,
+    "scoreGain": 536,
+    "staminaCost": 27,
+    "minStamina": 26,
+    "pathogens": [
+      "HIV",
+      "CHLAMYDIA",
+      "GONORRHEA",
+      "SYPHILIS",
+      "TRICHOMONIASIS"
+    ]
+  },
+  {
+    "id": "act_028",
+    "seq": 28,
+    "category": "内射",
+    "name": "多次内射",
+    "en": "multiple creampie",
+    "icon": "🔥",
+    "riskTier": "high",
+    "urgeDelta": -27,
+    "anxietyDelta": 25,
+    "scoreGain": 494,
+    "staminaCost": 27,
+    "minStamina": 26,
+    "pathogens": [
+      "HIV",
+      "CHLAMYDIA",
+      "GONORRHEA",
+      "SYPHILIS",
+      "TRICHOMONIASIS"
+    ]
+  },
+  {
+    "id": "act_029",
+    "seq": 29,
+    "category": "内射",
+    "name": "多人轮流内射",
+    "en": "creampie gangbang",
+    "icon": "🔥",
+    "riskTier": "high",
+    "urgeDelta": -26,
+    "anxietyDelta": 27,
+    "scoreGain": 522,
+    "staminaCost": 26,
+    "minStamina": 26,
+    "pathogens": [
+      "HIV",
+      "CHLAMYDIA",
+      "GONORRHEA",
+      "SYPHILIS",
+      "TRICHOMONIASIS"
+    ]
+  },
+  {
+    "id": "act_030",
+    "seq": 30,
+    "category": "内射",
+    "name": "受孕主题内射",
+    "en": "breeding creampie",
+    "icon": "🔥",
+    "riskTier": "high",
+    "urgeDelta": -26,
+    "anxietyDelta": 24,
+    "scoreGain": 480,
+    "staminaCost": 26,
+    "minStamina": 26,
+    "pathogens": [
+      "HIV",
+      "CHLAMYDIA",
+      "GONORRHEA",
+      "SYPHILIS",
+      "TRICHOMONIASIS"
+    ]
+  },
+  {
+    "id": "act_031",
+    "seq": 31,
+    "category": "臀交与摩擦",
+    "name": "臀交（臀缝摩擦）",
+    "en": "ass job",
+    "icon": "🍑",
+    "riskTier": "low",
+    "urgeDelta": -12,
+    "anxietyDelta": 10,
+    "scoreGain": 213,
+    "staminaCost": 16,
+    "minStamina": 14,
+    "pathogens": [
+      "HPV",
+      "HERPES_HSV2",
+      "CRABS",
+      "SCABIES"
+    ]
+  },
+  {
+    "id": "act_032",
+    "seq": 32,
+    "category": "臀交与摩擦",
+    "name": "双人臀交",
+    "en": "double assjob",
+    "icon": "🍑",
+    "riskTier": "low",
+    "urgeDelta": -11,
+    "anxietyDelta": 8,
+    "scoreGain": 241,
+    "staminaCost": 15,
+    "minStamina": 14,
+    "pathogens": [
+      "HPV",
+      "HERPES_HSV2",
+      "CRABS",
+      "SCABIES"
+    ]
+  },
+  {
+    "id": "act_033",
+    "seq": 33,
+    "category": "臀交与摩擦",
+    "name": "穿紧身裤臀交",
+    "en": "leggings assjob",
+    "icon": "🍑",
+    "riskTier": "low",
+    "urgeDelta": -11,
+    "anxietyDelta": 9,
+    "scoreGain": 199,
+    "staminaCost": 15,
+    "minStamina": 14,
+    "pathogens": [
+      "HPV",
+      "HERPES_HSV2",
+      "CRABS",
+      "SCABIES"
+    ]
+  },
+  {
+    "id": "act_034",
+    "seq": 34,
+    "category": "臀交与摩擦",
+    "name": "臀交射精",
+    "en": "assjob cumshot",
+    "icon": "🍑",
+    "riskTier": "low",
+    "urgeDelta": -10,
+    "anxietyDelta": 11,
+    "scoreGain": 227,
+    "staminaCost": 14,
+    "minStamina": 14,
+    "pathogens": [
+      "HPV",
+      "HERPES_HSV2",
+      "CRABS",
+      "SCABIES"
+    ]
+  },
+  {
+    "id": "act_035",
+    "seq": 35,
+    "category": "臀交与摩擦",
+    "name": "臀部磨蹭",
+    "en": "ass grinding",
+    "icon": "🍑",
+    "riskTier": "low",
+    "urgeDelta": -10,
+    "anxietyDelta": 8,
+    "scoreGain": 185,
+    "staminaCost": 14,
+    "minStamina": 14,
+    "pathogens": [
+      "HPV",
+      "HERPES_HSV2",
+      "CRABS",
+      "SCABIES"
+    ]
+  },
+  {
+    "id": "act_036",
+    "seq": 36,
+    "category": "臀交与摩擦",
+    "name": "腿交",
+    "en": "thighjob",
+    "icon": "🍑",
+    "riskTier": "low",
+    "urgeDelta": -12,
+    "anxietyDelta": 10,
+    "scoreGain": 213,
+    "staminaCost": 16,
+    "minStamina": 14,
+    "pathogens": [
+      "HPV",
+      "HERPES_HSV2",
+      "CRABS",
+      "SCABIES"
+    ]
+  },
+  {
+    "id": "act_037",
+    "seq": 37,
+    "category": "臀交与摩擦",
+    "name": "外阴夹蹭",
+    "en": "pussyjob",
+    "icon": "🍑",
+    "riskTier": "low",
+    "urgeDelta": -11,
+    "anxietyDelta": 8,
+    "scoreGain": 241,
+    "staminaCost": 15,
+    "minStamina": 14,
+    "pathogens": [
+      "HPV",
+      "HERPES_HSV2",
+      "CRABS",
+      "SCABIES"
+    ]
+  },
+  {
+    "id": "act_038",
+    "seq": 38,
+    "category": "臀交与摩擦",
+    "name": "在阴茎上抖臀",
+    "en": "twerking on dick",
+    "icon": "🍑",
+    "riskTier": "low",
+    "urgeDelta": -11,
+    "anxietyDelta": 9,
+    "scoreGain": 199,
+    "staminaCost": 15,
+    "minStamina": 14,
+    "pathogens": [
+      "HPV",
+      "HERPES_HSV2",
+      "CRABS",
+      "SCABIES"
+    ]
+  },
+  {
+    "id": "act_039",
+    "seq": 39,
+    "category": "臀交与摩擦",
+    "name": "剪刀式互磨",
+    "en": "scissoring",
+    "icon": "🍑",
+    "riskTier": "low",
+    "urgeDelta": -10,
+    "anxietyDelta": 11,
+    "scoreGain": 227,
+    "staminaCost": 14,
+    "minStamina": 14,
+    "pathogens": [
+      "HPV",
+      "HERPES_HSV2",
+      "CRABS",
+      "SCABIES"
+    ]
+  },
+  {
+    "id": "act_040",
+    "seq": 40,
+    "category": "臀交与摩擦",
+    "name": "外阴摩擦",
+    "en": "tribbing",
+    "icon": "🍑",
+    "riskTier": "low",
+    "urgeDelta": -10,
+    "anxietyDelta": 8,
+    "scoreGain": 185,
+    "staminaCost": 14,
+    "minStamina": 14,
+    "pathogens": [
+      "HPV",
+      "HERPES_HSV2",
+      "CRABS",
+      "SCABIES"
+    ]
+  },
+  {
+    "id": "act_041",
+    "seq": 41,
+    "category": "肛交与肛门刺激",
+    "name": "肛交",
+    "en": "anal",
+    "icon": "⚡",
+    "riskTier": "high",
+    "urgeDelta": -26,
+    "anxietyDelta": 28,
+    "scoreGain": 523,
+    "staminaCost": 30,
+    "minStamina": 28,
+    "pathogens": [
+      "HIV",
+      "HEPATITIS_B",
+      "SYPHILIS",
+      "GONORRHEA",
+      "HPV"
+    ]
+  },
+  {
+    "id": "act_042",
+    "seq": 42,
+    "category": "肛交与肛门刺激",
+    "name": "初次肛交",
+    "en": "first time anal",
+    "icon": "⚡",
+    "riskTier": "high",
+    "urgeDelta": -25,
+    "anxietyDelta": 26,
+    "scoreGain": 551,
+    "staminaCost": 29,
+    "minStamina": 28,
+    "pathogens": [
+      "HIV",
+      "HEPATITIS_B",
+      "SYPHILIS",
+      "GONORRHEA",
+      "HPV"
+    ]
+  },
+  {
+    "id": "act_043",
+    "seq": 43,
+    "category": "肛交与肛门刺激",
+    "name": "激烈肛交",
+    "en": "rough anal",
+    "icon": "⚡",
+    "riskTier": "high",
+    "urgeDelta": -25,
+    "anxietyDelta": 27,
+    "scoreGain": 509,
+    "staminaCost": 29,
+    "minStamina": 28,
+    "pathogens": [
+      "HIV",
+      "HEPATITIS_B",
+      "SYPHILIS",
+      "GONORRHEA",
+      "HPV"
+    ]
+  },
+  {
+    "id": "act_044",
+    "seq": 44,
+    "category": "肛交与肛门刺激",
+    "name": "舔肛",
+    "en": "rimjob",
+    "icon": "⚡",
+    "riskTier": "high",
+    "urgeDelta": -24,
+    "anxietyDelta": 29,
+    "scoreGain": 537,
+    "staminaCost": 28,
+    "minStamina": 28,
+    "pathogens": [
+      "HIV",
+      "HEPATITIS_B",
+      "SYPHILIS",
+      "GONORRHEA",
+      "HPV"
+    ]
+  },
+  {
+    "id": "act_045",
+    "seq": 45,
+    "category": "肛交与肛门刺激",
+    "name": "女方为男方舔肛",
+    "en": "girl rimming guy",
+    "icon": "⚡",
+    "riskTier": "high",
+    "urgeDelta": -24,
+    "anxietyDelta": 26,
+    "scoreGain": 495,
+    "staminaCost": 28,
+    "minStamina": 28,
+    "pathogens": [
+      "HIV",
+      "HEPATITIS_B",
+      "SYPHILIS",
+      "GONORRHEA",
+      "HPV"
+    ]
+  },
+  {
+    "id": "act_046",
+    "seq": 46,
+    "category": "肛交与肛门刺激",
+    "name": "三人舔肛",
+    "en": "rimming threesome",
+    "icon": "⚡",
+    "riskTier": "high",
+    "urgeDelta": -26,
+    "anxietyDelta": 28,
+    "scoreGain": 523,
+    "staminaCost": 30,
+    "minStamina": 28,
+    "pathogens": [
+      "HIV",
+      "HEPATITIS_B",
+      "SYPHILIS",
+      "GONORRHEA",
+      "HPV"
+    ]
+  },
+  {
+    "id": "act_047",
+    "seq": 47,
+    "category": "肛交与肛门刺激",
+    "name": "舔肛并为男方指交",
+    "en": "rimming and fingering a guy",
+    "icon": "⚡",
+    "riskTier": "high",
+    "urgeDelta": -25,
+    "anxietyDelta": 26,
+    "scoreGain": 551,
+    "staminaCost": 29,
+    "minStamina": 28,
+    "pathogens": [
+      "HIV",
+      "HEPATITIS_B",
+      "SYPHILIS",
+      "GONORRHEA",
+      "HPV"
+    ]
+  },
+  {
+    "id": "act_048",
+    "seq": 48,
+    "category": "肛交与肛门刺激",
+    "name": "前列腺按摩",
+    "en": "prostate massage",
+    "icon": "⚡",
+    "riskTier": "high",
+    "urgeDelta": -25,
+    "anxietyDelta": 27,
+    "scoreGain": 509,
+    "staminaCost": 29,
+    "minStamina": 28,
+    "pathogens": [
+      "HIV",
+      "HEPATITIS_B",
+      "SYPHILIS",
+      "GONORRHEA",
+      "HPV"
+    ]
+  },
+  {
+    "id": "act_049",
+    "seq": 49,
+    "category": "肛交与肛门刺激",
+    "name": "佩戴式假阴茎反向肛交",
+    "en": "pegging",
+    "icon": "⚡",
+    "riskTier": "high",
+    "urgeDelta": -24,
+    "anxietyDelta": 29,
+    "scoreGain": 537,
+    "staminaCost": 28,
+    "minStamina": 28,
+    "pathogens": [
+      "HIV",
+      "HEPATITIS_B",
+      "SYPHILIS",
+      "GONORRHEA",
+      "HPV"
+    ]
+  },
+  {
+    "id": "act_050",
+    "seq": 50,
+    "category": "肛交与肛门刺激",
+    "name": "假阴茎肛交",
+    "en": "anal dildo",
+    "icon": "⚡",
+    "riskTier": "high",
+    "urgeDelta": -24,
+    "anxietyDelta": 26,
+    "scoreGain": 495,
+    "staminaCost": 28,
+    "minStamina": 28,
+    "pathogens": [
+      "HIV",
+      "HEPATITIS_B",
+      "SYPHILIS",
+      "GONORRHEA",
+      "HPV"
+    ]
+  },
+  {
+    "id": "act_051",
+    "seq": 51,
+    "category": "手交与自慰",
+    "name": "手交",
+    "en": "handjob",
+    "icon": "✋",
+    "riskTier": "minimal",
+    "urgeDelta": -10,
+    "anxietyDelta": 6,
+    "scoreGain": 138,
+    "staminaCost": 10,
+    "minStamina": 0,
+    "pathogens": [
+      "UTI_CANDIDA",
+      "HPV"
+    ]
+  },
+  {
+    "id": "act_052",
+    "seq": 52,
+    "category": "手交与自慰",
+    "name": "快速手交",
+    "en": "fast handjob",
+    "icon": "✋",
+    "riskTier": "minimal",
+    "urgeDelta": -9,
+    "anxietyDelta": 4,
+    "scoreGain": 166,
+    "staminaCost": 9,
+    "minStamina": 0,
+    "pathogens": [
+      "UTI_CANDIDA",
+      "HPV"
+    ]
+  },
+  {
+    "id": "act_053",
+    "seq": 53,
+    "category": "手交与自慰",
+    "name": "言语挑逗配合手交",
+    "en": "dirty talk handjob",
+    "icon": "✋",
+    "riskTier": "minimal",
+    "urgeDelta": -9,
+    "anxietyDelta": 5,
+    "scoreGain": 124,
+    "staminaCost": 9,
+    "minStamina": 0,
+    "pathogens": [
+      "UTI_CANDIDA",
+      "HPV"
+    ]
+  },
+  {
+    "id": "act_054",
+    "seq": 54,
+    "category": "手交与自慰",
+    "name": "女主导手交",
+    "en": "femdom handjob",
+    "icon": "✋",
+    "riskTier": "minimal",
+    "urgeDelta": -8,
+    "anxietyDelta": 7,
+    "scoreGain": 152,
+    "staminaCost": 8,
+    "minStamina": 0,
+    "pathogens": [
+      "UTI_CANDIDA",
+      "HPV"
+    ]
+  },
+  {
+    "id": "act_055",
+    "seq": 55,
+    "category": "手交与自慰",
+    "name": "指交",
+    "en": "fingering",
+    "icon": "✋",
+    "riskTier": "minimal",
+    "urgeDelta": -8,
+    "anxietyDelta": 4,
+    "scoreGain": 110,
+    "staminaCost": 8,
+    "minStamina": 0,
+    "pathogens": [
+      "UTI_CANDIDA",
+      "HPV"
+    ]
+  },
+  {
+    "id": "act_056",
+    "seq": 56,
+    "category": "手交与自慰",
+    "name": "相互自慰",
+    "en": "mutual masturbation",
+    "icon": "✋",
+    "riskTier": "minimal",
+    "urgeDelta": -10,
+    "anxietyDelta": 6,
+    "scoreGain": 138,
+    "staminaCost": 10,
+    "minStamina": 0,
+    "pathogens": [
+      "UTI_CANDIDA",
+      "HPV"
+    ]
+  },
+  {
+    "id": "act_057",
+    "seq": 57,
+    "category": "手交与自慰",
+    "name": "男性自慰",
+    "en": "male masturbation",
+    "icon": "✋",
+    "riskTier": "minimal",
+    "urgeDelta": -9,
+    "anxietyDelta": 4,
+    "scoreGain": 166,
+    "staminaCost": 9,
+    "minStamina": 0,
+    "pathogens": [
+      "UTI_CANDIDA",
+      "HPV"
+    ]
+  },
+  {
+    "id": "act_058",
+    "seq": 58,
+    "category": "手交与自慰",
+    "name": "女性自慰",
+    "en": "solo female masturbation",
+    "icon": "✋",
+    "riskTier": "minimal",
+    "urgeDelta": -9,
+    "anxietyDelta": 5,
+    "scoreGain": 124,
+    "staminaCost": 9,
+    "minStamina": 0,
+    "pathogens": [
+      "UTI_CANDIDA",
+      "HPV"
+    ]
+  },
+  {
+    "id": "act_059",
+    "seq": 59,
+    "category": "手交与自慰",
+    "name": "自慰潮吹",
+    "en": "masturbation squirt",
+    "icon": "✋",
+    "riskTier": "minimal",
+    "urgeDelta": -8,
+    "anxietyDelta": 7,
+    "scoreGain": 152,
+    "staminaCost": 8,
+    "minStamina": 0,
+    "pathogens": [
+      "UTI_CANDIDA",
+      "HPV"
+    ]
+  },
+  {
+    "id": "act_060",
+    "seq": 60,
+    "category": "手交与自慰",
+    "name": "乳头自慰",
+    "en": "nipple masturbation",
+    "icon": "✋",
+    "riskTier": "minimal",
+    "urgeDelta": -8,
+    "anxietyDelta": 4,
+    "scoreGain": 110,
+    "staminaCost": 8,
+    "minStamina": 0,
+    "pathogens": [
+      "UTI_CANDIDA",
+      "HPV"
+    ]
+  },
+  {
+    "id": "act_061",
+    "seq": 61,
+    "category": "乳交与足交",
+    "name": "乳交",
+    "en": "titjob",
+    "icon": "👠",
+    "riskTier": "low",
+    "urgeDelta": -13,
+    "anxietyDelta": 9,
+    "scoreGain": 223,
+    "staminaCost": 14,
+    "minStamina": 12,
+    "pathogens": [
+      "HPV",
+      "SCABIES",
+      "UTI_CANDIDA"
+    ]
+  },
+  {
+    "id": "act_062",
+    "seq": 62,
+    "category": "乳交与足交",
+    "name": "乳交射精",
+    "en": "titjob cum",
+    "icon": "👠",
+    "riskTier": "low",
+    "urgeDelta": -12,
+    "anxietyDelta": 7,
+    "scoreGain": 251,
+    "staminaCost": 13,
+    "minStamina": 12,
+    "pathogens": [
+      "HPV",
+      "SCABIES",
+      "UTI_CANDIDA"
+    ]
+  },
+  {
+    "id": "act_063",
+    "seq": 63,
+    "category": "乳交与足交",
+    "name": "吸吮乳头",
+    "en": "nipple sucking",
+    "icon": "👠",
+    "riskTier": "low",
+    "urgeDelta": -12,
+    "anxietyDelta": 8,
+    "scoreGain": 209,
+    "staminaCost": 13,
+    "minStamina": 12,
+    "pathogens": [
+      "HPV",
+      "SCABIES",
+      "UTI_CANDIDA"
+    ]
+  },
+  {
+    "id": "act_064",
+    "seq": 64,
+    "category": "乳交与足交",
+    "name": "舔乳头",
+    "en": "nipple licking",
+    "icon": "👠",
+    "riskTier": "low",
+    "urgeDelta": -11,
+    "anxietyDelta": 10,
+    "scoreGain": 237,
+    "staminaCost": 12,
+    "minStamina": 12,
+    "pathogens": [
+      "HPV",
+      "SCABIES",
+      "UTI_CANDIDA"
+    ]
+  },
+  {
+    "id": "act_065",
+    "seq": 65,
+    "category": "乳交与足交",
+    "name": "咬乳头",
+    "en": "nipple biting",
+    "icon": "👠",
+    "riskTier": "low",
+    "urgeDelta": -11,
+    "anxietyDelta": 7,
+    "scoreGain": 195,
+    "staminaCost": 12,
+    "minStamina": 12,
+    "pathogens": [
+      "HPV",
+      "SCABIES",
+      "UTI_CANDIDA"
+    ]
+  },
+  {
+    "id": "act_066",
+    "seq": 66,
+    "category": "乳交与足交",
+    "name": "性交时吸吮乳头",
+    "en": "nipple sucking while fucking",
+    "icon": "👠",
+    "riskTier": "low",
+    "urgeDelta": -13,
+    "anxietyDelta": 9,
+    "scoreGain": 223,
+    "staminaCost": 14,
+    "minStamina": 12,
+    "pathogens": [
+      "HPV",
+      "SCABIES",
+      "UTI_CANDIDA"
+    ]
+  },
+  {
+    "id": "act_067",
+    "seq": 67,
+    "category": "乳交与足交",
+    "name": "足交",
+    "en": "feetjob",
+    "icon": "👠",
+    "riskTier": "low",
+    "urgeDelta": -12,
+    "anxietyDelta": 7,
+    "scoreGain": 251,
+    "staminaCost": 13,
+    "minStamina": 12,
+    "pathogens": [
+      "HPV",
+      "SCABIES",
+      "UTI_CANDIDA"
+    ]
+  },
+  {
+    "id": "act_068",
+    "seq": 68,
+    "category": "乳交与足交",
+    "name": "丝袜足交",
+    "en": "nylon footjob",
+    "icon": "👠",
+    "riskTier": "low",
+    "urgeDelta": -12,
+    "anxietyDelta": 8,
+    "scoreGain": 209,
+    "staminaCost": 13,
+    "minStamina": 12,
+    "pathogens": [
+      "HPV",
+      "SCABIES",
+      "UTI_CANDIDA"
+    ]
+  },
+  {
+    "id": "act_069",
+    "seq": 69,
+    "category": "乳交与足交",
+    "name": "穿袜足交",
+    "en": "sockjob",
+    "icon": "👠",
+    "riskTier": "low",
+    "urgeDelta": -11,
+    "anxietyDelta": 10,
+    "scoreGain": 237,
+    "staminaCost": 12,
+    "minStamina": 12,
+    "pathogens": [
+      "HPV",
+      "SCABIES",
+      "UTI_CANDIDA"
+    ]
+  },
+  {
+    "id": "act_070",
+    "seq": 70,
+    "category": "乳交与足交",
+    "name": "双人足交",
+    "en": "double footjob",
+    "icon": "👠",
+    "riskTier": "low",
+    "urgeDelta": -11,
+    "anxietyDelta": 7,
+    "scoreGain": 195,
+    "staminaCost": 12,
+    "minStamina": 12,
+    "pathogens": [
+      "HPV",
+      "SCABIES",
+      "UTI_CANDIDA"
+    ]
+  },
+  {
+    "id": "act_071",
+    "seq": 71,
+    "category": "体位与节奏",
+    "name": "传教士式",
+    "en": "missionary",
+    "icon": "🛏️",
+    "riskTier": "high",
+    "urgeDelta": -24,
+    "anxietyDelta": 22,
+    "scoreGain": 438,
+    "staminaCost": 26,
+    "minStamina": 24,
+    "pathogens": [
+      "CHLAMYDIA",
+      "GONORRHEA",
+      "MYCOPLASMA",
+      "HPV",
+      "HIV"
+    ]
+  },
+  {
+    "id": "act_072",
+    "seq": 72,
+    "category": "体位与节奏",
+    "name": "后入式",
+    "en": "doggystyle",
+    "icon": "🛏️",
+    "riskTier": "high",
+    "urgeDelta": -23,
+    "anxietyDelta": 20,
+    "scoreGain": 466,
+    "staminaCost": 25,
+    "minStamina": 24,
+    "pathogens": [
+      "CHLAMYDIA",
+      "GONORRHEA",
+      "MYCOPLASMA",
+      "HPV",
+      "HIV"
+    ]
+  },
+  {
+    "id": "act_073",
+    "seq": 73,
+    "category": "体位与节奏",
+    "name": "女上骑乘式",
+    "en": "cowgirl riding",
+    "icon": "🛏️",
+    "riskTier": "high",
+    "urgeDelta": -23,
+    "anxietyDelta": 21,
+    "scoreGain": 424,
+    "staminaCost": 25,
+    "minStamina": 24,
+    "pathogens": [
+      "CHLAMYDIA",
+      "GONORRHEA",
+      "MYCOPLASMA",
+      "HPV",
+      "HIV"
+    ]
+  },
+  {
+    "id": "act_074",
+    "seq": 74,
+    "category": "体位与节奏",
+    "name": "反向骑乘式（第一视角）",
+    "en": "reverse cowgirl pov",
+    "icon": "🛏️",
+    "riskTier": "high",
+    "urgeDelta": -22,
+    "anxietyDelta": 23,
+    "scoreGain": 452,
+    "staminaCost": 24,
+    "minStamina": 24,
+    "pathogens": [
+      "CHLAMYDIA",
+      "GONORRHEA",
+      "MYCOPLASMA",
+      "HPV",
+      "HIV"
+    ]
+  },
+  {
+    "id": "act_075",
+    "seq": 75,
+    "category": "体位与节奏",
+    "name": "亚马逊式",
+    "en": "amazon position",
+    "icon": "🛏️",
+    "riskTier": "high",
+    "urgeDelta": -22,
+    "anxietyDelta": 20,
+    "scoreGain": 410,
+    "staminaCost": 24,
+    "minStamina": 24,
+    "pathogens": [
+      "CHLAMYDIA",
+      "GONORRHEA",
+      "MYCOPLASMA",
+      "HPV",
+      "HIV"
+    ]
+  },
+  {
+    "id": "act_076",
+    "seq": 76,
+    "category": "体位与节奏",
+    "name": "侧抱后入式",
+    "en": "spooning sex",
+    "icon": "🛏️",
+    "riskTier": "high",
+    "urgeDelta": -24,
+    "anxietyDelta": 22,
+    "scoreGain": 438,
+    "staminaCost": 26,
+    "minStamina": 24,
+    "pathogens": [
+      "CHLAMYDIA",
+      "GONORRHEA",
+      "MYCOPLASMA",
+      "HPV",
+      "HIV"
+    ]
+  },
+  {
+    "id": "act_077",
+    "seq": 77,
+    "category": "体位与节奏",
+    "name": "侧卧性交",
+    "en": "side fuck",
+    "icon": "🛏️",
+    "riskTier": "high",
+    "urgeDelta": -23,
+    "anxietyDelta": 20,
+    "scoreGain": 466,
+    "staminaCost": 25,
+    "minStamina": 24,
+    "pathogens": [
+      "CHLAMYDIA",
+      "GONORRHEA",
+      "MYCOPLASMA",
+      "HPV",
+      "HIV"
+    ]
+  },
+  {
+    "id": "act_078",
+    "seq": 78,
+    "category": "体位与节奏",
+    "name": "手交控制高潮",
+    "en": "edging handjob",
+    "icon": "🛏️",
+    "riskTier": "high",
+    "urgeDelta": -23,
+    "anxietyDelta": 21,
+    "scoreGain": 424,
+    "staminaCost": 25,
+    "minStamina": 24,
+    "pathogens": [
+      "CHLAMYDIA",
+      "GONORRHEA",
+      "MYCOPLASMA",
+      "HPV",
+      "HIV"
+    ]
+  },
+  {
+    "id": "act_079",
+    "seq": 79,
+    "category": "体位与节奏",
+    "name": "激烈后入",
+    "en": "hard doggystyle",
+    "icon": "🛏️",
+    "riskTier": "high",
+    "urgeDelta": -22,
+    "anxietyDelta": 23,
+    "scoreGain": 452,
+    "staminaCost": 24,
+    "minStamina": 24,
+    "pathogens": [
+      "CHLAMYDIA",
+      "GONORRHEA",
+      "MYCOPLASMA",
+      "HPV",
+      "HIV"
+    ]
+  },
+  {
+    "id": "act_080",
+    "seq": 80,
+    "category": "体位与节奏",
+    "name": "缓慢深插",
+    "en": "slow deep fuck",
+    "icon": "🛏️",
+    "riskTier": "high",
+    "urgeDelta": -22,
+    "anxietyDelta": 20,
+    "scoreGain": 410,
+    "staminaCost": 24,
+    "minStamina": 24,
+    "pathogens": [
+      "CHLAMYDIA",
+      "GONORRHEA",
+      "MYCOPLASMA",
+      "HPV",
+      "HIV"
+    ]
+  },
+  {
+    "id": "act_081",
+    "seq": 81,
+    "category": "情趣用品",
+    "name": "骑乘假阴茎",
+    "en": "dildo ride",
+    "icon": "🎛️",
+    "riskTier": "medium",
+    "urgeDelta": -18,
+    "anxietyDelta": 14,
+    "scoreGain": 318,
+    "staminaCost": 18,
+    "minStamina": 16,
+    "pathogens": [
+      "TRICHOMONIASIS",
+      "MYCOPLASMA",
+      "HPV",
+      "UTI_CANDIDA"
+    ]
+  },
+  {
+    "id": "act_082",
+    "seq": 82,
+    "category": "情趣用品",
+    "name": "假阴茎自慰",
+    "en": "dildo masturbation",
+    "icon": "🎛️",
+    "riskTier": "medium",
+    "urgeDelta": -17,
+    "anxietyDelta": 12,
+    "scoreGain": 346,
+    "staminaCost": 17,
+    "minStamina": 16,
+    "pathogens": [
+      "TRICHOMONIASIS",
+      "MYCOPLASMA",
+      "HPV",
+      "UTI_CANDIDA"
+    ]
+  },
+  {
+    "id": "act_083",
+    "seq": 83,
+    "category": "情趣用品",
+    "name": "机器驱动假阴茎",
+    "en": "dildo machine",
+    "icon": "🎛️",
+    "riskTier": "medium",
+    "urgeDelta": -17,
+    "anxietyDelta": 13,
+    "scoreGain": 304,
+    "staminaCost": 17,
+    "minStamina": 16,
+    "pathogens": [
+      "TRICHOMONIASIS",
+      "MYCOPLASMA",
+      "HPV",
+      "UTI_CANDIDA"
+    ]
+  },
+  {
+    "id": "act_084",
+    "seq": 84,
+    "category": "情趣用品",
+    "name": "假阴茎辅助双重插入",
+    "en": "double penetration dildo",
+    "icon": "🎛️",
+    "riskTier": "medium",
+    "urgeDelta": -16,
+    "anxietyDelta": 15,
+    "scoreGain": 332,
+    "staminaCost": 16,
+    "minStamina": 16,
+    "pathogens": [
+      "TRICHOMONIASIS",
+      "MYCOPLASMA",
+      "HPV",
+      "UTI_CANDIDA"
+    ]
+  },
+  {
+    "id": "act_085",
+    "seq": 85,
+    "category": "情趣用品",
+    "name": "女性间佩戴式假阴茎性交",
+    "en": "lesbian strapon",
+    "icon": "🎛️",
+    "riskTier": "medium",
+    "urgeDelta": -16,
+    "anxietyDelta": 12,
+    "scoreGain": 290,
+    "staminaCost": 16,
+    "minStamina": 16,
+    "pathogens": [
+      "TRICHOMONIASIS",
+      "MYCOPLASMA",
+      "HPV",
+      "UTI_CANDIDA"
+    ]
+  },
+  {
+    "id": "act_086",
+    "seq": 86,
+    "category": "情趣用品",
+    "name": "振动器自慰",
+    "en": "vibrator masturbation",
+    "icon": "🎛️",
+    "riskTier": "medium",
+    "urgeDelta": -18,
+    "anxietyDelta": 14,
+    "scoreGain": 318,
+    "staminaCost": 18,
+    "minStamina": 16,
+    "pathogens": [
+      "TRICHOMONIASIS",
+      "MYCOPLASMA",
+      "HPV",
+      "UTI_CANDIDA"
+    ]
+  },
+  {
+    "id": "act_087",
+    "seq": 87,
+    "category": "情趣用品",
+    "name": "振动器辅助性交",
+    "en": "vibrator sex",
+    "icon": "🎛️",
+    "riskTier": "medium",
+    "urgeDelta": -17,
+    "anxietyDelta": 12,
+    "scoreGain": 346,
+    "staminaCost": 17,
+    "minStamina": 16,
+    "pathogens": [
+      "TRICHOMONIASIS",
+      "MYCOPLASMA",
+      "HPV",
+      "UTI_CANDIDA"
+    ]
+  },
+  {
+    "id": "act_088",
+    "seq": 88,
+    "category": "情趣用品",
+    "name": "振动器刺激潮吹",
+    "en": "vibrator squirt",
+    "icon": "🎛️",
+    "riskTier": "medium",
+    "urgeDelta": -17,
+    "anxietyDelta": 13,
+    "scoreGain": 304,
+    "staminaCost": 17,
+    "minStamina": 16,
+    "pathogens": [
+      "TRICHOMONIASIS",
+      "MYCOPLASMA",
+      "HPV",
+      "UTI_CANDIDA"
+    ]
+  },
+  {
+    "id": "act_089",
+    "seq": 89,
+    "category": "情趣用品",
+    "name": "捆绑配合振动器",
+    "en": "bondage vibrator",
+    "icon": "🎛️",
+    "riskTier": "medium",
+    "urgeDelta": -16,
+    "anxietyDelta": 15,
+    "scoreGain": 332,
+    "staminaCost": 16,
+    "minStamina": 16,
+    "pathogens": [
+      "TRICHOMONIASIS",
+      "MYCOPLASMA",
+      "HPV",
+      "UTI_CANDIDA"
+    ]
+  },
+  {
+    "id": "act_090",
+    "seq": 90,
+    "category": "情趣用品",
+    "name": "女性间使用振动器",
+    "en": "lesbian vibrator",
+    "icon": "🎛️",
+    "riskTier": "medium",
+    "urgeDelta": -16,
+    "anxietyDelta": 12,
+    "scoreGain": 290,
+    "staminaCost": 16,
+    "minStamina": 16,
+    "pathogens": [
+      "TRICHOMONIASIS",
+      "MYCOPLASMA",
+      "HPV",
+      "UTI_CANDIDA"
+    ]
+  },
+  {
+    "id": "act_091",
+    "seq": 91,
+    "category": "多人及组合行为",
+    "name": "三人性交",
+    "en": "threesome",
+    "icon": "💥",
+    "riskTier": "high",
+    "urgeDelta": -34,
+    "anxietyDelta": 32,
+    "scoreGain": 608,
+    "staminaCost": 34,
+    "minStamina": 32,
+    "pathogens": [
+      "HIV",
+      "SYPHILIS",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "HERPES_HSV2",
+      "HEPATITIS_B"
+    ]
+  },
+  {
+    "id": "act_092",
+    "seq": 92,
+    "category": "多人及组合行为",
+    "name": "多人轮流性交",
+    "en": "gangbang",
+    "icon": "💥",
+    "riskTier": "high",
+    "urgeDelta": -33,
+    "anxietyDelta": 30,
+    "scoreGain": 636,
+    "staminaCost": 33,
+    "minStamina": 32,
+    "pathogens": [
+      "HIV",
+      "SYPHILIS",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "HERPES_HSV2",
+      "HEPATITIS_B"
+    ]
+  },
+  {
+    "id": "act_093",
+    "seq": 93,
+    "category": "多人及组合行为",
+    "name": "反向多人轮流性交",
+    "en": "reverse gangbang",
+    "icon": "💥",
+    "riskTier": "high",
+    "urgeDelta": -33,
+    "anxietyDelta": 31,
+    "scoreGain": 594,
+    "staminaCost": 33,
+    "minStamina": 32,
+    "pathogens": [
+      "HIV",
+      "SYPHILIS",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "HERPES_HSV2",
+      "HEPATITIS_B"
+    ]
+  },
+  {
+    "id": "act_094",
+    "seq": 94,
+    "category": "多人及组合行为",
+    "name": "双重插入（素人）",
+    "en": "double penetration amateur",
+    "icon": "💥",
+    "riskTier": "high",
+    "urgeDelta": -32,
+    "anxietyDelta": 33,
+    "scoreGain": 622,
+    "staminaCost": 32,
+    "minStamina": 32,
+    "pathogens": [
+      "HIV",
+      "SYPHILIS",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "HERPES_HSV2",
+      "HEPATITIS_B"
+    ]
+  },
+  {
+    "id": "act_095",
+    "seq": 95,
+    "category": "多人及组合行为",
+    "name": "双重阴道插入",
+    "en": "double vaginal penetration",
+    "icon": "💥",
+    "riskTier": "high",
+    "urgeDelta": -32,
+    "anxietyDelta": 30,
+    "scoreGain": 580,
+    "staminaCost": 32,
+    "minStamina": 32,
+    "pathogens": [
+      "HIV",
+      "SYPHILIS",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "HERPES_HSV2",
+      "HEPATITIS_B"
+    ]
+  },
+  {
+    "id": "act_096",
+    "seq": 96,
+    "category": "多人及组合行为",
+    "name": "三重插入",
+    "en": "triple penetration",
+    "icon": "💥",
+    "riskTier": "high",
+    "urgeDelta": -34,
+    "anxietyDelta": 32,
+    "scoreGain": 608,
+    "staminaCost": 34,
+    "minStamina": 32,
+    "pathogens": [
+      "HIV",
+      "SYPHILIS",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "HERPES_HSV2",
+      "HEPATITIS_B"
+    ]
+  },
+  {
+    "id": "act_097",
+    "seq": 97,
+    "category": "多人及组合行为",
+    "name": "女性间口交",
+    "en": "lesbian oral sex",
+    "icon": "💥",
+    "riskTier": "high",
+    "urgeDelta": -33,
+    "anxietyDelta": 30,
+    "scoreGain": 636,
+    "staminaCost": 33,
+    "minStamina": 32,
+    "pathogens": [
+      "HIV",
+      "SYPHILIS",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "HERPES_HSV2",
+      "HEPATITIS_B"
+    ]
+  },
+  {
+    "id": "act_098",
+    "seq": 98,
+    "category": "多人及组合行为",
+    "name": "舔阴配合指交",
+    "en": "pussy licking and fingering",
+    "icon": "💥",
+    "riskTier": "high",
+    "urgeDelta": -33,
+    "anxietyDelta": 31,
+    "scoreGain": 594,
+    "staminaCost": 33,
+    "minStamina": 32,
+    "pathogens": [
+      "HIV",
+      "SYPHILIS",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "HERPES_HSV2",
+      "HEPATITIS_B"
+    ]
+  },
+  {
+    "id": "act_099",
+    "seq": 99,
+    "category": "多人及组合行为",
+    "name": "舔阴至高潮",
+    "en": "pussy licking orgasm",
+    "icon": "💥",
+    "riskTier": "high",
+    "urgeDelta": -32,
+    "anxietyDelta": 33,
+    "scoreGain": 622,
+    "staminaCost": 32,
+    "minStamina": 32,
+    "pathogens": [
+      "HIV",
+      "SYPHILIS",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "HERPES_HSV2",
+      "HEPATITIS_B"
+    ]
+  },
+  {
+    "id": "act_100",
+    "seq": 100,
+    "category": "多人及组合行为",
+    "name": "指交潮吹",
+    "en": "fingering squirt",
+    "icon": "💥",
+    "riskTier": "high",
+    "urgeDelta": -32,
+    "anxietyDelta": 30,
+    "scoreGain": 580,
+    "staminaCost": 32,
+    "minStamina": 32,
+    "pathogens": [
+      "HIV",
+      "SYPHILIS",
+      "GONORRHEA",
+      "CHLAMYDIA",
+      "HERPES_HSV2",
+      "HEPATITIS_B"
+    ]
+  }
+]
