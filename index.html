@@ -298,6 +298,122 @@
       "手交与自慰": "马桶边落掉的一张揉皱卫生纸"
     };
 
+
+    // =========================================================================
+    // 1.5 亲密动作事后「女性角色真实反应剧情」与「动态后续连锁事件」引擎
+    // =========================================================================
+    const CHAR_VOICE = {
+      lin: { mood: "冷静审视", opener: "林晚披上睡衣，眼神平静得让你发慌：", worry: "「你平时可没这么多花样，跟我说实话，这两年是不是在外面偷偷练过？」" },
+      xu: { mood: "黏人又敏感", opener: "许柠裹着被子缩在床角，眼睛亮晶晶又带点不安：", worry: "「哥，你对我这么特别，那我们现在算正式在一起了吗？我刚才差点忍不住想发朋友圈记录一下。」" },
+      zhou: { mood: "毒舌拿捏", opener: "周蔓事后极快地整理好裙摆，点起一根细烟斜眼看你：", worry: "「玩得挺花啊，体力透支成这样，别告诉我昨晚刚在别处加过班。」" },
+      teacher: { mood: "反差与后怕", opener: "沈清欢拉紧窗帘，耳根通红却又立刻恢复了女老师的克制与警惕：", worry: "「刚才动静太大了……千万别让小区里任何认识我的家长或同事看见我从你这儿出去！」" },
+      nurse: { mood: "医学职业病", opener: "苏瑶顺手抽出一片酒精棉片擦手指，职业习惯地打量了你两眼：", worry: "「先别睡，你最近做过传染病四项筛查吗？刚才那种高危方式，窗口期内快检可测不出来。」" },
+      coach: { mood: "体能碾压", opener: "陆漫呼吸很快平复下来，看着气喘吁吁的你忍不住笑出声：", worry: "「这就没电了？你刚才是不是偷偷吃西地那非硬撑的？心跳快得我都听见了。」" },
+      neighbor: { mood: "一墙之隔紧张", opener: "姜梨贴在门边听了两秒走廊动静，压低声音对你耳语：", worry: "「咱们这栋楼隔音这么差，我得赶紧溜回 1403，万一你女朋友提前回来在电梯口撞见就完了。」" },
+      colleague: { mood: "职场顾忌", opener: "温宁一边补妆一边低头看工作群消息，语气里带着几分试探：", worry: "「明天在公司工位上可要装作什么都没发生过哦……对了，我工牌和气垫别落你这儿了。」" },
+      stewardess: { mood: "限时过夜", opener: "程知夏看了一眼床头闹钟，顺手往手腕补了一点免税店香水：", worry: "「我明早还要飞早班机，今晚的事就留在房间里，别让你家那位翻出我的房卡和味道。」" },
+      singer: { mood: "午夜上头", opener: "阮青光脚踩在地毯上找自己的演出外套，嘴角挂着漫不经心的笑：", worry: "「今晚确实够刺激，不过你这屋里乱成这样，天亮前不收拾干净可要出事哦。」" }
+    };
+
+    const CATEGORY_AFTERMATH = {
+      "多人及组合行为": {
+        scene: (c) => `场面彻底失控！事后房间里抽纸见底、两条浴巾湿透，${c.name}靠在床头缓了很久，忽然盯着同行另一人的背影（或手机好友申请）脸色一变。`,
+        line: (c) => `「等等……刚才那个人居然悄悄加了我微信！你平时到底同时联系着多少人？今晚的事要是传出去，咱俩全得社死！」`,
+        suspDelta: 22,
+        followup: (c) => ({
+          id: "dyn_multi_" + Date.now().toString(36),
+          charId: c.id,
+          title: `连锁剧情 · ${c.name}与在场另一人互加了微信！`,
+          context: `因为刚才「多人及组合行为」玩得太野，${c.name}事后居然和在场的另一位加了联系方式！刚分开半小时，她就发来截屏质问你两边的说辞为什么对不上。`,
+          msg: `「她刚发朋友圈吐槽你昨晚也在她那儿过夜……你现在立刻给我解释清楚，我到底排第几号？」`,
+          isIntimateScene: false,
+          choices: [
+            { id: "dc_0", title: "立刻分别发语音安抚，谎称对方只是爱吹牛的酒肉朋友", desc: "试图把两头的信息差强行按住，稳住局面。", tier: "medium", urge: 0, anx: 16, score: 150, stam: 8, susp: 14, unlockIntimacy: false, trace: null },
+            { id: "dc_1", title: "破财消灾：立刻转 520 红包外加约下周单独吃饭转移视线", desc: "用情绪价值和转账堵嘴，但手机转账流水会留下新破绽。", tier: "low", urge: 0, anx: 10, score: 120, stam: 6, susp: 6, unlockIntimacy: false, trace: "微信凌晨 520 元转账记录（无法物理清理）" },
+            { id: "dc_2", title: "装死已读不回，赌她们不会真的拉群对账", desc: "最危险的冷处理，极易把两线彻底逼成同盟。", tier: "high", urge: 0, anx: 24, score: 40, stam: 2, susp: 28, unlockIntimacy: false, trace: null }
+          ]
+        })
+      },
+      "内射": {
+        scene: (c) => `事后你慌忙抽了一大叠卫生纸擦床单，${c.name}去卫生间冲了很久才出来，神色明显紧绷起来，直接拿起手机搜起了 24 小时药房。`,
+        line: (c) => `「刚才完全没做措施……我现在有点慌。你马上帮我点一盒紧急避孕药，要是两周后真中招了，你打算怎么负责？」`,
+        suspDelta: 12,
+        followup: (c) => ({
+          id: "dyn_cream_" + Date.now().toString(36),
+          charId: c.id,
+          title: `连锁剧情 · 凌晨买药：${c.name}催你下单紧急避孕药`,
+          context: `无防护内射后不到一小时，${c.name}发来微信催你帮她买紧急避孕药。你盯着美团付款界面，突然想起你的账号平时常和正牌女友共用地址。`,
+          msg: `「药店骑手说半小时送到，你用你手机帮我付一下吧？我顺便还买了一根早孕试纸备着。」`,
+          isIntimateScene: false,
+          choices: [
+            { id: "dc_0", title: "自己冒着寒风下楼去 24 小时药店付现金买回来", desc: "最累最耗体力，但手机里不会留下任何电子买药流水。", tier: "minimal", urge: 0, anx: 6, score: 140, stam: 14, susp: -4, unlockIntimacy: false, trace: null },
+            { id: "dc_1", title: "懒得下楼，直接用美团下单送到她楼下", desc: "省事省体力，但美团订单记录和药店小票会留存。", tier: "high", urge: 0, anx: 18, score: 80, stam: 2, susp: 10, unlockIntimacy: false, trace: "美团凌晨 24 小时药房紧急避孕药订单（无法物理清理）" },
+            { id: "dc_2", title: "嘴硬哄她说「安全期没事，别吃药伤身体」", desc: "典型渣男话术，一旦对方较真或后续测出两条杠直接毁灭。", tier: "high", urge: 0, anx: 22, score: 50, stam: 2, susp: 24, unlockIntimacy: false, trace: null }
+          ]
+        })
+      },
+      "情趣用品": {
+        scene: (c) => `收拾现场时，一根白色的陌生磁吸充电线滚进了床头柜缝里，${c.name}看着你熟练收纳道具的动作，眼神里闪过一丝意味深长。`,
+        line: (c) => `「你这装备和手法也太熟练了吧？老实交代，这套东西以前是不是也给别人用过？」`,
+        suspDelta: 10,
+        followup: (c) => ({
+          id: "dyn_toy_" + Date.now().toString(36),
+          charId: c.id,
+          title: `连锁剧情 · 熟练度质疑：${c.name}翻到陌生收纳袋`,
+          context: `${c.name}在床头柜找纸巾时，顺手摸到了一个没藏好的丝绒收纳袋和半瓶未用完的抑菌液。`,
+          msg: `「这袋子明显拆封用过好几次了，你不是跟我说你空窗大半年了吗？」`,
+          isIntimateScene: false,
+          choices: [
+            { id: "dc_0", title: "面不改色说「前几天专门为了你提前买来研究用法的」", desc: "把破绽反向包装成用心，只要表情稳住就能加分。", tier: "low", urge: 0, anx: 8, score: 130, stam: 4, susp: -4, unlockIntimacy: false, trace: null },
+            { id: "dc_1", title: "慌忙一把抢过袋子塞进抽屉转移话题", desc: "动作越慌越显得心里有鬼。", tier: "high", urge: 0, anx: 18, score: 45, stam: 4, susp: 20, unlockIntimacy: false, trace: "床头柜里没藏好的陌生磁吸充电线与抑菌液" },
+            { id: "dc_2", title: "推说是搬家时前任落下的旧东西忘了扔", desc: "甩锅前任，但会瞬间破坏气氛并让她反复追问前任。", tier: "medium", urge: 0, anx: 14, score: 75, stam: 4, susp: 14, unlockIntimacy: false, trace: null }
+          ]
+        })
+      },
+      "肛交与肛门刺激": {
+        scene: (c) => `事后用掉了大半包湿巾，${c.name}去卫生间待了很久才揉着腰出来，顺手瞥见你外套兜里露出半截便利店润滑剂小票。`,
+        line: (c) => `「你今晚也太狠了点……而且你家里居然随手就能摸出润滑剂和湿厕纸，平时没少约吧？」`,
+        suspDelta: 10,
+        followup: null
+      },
+      "口交": {
+        scene: (c) => `${c.name}抽了好几张纸巾擦嘴，照了照手机屏幕发现口红全蹭花了，顺手拍了拍你的衬衫领口。`,
+        line: (c) => `「完蛋，我口红全蹭你衣领和枕套上了！垃圾桶里那几团纸你也记得倒，不然明天一眼就被看出来。」`,
+        suspDelta: 6,
+        followup: null
+      },
+      "口爆与外射": {
+        scene: (c) => `床头抽纸盒瞬间空了一半，${c.name}一边拿湿巾擦头发一边嫌弃地冲进浴室洗脸，顺手用了你的毛巾。`,
+        line: (c) => `「你屋里这纸篓全满出来了！还有你裤腿边沾了一小滴，干了发白特别明显，赶紧换下来洗掉！」`,
+        suspDelta: 8,
+        followup: null
+      },
+      "乳交与足交": {
+        scene: (c) => `${c.name}弯腰套袜子时没找着另一只，抬头却看到你后背和锁骨上留着两道新鲜的淡红指甲印。`,
+        line: (c) => `「呀，不小心把你后背抓红了，这印子两三天都消不掉，你回去洗澡可别被人看见啦～」`,
+        suspDelta: 6,
+        followup: null
+      },
+      "体位与节奏": {
+        scene: (c) => `折腾完床笠四个角全扯松了，两个枕头都压出深印。${c.name}窝在你旁边平复呼吸，看着你大汗淋漓的样子笑得很满意。`,
+        line: (c) => `「今晚状态这么顶，平时没少锻炼吧？不过我这侧枕头好像掉了几根头发，你明天自己看着办哦。」`,
+        suspDelta: -4,
+        followup: null
+      },
+      "臀交与摩擦": {
+        scene: (c) => `反复贴身磨蹭后，${c.name}的针织衫细毛和香水味牢牢粘在了你深色裤腿上，她顺手帮你拍了两下却根本拍不干净。`,
+        line: (c) => `「你身上全是我这瓶香水的味道了，回去记得拿粘毛器滚一滚，别穿帮了。」`,
+        suspDelta: 4,
+        followup: null
+      },
+      "手交与自慰": {
+        scene: (c) => `你用最保守的方式草草收场，顺手把几张卫生纸丢进马桶冲掉。现场倒是干净，但${c.name}明显看出了你在敷衍省体力。`,
+        line: (c) => `「怎么就这么结束了？你今晚一直在躲着我，是不是在外面已经吃饱了才来应付我？」`,
+        suspDelta: 12,
+        followup: null
+      }
+    };
+
     const TIER_META = {
       minimal: { label: "风险评级：极低风险", cls: "tier-minimal" },
       low: { label: "风险评级：低风险", cls: "tier-low" },
@@ -492,7 +608,34 @@
         else if (pct > existing.riskPct) { existing.riskPct = pct; existing.source = `${sc.title} · ${act.name}`; }
       }
 
-      app.lockedIntimacy = { ...act, actualStam: stamCost, actualScore: scoreGain, traceText };
+      // 生成对应女性角色的事后真实反应剧情 + 警觉度变化 + 重大动作动态插入后续连锁剧情！
+      const charObj = LEVELS.find((l) => l.id === sc.charId) || app.runChars[0];
+      const catAfter = CATEGORY_AFTERMATH[act.category] || CATEGORY_AFTERMATH["体位与节奏"];
+      const voice = CHAR_VOICE[charObj.id] || CHAR_VOICE.lin;
+      const aftermath = {
+        charName: charObj.name,
+        charColor: charObj.color,
+        mood: voice.mood,
+        sceneText: catAfter.scene(charObj),
+        dialogue: catAfter.line(charObj),
+        voiceOpener: voice.opener,
+        voiceWorry: voice.worry,
+        injectedFollowup: false
+      };
+
+      // 更新该女性角色的警觉度
+      app.susp[charObj.id] = Math.max(0, Math.min(100, (app.susp[charObj.id] || 10) + (catAfter.suspDelta || 0)));
+
+      // 若该动作触发了后续连锁剧情（如多人轮流互加微信 / 内射凌晨买药 / 情趣用品翻包），直接插入到下一幕！
+      if (catAfter.followup && app.deck.length < 9) {
+        const nextEv = catAfter.followup(charObj);
+        app.deck.splice(app.step + 1, 0, nextEv);
+        aftermath.injectedFollowup = true;
+        aftermath.followupTitle = nextEv.title;
+      }
+
+      app.lockedIntimacy = { ...act, actualStam: stamCost, actualScore: scoreGain, traceText, aftermath };
+      app.logHistory.push({ title: `${charObj.name} · 亲密事后(${act.name})`, choice: act.category, tier: act.riskTier });
       playTone(act.riskTier === "high" ? "high" : "lock");
       render();
     }
@@ -663,6 +806,7 @@
         if (app.lockedIntimacy) {
           const act = app.lockedIntimacy;
           const tm = TIER_META[act.riskTier] || TIER_META.medium;
+          const af = act.aftermath;
           intimacyHtml = `
             <div class="reveal-box" style="border-color:var(--stamp-red);">
               <div class="reveal-top">
@@ -677,6 +821,21 @@
               </div>
               ${act.traceText ? `<div style="font-size:0.82rem;color:var(--stamp-red);font-weight:700;">真实痕迹已生成 → ${act.traceText}</div>` : ""}
             </div>
+            ${af ? `
+              <div class="chat-stream" style="border-color:var(--ink);background:oklch(0.965 0.016 78);">
+                <div style="font-family:var(--font-mono);font-size:0.72rem;font-weight:700;color:var(--ink-muted);">事后剧情发展 · ${af.charName}（状态：${af.mood}）</div>
+                <div style="font-size:0.88rem;color:var(--ink);line-height:1.5;">${af.sceneText}</div>
+                <div class="chat-msg them">
+                  <span class="chat-sender"><span class="dot-swatch" style="background:${af.charColor}"></span>${af.charName}（事后追问）</span>
+                  <div class="chat-bubble">${af.dialogue}</div>
+                </div>
+                <div class="chat-msg them">
+                  <span class="chat-sender">${af.voiceOpener}</span>
+                  <div class="chat-bubble" style="background:var(--paper-warm);">${af.voiceWorry}</div>
+                </div>
+                ${af.injectedFollowup ? `<div class="chat-msg sys"><div class="chat-bubble">⚡ 剧情已改写！下一幕已自动插入专属连锁危机：【${af.followupTitle}】</div></div>` : ""}
+              </div>
+            ` : ""}
           `;
         } else {
           const filtered = EXTRA_ACTIONS_100.filter((a) => {
